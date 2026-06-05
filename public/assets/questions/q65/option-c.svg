@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img">
+  <title>第65题选项C：难过、平直、笑脸、难过组成的 2×2 表情方格。</title>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <g fill="none" stroke="#4b160b" stroke-width="3.2" stroke-linecap="round">
+    <circle cx="80" cy="80" r="48"/>
+    <circle cx="64" cy="70" r="5" fill="#4b160b"/>
+    <circle cx="96" cy="70" r="5" fill="#4b160b"/>
+    <path d="M58 98 Q80 122 102 98"/>
+  </g>
+</svg>

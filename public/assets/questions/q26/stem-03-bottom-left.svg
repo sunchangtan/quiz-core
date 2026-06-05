@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img">
+  <title>题干小图 3：方形框内 a 位于上方偏左，b 位于下方偏右。</title>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <rect x="36" y="36" width="88" height="88" fill="none" stroke="#4b160b" stroke-width="3.2"/>
+  <text x="58" y="70" font-family="Georgia, serif" font-size="30" fill="#4b160b">a</text>
+  <text x="92" y="108" font-family="Georgia, serif" font-size="30" fill="#4b160b">b</text>
+
+</svg>

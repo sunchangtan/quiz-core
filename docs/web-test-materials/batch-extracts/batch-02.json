@@ -1,0 +1,3604 @@
+{
+  "batchId": "batch-02",
+  "generatedAt": "2026-06-05T00:00:00+08:00",
+  "scope": {
+    "sourceImages": [
+      "Image #1",
+      "Image #2",
+      "Image #3",
+      "Image #4"
+    ],
+    "handledQuestionNumbers": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "writePolicy": "Only docs/web-test-materials/qX, public/assets/questions/qX, and docs/web-test-materials/batch-extracts/batch-02.json were written."
+  },
+  "extractionStatus": "json-complete-svg-placeholder",
+  "notes": [
+    "本批优先完成 JSON 素材提取；SVG 均为视觉合规占位，未按原图精修。",
+    "JSON 不包含答案、解析或正确选项。"
+  ],
+  "questions": [
+    {
+      "questionId": "q15",
+      "number": 15,
+      "sourceImage": "Image #1",
+      "title": "第【15】题｜图形规律推理",
+      "description": "观察 2×2 方格中小方框内 a、b 字母相对位置的变化规律，选择问号处应出现的图形。",
+      "instruction": "点击你认为正确的选项。",
+      "structure": {
+        "type": "graphic_pattern",
+        "layout": {
+          "type": "grid",
+          "rows": 2,
+          "cols": 2
+        },
+        "stemCells": [
+          {
+            "row": 1,
+            "col": 1,
+            "role": "figure",
+            "assetFile": "stem-01-top-left.svg",
+            "alt": "题干小图 1：小方框内 a 位于左上附近，b 位于右上附近。"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "role": "figure",
+            "assetFile": "stem-02-top-right.svg",
+            "alt": "题干小图 2：小方框内 a 位于右上附近，b 位于左下附近。"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "role": "figure",
+            "assetFile": "stem-03-bottom-left.svg",
+            "alt": "题干小图 3：小方框内 b 位于左上附近，a 位于左下附近。"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "role": "gap",
+            "assetFile": "gap-question.svg",
+            "alt": "问号空缺：深棕色问号居中显示。"
+          }
+        ],
+        "options": [
+          {
+            "key": "A",
+            "assetFile": "option-a.svg",
+            "alt": "选项 A：小方框内 a、b 分别位于左侧与右侧的相邻角位。"
+          },
+          {
+            "key": "B",
+            "assetFile": "option-b.svg",
+            "alt": "选项 B：小方框内 a 位于右上附近，b 位于左下附近。"
+          },
+          {
+            "key": "C",
+            "assetFile": "option-c.svg",
+            "alt": "选项 C：小方框内 b 位于左上附近，a 位于右下附近。"
+          },
+          {
+            "key": "D",
+            "assetFile": "option-d.svg",
+            "alt": "选项 D：小方框内 b 位于左上附近，a 位于左下附近。"
+          },
+          {
+            "key": "E",
+            "assetFile": "option-e.svg",
+            "alt": "选项 E：小方框内 a 位于左上附近，b 位于右上附近。"
+          },
+          {
+            "key": "F",
+            "assetFile": "option-f.svg",
+            "alt": "选项 F：小方框内 b 位于右上附近，a 位于左下附近。"
+          },
+          {
+            "key": "G",
+            "assetFile": "option-g.svg",
+            "alt": "选项 G：小方框内 a 位于右上附近，b 位于右下附近。"
+          },
+          {
+            "key": "H",
+            "assetFile": "option-h.svg",
+            "alt": "选项 H：小方框内 b 位于左上附近，a 位于右下附近。"
+          }
+        ]
+      },
+      "assets": [
+        {
+          "id": "asset_q15_stem_overall",
+          "fileName": "stem-overall.svg",
+          "role": "stem-overall",
+          "docsPath": "docs/web-test-materials/q15/stem-overall.svg",
+          "publicPath": "public/assets/questions/q15/stem-overall.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干组合图整体：2×2 方格内前三格为带 a、b 字母的小方框，右下格为问号空缺。"
+        },
+        {
+          "id": "asset_q15_stem_01_top_left",
+          "fileName": "stem-01-top-left.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q15/stem-01-top-left.svg",
+          "publicPath": "public/assets/questions/q15/stem-01-top-left.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 1：小方框内 a 位于左上附近，b 位于右上附近。"
+        },
+        {
+          "id": "asset_q15_stem_02_top_right",
+          "fileName": "stem-02-top-right.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q15/stem-02-top-right.svg",
+          "publicPath": "public/assets/questions/q15/stem-02-top-right.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 2：小方框内 a 位于右上附近，b 位于左下附近。"
+        },
+        {
+          "id": "asset_q15_stem_03_bottom_left",
+          "fileName": "stem-03-bottom-left.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q15/stem-03-bottom-left.svg",
+          "publicPath": "public/assets/questions/q15/stem-03-bottom-left.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 3：小方框内 b 位于左上附近，a 位于左下附近。"
+        },
+        {
+          "id": "asset_q15_gap_question",
+          "fileName": "gap-question.svg",
+          "role": "gap",
+          "docsPath": "docs/web-test-materials/q15/gap-question.svg",
+          "publicPath": "public/assets/questions/q15/gap-question.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "问号空缺：深棕色问号居中显示。"
+        },
+        {
+          "id": "asset_q15_option_a",
+          "fileName": "option-a.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q15/option-a.svg",
+          "publicPath": "public/assets/questions/q15/option-a.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 A：小方框内 a、b 分别位于左侧与右侧的相邻角位。"
+        },
+        {
+          "id": "asset_q15_option_b",
+          "fileName": "option-b.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q15/option-b.svg",
+          "publicPath": "public/assets/questions/q15/option-b.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 B：小方框内 a 位于右上附近，b 位于左下附近。"
+        },
+        {
+          "id": "asset_q15_option_c",
+          "fileName": "option-c.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q15/option-c.svg",
+          "publicPath": "public/assets/questions/q15/option-c.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 C：小方框内 b 位于左上附近，a 位于右下附近。"
+        },
+        {
+          "id": "asset_q15_option_d",
+          "fileName": "option-d.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q15/option-d.svg",
+          "publicPath": "public/assets/questions/q15/option-d.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 D：小方框内 b 位于左上附近，a 位于左下附近。"
+        },
+        {
+          "id": "asset_q15_option_e",
+          "fileName": "option-e.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q15/option-e.svg",
+          "publicPath": "public/assets/questions/q15/option-e.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 E：小方框内 a 位于左上附近，b 位于右上附近。"
+        },
+        {
+          "id": "asset_q15_option_f",
+          "fileName": "option-f.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q15/option-f.svg",
+          "publicPath": "public/assets/questions/q15/option-f.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 F：小方框内 b 位于右上附近，a 位于左下附近。"
+        },
+        {
+          "id": "asset_q15_option_g",
+          "fileName": "option-g.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q15/option-g.svg",
+          "publicPath": "public/assets/questions/q15/option-g.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 G：小方框内 a 位于右上附近，b 位于右下附近。"
+        },
+        {
+          "id": "asset_q15_option_h",
+          "fileName": "option-h.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q15/option-h.svg",
+          "publicPath": "public/assets/questions/q15/option-h.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 H：小方框内 b 位于左上附近，a 位于右下附近。"
+        }
+      ],
+      "warnings": [
+        "原图中 a、b 字母较小且页面有透视，具体角位描述需结合原图二次复核。"
+      ]
+    },
+    {
+      "questionId": "q16",
+      "number": 16,
+      "sourceImage": "Image #1",
+      "title": "第【16】题｜图形规律推理",
+      "description": "观察 2×2 方格中分叉线、圆形与实心三角标记的方向和位置变化规律，选择问号处应出现的图形。",
+      "instruction": "点击你认为正确的选项。",
+      "structure": {
+        "type": "graphic_pattern",
+        "layout": {
+          "type": "grid",
+          "rows": 2,
+          "cols": 2
+        },
+        "stemCells": [
+          {
+            "row": 1,
+            "col": 1,
+            "role": "figure",
+            "assetFile": "stem-01-top-left.svg",
+            "alt": "题干小图 1：上方 Y 形分叉线下接一个深棕色实心倒三角。"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "role": "figure",
+            "assetFile": "stem-02-top-right.svg",
+            "alt": "题干小图 2：左侧深棕色实心三角通过横线连接到右侧分叉线。"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "role": "figure",
+            "assetFile": "stem-03-bottom-left.svg",
+            "alt": "题干小图 3：左侧空心圆通过横线连接到右侧分叉线。"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "role": "gap",
+            "assetFile": "gap-question.svg",
+            "alt": "问号空缺：深棕色问号居中显示。"
+          }
+        ],
+        "options": [
+          {
+            "key": "A",
+            "assetFile": "option-a.svg",
+            "alt": "选项 A：左侧深棕色实心圆连接右侧分叉线。"
+          },
+          {
+            "key": "B",
+            "assetFile": "option-b.svg",
+            "alt": "选项 B：左侧空心圆连接右侧分叉线。"
+          },
+          {
+            "key": "C",
+            "assetFile": "option-c.svg",
+            "alt": "选项 C：空心圆位于上方，斜线连接到下方分叉端。"
+          },
+          {
+            "key": "D",
+            "assetFile": "option-d.svg",
+            "alt": "选项 D：左侧分叉线连接右侧深棕色实心圆。"
+          },
+          {
+            "key": "E",
+            "assetFile": "option-e.svg",
+            "alt": "选项 E：空心圆位于上方，下方为 Y 形分叉线。"
+          },
+          {
+            "key": "F",
+            "assetFile": "option-f.svg",
+            "alt": "选项 F：分叉线的右上端连接空心圆。"
+          },
+          {
+            "key": "G",
+            "assetFile": "option-g.svg",
+            "alt": "选项 G：左侧分叉线连接右侧空心圆。"
+          },
+          {
+            "key": "H",
+            "assetFile": "option-h.svg",
+            "alt": "选项 H：左侧分叉线连接右侧深棕色实心圆。"
+          }
+        ]
+      },
+      "assets": [
+        {
+          "id": "asset_q16_stem_overall",
+          "fileName": "stem-overall.svg",
+          "role": "stem-overall",
+          "docsPath": "docs/web-test-materials/q16/stem-overall.svg",
+          "publicPath": "public/assets/questions/q16/stem-overall.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干组合图整体：2×2 方格内前三格为分叉线与圆形或实心三角的组合，右下格为问号空缺。"
+        },
+        {
+          "id": "asset_q16_stem_01_top_left",
+          "fileName": "stem-01-top-left.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q16/stem-01-top-left.svg",
+          "publicPath": "public/assets/questions/q16/stem-01-top-left.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 1：上方 Y 形分叉线下接一个深棕色实心倒三角。"
+        },
+        {
+          "id": "asset_q16_stem_02_top_right",
+          "fileName": "stem-02-top-right.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q16/stem-02-top-right.svg",
+          "publicPath": "public/assets/questions/q16/stem-02-top-right.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 2：左侧深棕色实心三角通过横线连接到右侧分叉线。"
+        },
+        {
+          "id": "asset_q16_stem_03_bottom_left",
+          "fileName": "stem-03-bottom-left.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q16/stem-03-bottom-left.svg",
+          "publicPath": "public/assets/questions/q16/stem-03-bottom-left.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 3：左侧空心圆通过横线连接到右侧分叉线。"
+        },
+        {
+          "id": "asset_q16_gap_question",
+          "fileName": "gap-question.svg",
+          "role": "gap",
+          "docsPath": "docs/web-test-materials/q16/gap-question.svg",
+          "publicPath": "public/assets/questions/q16/gap-question.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "问号空缺：深棕色问号居中显示。"
+        },
+        {
+          "id": "asset_q16_option_a",
+          "fileName": "option-a.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q16/option-a.svg",
+          "publicPath": "public/assets/questions/q16/option-a.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 A：左侧深棕色实心圆连接右侧分叉线。"
+        },
+        {
+          "id": "asset_q16_option_b",
+          "fileName": "option-b.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q16/option-b.svg",
+          "publicPath": "public/assets/questions/q16/option-b.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 B：左侧空心圆连接右侧分叉线。"
+        },
+        {
+          "id": "asset_q16_option_c",
+          "fileName": "option-c.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q16/option-c.svg",
+          "publicPath": "public/assets/questions/q16/option-c.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 C：空心圆位于上方，斜线连接到下方分叉端。"
+        },
+        {
+          "id": "asset_q16_option_d",
+          "fileName": "option-d.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q16/option-d.svg",
+          "publicPath": "public/assets/questions/q16/option-d.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 D：左侧分叉线连接右侧深棕色实心圆。"
+        },
+        {
+          "id": "asset_q16_option_e",
+          "fileName": "option-e.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q16/option-e.svg",
+          "publicPath": "public/assets/questions/q16/option-e.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 E：空心圆位于上方，下方为 Y 形分叉线。"
+        },
+        {
+          "id": "asset_q16_option_f",
+          "fileName": "option-f.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q16/option-f.svg",
+          "publicPath": "public/assets/questions/q16/option-f.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 F：分叉线的右上端连接空心圆。"
+        },
+        {
+          "id": "asset_q16_option_g",
+          "fileName": "option-g.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q16/option-g.svg",
+          "publicPath": "public/assets/questions/q16/option-g.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 G：左侧分叉线连接右侧空心圆。"
+        },
+        {
+          "id": "asset_q16_option_h",
+          "fileName": "option-h.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q16/option-h.svg",
+          "publicPath": "public/assets/questions/q16/option-h.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 H：左侧分叉线连接右侧深棕色实心圆。"
+        }
+      ],
+      "warnings": [
+        "分叉线端点角度和部分选项的旋转方向由照片估读，需后续精修 SVG 时复核。"
+      ]
+    },
+    {
+      "questionId": "q17",
+      "number": 17,
+      "sourceImage": "Image #1",
+      "title": "第【17】题｜图形规律推理",
+      "description": "观察 2×2 方格中三角形轮廓朝向与内部箭头方向的变化规律，选择问号处应出现的图形。",
+      "instruction": "点击你认为正确的选项。",
+      "structure": {
+        "type": "graphic_pattern",
+        "layout": {
+          "type": "grid",
+          "rows": 2,
+          "cols": 2
+        },
+        "stemCells": [
+          {
+            "row": 1,
+            "col": 1,
+            "role": "figure",
+            "assetFile": "stem-01-top-left.svg",
+            "alt": "题干小图 1：三角形轮廓内有一枚向下箭头。"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "role": "figure",
+            "assetFile": "stem-02-top-right.svg",
+            "alt": "题干小图 2：三角形轮廓内有一枚向上箭头。"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "role": "figure",
+            "assetFile": "stem-03-bottom-left.svg",
+            "alt": "题干小图 3：三角形轮廓内有一枚向上箭头。"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "role": "gap",
+            "assetFile": "gap-question.svg",
+            "alt": "问号空缺：深棕色问号居中显示。"
+          }
+        ],
+        "options": [
+          {
+            "key": "A",
+            "assetFile": "option-a.svg",
+            "alt": "选项 A：倒置三角形轮廓内有向下箭头。"
+          },
+          {
+            "key": "B",
+            "assetFile": "option-b.svg",
+            "alt": "选项 B：正置三角形轮廓内有向上箭头。"
+          },
+          {
+            "key": "C",
+            "assetFile": "option-c.svg",
+            "alt": "选项 C：倒置三角形轮廓内有向上箭头。"
+          },
+          {
+            "key": "D",
+            "assetFile": "option-d.svg",
+            "alt": "选项 D：倒置三角形轮廓内有竖向箭头线。"
+          },
+          {
+            "key": "E",
+            "assetFile": "option-e.svg",
+            "alt": "选项 E：正置三角形轮廓内有向下箭头。"
+          },
+          {
+            "key": "F",
+            "assetFile": "option-f.svg",
+            "alt": "选项 F：右指三角形轮廓内有向左箭头。"
+          },
+          {
+            "key": "G",
+            "assetFile": "option-g.svg",
+            "alt": "选项 G：右指三角形轮廓内有向右箭头。"
+          },
+          {
+            "key": "H",
+            "assetFile": "option-h.svg",
+            "alt": "选项 H：左指三角形轮廓内有向右箭头。"
+          }
+        ]
+      },
+      "assets": [
+        {
+          "id": "asset_q17_stem_overall",
+          "fileName": "stem-overall.svg",
+          "role": "stem-overall",
+          "docsPath": "docs/web-test-materials/q17/stem-overall.svg",
+          "publicPath": "public/assets/questions/q17/stem-overall.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干组合图整体：2×2 方格内前三格为三角形轮廓与内部箭头，右下格为问号空缺。"
+        },
+        {
+          "id": "asset_q17_stem_01_top_left",
+          "fileName": "stem-01-top-left.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q17/stem-01-top-left.svg",
+          "publicPath": "public/assets/questions/q17/stem-01-top-left.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 1：三角形轮廓内有一枚向下箭头。"
+        },
+        {
+          "id": "asset_q17_stem_02_top_right",
+          "fileName": "stem-02-top-right.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q17/stem-02-top-right.svg",
+          "publicPath": "public/assets/questions/q17/stem-02-top-right.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 2：三角形轮廓内有一枚向上箭头。"
+        },
+        {
+          "id": "asset_q17_stem_03_bottom_left",
+          "fileName": "stem-03-bottom-left.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q17/stem-03-bottom-left.svg",
+          "publicPath": "public/assets/questions/q17/stem-03-bottom-left.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 3：三角形轮廓内有一枚向上箭头。"
+        },
+        {
+          "id": "asset_q17_gap_question",
+          "fileName": "gap-question.svg",
+          "role": "gap",
+          "docsPath": "docs/web-test-materials/q17/gap-question.svg",
+          "publicPath": "public/assets/questions/q17/gap-question.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "问号空缺：深棕色问号居中显示。"
+        },
+        {
+          "id": "asset_q17_option_a",
+          "fileName": "option-a.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q17/option-a.svg",
+          "publicPath": "public/assets/questions/q17/option-a.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 A：倒置三角形轮廓内有向下箭头。"
+        },
+        {
+          "id": "asset_q17_option_b",
+          "fileName": "option-b.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q17/option-b.svg",
+          "publicPath": "public/assets/questions/q17/option-b.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 B：正置三角形轮廓内有向上箭头。"
+        },
+        {
+          "id": "asset_q17_option_c",
+          "fileName": "option-c.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q17/option-c.svg",
+          "publicPath": "public/assets/questions/q17/option-c.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 C：倒置三角形轮廓内有向上箭头。"
+        },
+        {
+          "id": "asset_q17_option_d",
+          "fileName": "option-d.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q17/option-d.svg",
+          "publicPath": "public/assets/questions/q17/option-d.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 D：倒置三角形轮廓内有竖向箭头线。"
+        },
+        {
+          "id": "asset_q17_option_e",
+          "fileName": "option-e.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q17/option-e.svg",
+          "publicPath": "public/assets/questions/q17/option-e.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 E：正置三角形轮廓内有向下箭头。"
+        },
+        {
+          "id": "asset_q17_option_f",
+          "fileName": "option-f.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q17/option-f.svg",
+          "publicPath": "public/assets/questions/q17/option-f.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 F：右指三角形轮廓内有向左箭头。"
+        },
+        {
+          "id": "asset_q17_option_g",
+          "fileName": "option-g.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q17/option-g.svg",
+          "publicPath": "public/assets/questions/q17/option-g.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 G：右指三角形轮廓内有向右箭头。"
+        },
+        {
+          "id": "asset_q17_option_h",
+          "fileName": "option-h.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q17/option-h.svg",
+          "publicPath": "public/assets/questions/q17/option-h.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 H：左指三角形轮廓内有向右箭头。"
+        }
+      ],
+      "warnings": [
+        "三角形朝向和箭头朝向受拍摄旋转影响，文字描述为当前图片可见近似。"
+      ]
+    },
+    {
+      "questionId": "q18",
+      "number": 18,
+      "sourceImage": "Image #1",
+      "title": "第【18】题｜图形规律推理",
+      "description": "观察 2×2 方格中十字坐标内空心圆与实心圆的位置变化规律，选择问号处应出现的图形。",
+      "instruction": "点击你认为正确的选项。",
+      "structure": {
+        "type": "graphic_pattern",
+        "layout": {
+          "type": "grid",
+          "rows": 2,
+          "cols": 2
+        },
+        "stemCells": [
+          {
+            "row": 1,
+            "col": 1,
+            "role": "figure",
+            "assetFile": "stem-01-top-left.svg",
+            "alt": "题干小图 1：十字坐标中上左象限为空心圆，上右象限为实心圆。"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "role": "figure",
+            "assetFile": "stem-02-top-right.svg",
+            "alt": "题干小图 2：十字坐标中上右象限为空心圆，下左象限为实心圆。"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "role": "figure",
+            "assetFile": "stem-03-bottom-left.svg",
+            "alt": "题干小图 3：十字坐标中左上或左下附近为实心圆，右下附近为空心圆。"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "role": "gap",
+            "assetFile": "gap-question.svg",
+            "alt": "问号空缺：深棕色问号居中显示。"
+          }
+        ],
+        "options": [
+          {
+            "key": "A",
+            "assetFile": "option-a.svg",
+            "alt": "选项 A：十字坐标上左象限为实心圆，下右象限为空心圆。"
+          },
+          {
+            "key": "B",
+            "assetFile": "option-b.svg",
+            "alt": "选项 B：十字坐标下左象限为实心圆，上右象限为空心圆。"
+          },
+          {
+            "key": "C",
+            "assetFile": "option-c.svg",
+            "alt": "选项 C：十字坐标下左象限为空心圆，上右象限为空心圆。"
+          },
+          {
+            "key": "D",
+            "assetFile": "option-d.svg",
+            "alt": "选项 D：十字坐标左下与右上附近均为实心圆。"
+          },
+          {
+            "key": "E",
+            "assetFile": "option-e.svg",
+            "alt": "选项 E：十字坐标上左与下右附近均为空心圆。"
+          },
+          {
+            "key": "F",
+            "assetFile": "option-f.svg",
+            "alt": "选项 F：十字坐标上左与下右附近均为实心圆。"
+          },
+          {
+            "key": "G",
+            "assetFile": "option-g.svg",
+            "alt": "选项 G：十字坐标右上为空心圆，左下为实心圆。"
+          },
+          {
+            "key": "H",
+            "assetFile": "option-h.svg",
+            "alt": "选项 H：十字坐标右上为实心圆，左下为空心圆。"
+          }
+        ]
+      },
+      "assets": [
+        {
+          "id": "asset_q18_stem_overall",
+          "fileName": "stem-overall.svg",
+          "role": "stem-overall",
+          "docsPath": "docs/web-test-materials/q18/stem-overall.svg",
+          "publicPath": "public/assets/questions/q18/stem-overall.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干组合图整体：2×2 方格内前三格为十字坐标和两枚圆点，右下格为问号空缺。"
+        },
+        {
+          "id": "asset_q18_stem_01_top_left",
+          "fileName": "stem-01-top-left.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q18/stem-01-top-left.svg",
+          "publicPath": "public/assets/questions/q18/stem-01-top-left.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 1：十字坐标中上左象限为空心圆，上右象限为实心圆。"
+        },
+        {
+          "id": "asset_q18_stem_02_top_right",
+          "fileName": "stem-02-top-right.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q18/stem-02-top-right.svg",
+          "publicPath": "public/assets/questions/q18/stem-02-top-right.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 2：十字坐标中上右象限为空心圆，下左象限为实心圆。"
+        },
+        {
+          "id": "asset_q18_stem_03_bottom_left",
+          "fileName": "stem-03-bottom-left.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q18/stem-03-bottom-left.svg",
+          "publicPath": "public/assets/questions/q18/stem-03-bottom-left.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 3：十字坐标中左上或左下附近为实心圆，右下附近为空心圆。"
+        },
+        {
+          "id": "asset_q18_gap_question",
+          "fileName": "gap-question.svg",
+          "role": "gap",
+          "docsPath": "docs/web-test-materials/q18/gap-question.svg",
+          "publicPath": "public/assets/questions/q18/gap-question.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "问号空缺：深棕色问号居中显示。"
+        },
+        {
+          "id": "asset_q18_option_a",
+          "fileName": "option-a.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q18/option-a.svg",
+          "publicPath": "public/assets/questions/q18/option-a.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 A：十字坐标上左象限为实心圆，下右象限为空心圆。"
+        },
+        {
+          "id": "asset_q18_option_b",
+          "fileName": "option-b.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q18/option-b.svg",
+          "publicPath": "public/assets/questions/q18/option-b.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 B：十字坐标下左象限为实心圆，上右象限为空心圆。"
+        },
+        {
+          "id": "asset_q18_option_c",
+          "fileName": "option-c.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q18/option-c.svg",
+          "publicPath": "public/assets/questions/q18/option-c.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 C：十字坐标下左象限为空心圆，上右象限为空心圆。"
+        },
+        {
+          "id": "asset_q18_option_d",
+          "fileName": "option-d.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q18/option-d.svg",
+          "publicPath": "public/assets/questions/q18/option-d.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 D：十字坐标左下与右上附近均为实心圆。"
+        },
+        {
+          "id": "asset_q18_option_e",
+          "fileName": "option-e.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q18/option-e.svg",
+          "publicPath": "public/assets/questions/q18/option-e.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 E：十字坐标上左与下右附近均为空心圆。"
+        },
+        {
+          "id": "asset_q18_option_f",
+          "fileName": "option-f.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q18/option-f.svg",
+          "publicPath": "public/assets/questions/q18/option-f.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 F：十字坐标上左与下右附近均为实心圆。"
+        },
+        {
+          "id": "asset_q18_option_g",
+          "fileName": "option-g.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q18/option-g.svg",
+          "publicPath": "public/assets/questions/q18/option-g.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 G：十字坐标右上为空心圆，左下为实心圆。"
+        },
+        {
+          "id": "asset_q18_option_h",
+          "fileName": "option-h.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q18/option-h.svg",
+          "publicPath": "public/assets/questions/q18/option-h.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 H：十字坐标右上为实心圆，左下为空心圆。"
+        }
+      ],
+      "warnings": [
+        "题干第 3 格和部分选项圆点落点受阴影与透视影响，需按原图复核象限。"
+      ]
+    },
+    {
+      "questionId": "q19",
+      "number": 19,
+      "sourceImage": "Image #2",
+      "title": "第【19】题｜图形规律推理",
+      "description": "观察 2×2 方格中十字坐标周围深棕色圆点数量和位置的变化规律，选择问号处应出现的图形。",
+      "instruction": "点击你认为正确的选项。",
+      "structure": {
+        "type": "graphic_pattern",
+        "layout": {
+          "type": "grid",
+          "rows": 2,
+          "cols": 2
+        },
+        "stemCells": [
+          {
+            "row": 1,
+            "col": 1,
+            "role": "figure",
+            "assetFile": "stem-01-top-left.svg",
+            "alt": "题干小图 1：十字坐标周围有三枚实心圆点，主要分布在上侧和左下侧。"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "role": "figure",
+            "assetFile": "stem-02-top-right.svg",
+            "alt": "题干小图 2：十字坐标周围有三枚实心圆点，主要分布在右侧和下侧。"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "role": "figure",
+            "assetFile": "stem-03-bottom-left.svg",
+            "alt": "题干小图 3：十字坐标周围有三枚实心圆点，分布在左侧与下侧附近。"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "role": "gap",
+            "assetFile": "gap-question.svg",
+            "alt": "问号空缺：深棕色问号居中显示。"
+          }
+        ],
+        "options": [
+          {
+            "key": "A",
+            "assetFile": "option-a.svg",
+            "alt": "选项 A：十字坐标上方左右两侧各有一枚实心圆点。"
+          },
+          {
+            "key": "B",
+            "assetFile": "option-b.svg",
+            "alt": "选项 B：十字坐标右上和下方各有一枚实心圆点。"
+          },
+          {
+            "key": "C",
+            "assetFile": "option-c.svg",
+            "alt": "选项 C：十字坐标左上和右下各有一枚实心圆点。"
+          },
+          {
+            "key": "D",
+            "assetFile": "option-d.svg",
+            "alt": "选项 D：十字坐标上方和左下附近各有一枚实心圆点。"
+          },
+          {
+            "key": "E",
+            "assetFile": "option-e.svg",
+            "alt": "选项 E：十字坐标左侧上下各一枚，并在右下附近有一枚实心圆点。"
+          },
+          {
+            "key": "F",
+            "assetFile": "option-f.svg",
+            "alt": "选项 F：十字坐标上方、左下、右下附近各有一枚实心圆点。"
+          },
+          {
+            "key": "G",
+            "assetFile": "option-g.svg",
+            "alt": "选项 G：十字坐标右上和下方附近各有一枚实心圆点。"
+          },
+          {
+            "key": "H",
+            "assetFile": "option-h.svg",
+            "alt": "选项 H：十字坐标左下和右下附近各有一枚实心圆点。"
+          }
+        ]
+      },
+      "assets": [
+        {
+          "id": "asset_q19_stem_overall",
+          "fileName": "stem-overall.svg",
+          "role": "stem-overall",
+          "docsPath": "docs/web-test-materials/q19/stem-overall.svg",
+          "publicPath": "public/assets/questions/q19/stem-overall.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干组合图整体：2×2 方格内前三格为十字坐标与多个深棕色圆点，右下格为问号空缺。"
+        },
+        {
+          "id": "asset_q19_stem_01_top_left",
+          "fileName": "stem-01-top-left.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q19/stem-01-top-left.svg",
+          "publicPath": "public/assets/questions/q19/stem-01-top-left.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 1：十字坐标周围有三枚实心圆点，主要分布在上侧和左下侧。"
+        },
+        {
+          "id": "asset_q19_stem_02_top_right",
+          "fileName": "stem-02-top-right.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q19/stem-02-top-right.svg",
+          "publicPath": "public/assets/questions/q19/stem-02-top-right.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 2：十字坐标周围有三枚实心圆点，主要分布在右侧和下侧。"
+        },
+        {
+          "id": "asset_q19_stem_03_bottom_left",
+          "fileName": "stem-03-bottom-left.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q19/stem-03-bottom-left.svg",
+          "publicPath": "public/assets/questions/q19/stem-03-bottom-left.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 3：十字坐标周围有三枚实心圆点，分布在左侧与下侧附近。"
+        },
+        {
+          "id": "asset_q19_gap_question",
+          "fileName": "gap-question.svg",
+          "role": "gap",
+          "docsPath": "docs/web-test-materials/q19/gap-question.svg",
+          "publicPath": "public/assets/questions/q19/gap-question.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "问号空缺：深棕色问号居中显示。"
+        },
+        {
+          "id": "asset_q19_option_a",
+          "fileName": "option-a.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q19/option-a.svg",
+          "publicPath": "public/assets/questions/q19/option-a.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 A：十字坐标上方左右两侧各有一枚实心圆点。"
+        },
+        {
+          "id": "asset_q19_option_b",
+          "fileName": "option-b.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q19/option-b.svg",
+          "publicPath": "public/assets/questions/q19/option-b.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 B：十字坐标右上和下方各有一枚实心圆点。"
+        },
+        {
+          "id": "asset_q19_option_c",
+          "fileName": "option-c.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q19/option-c.svg",
+          "publicPath": "public/assets/questions/q19/option-c.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 C：十字坐标左上和右下各有一枚实心圆点。"
+        },
+        {
+          "id": "asset_q19_option_d",
+          "fileName": "option-d.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q19/option-d.svg",
+          "publicPath": "public/assets/questions/q19/option-d.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 D：十字坐标上方和左下附近各有一枚实心圆点。"
+        },
+        {
+          "id": "asset_q19_option_e",
+          "fileName": "option-e.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q19/option-e.svg",
+          "publicPath": "public/assets/questions/q19/option-e.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 E：十字坐标左侧上下各一枚，并在右下附近有一枚实心圆点。"
+        },
+        {
+          "id": "asset_q19_option_f",
+          "fileName": "option-f.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q19/option-f.svg",
+          "publicPath": "public/assets/questions/q19/option-f.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 F：十字坐标上方、左下、右下附近各有一枚实心圆点。"
+        },
+        {
+          "id": "asset_q19_option_g",
+          "fileName": "option-g.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q19/option-g.svg",
+          "publicPath": "public/assets/questions/q19/option-g.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 G：十字坐标右上和下方附近各有一枚实心圆点。"
+        },
+        {
+          "id": "asset_q19_option_h",
+          "fileName": "option-h.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q19/option-h.svg",
+          "publicPath": "public/assets/questions/q19/option-h.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 H：十字坐标左下和右下附近各有一枚实心圆点。"
+        }
+      ],
+      "warnings": [
+        "q19 圆点较小且拍照角度倾斜，部分象限位置为近似描述。"
+      ]
+    },
+    {
+      "questionId": "q20",
+      "number": 20,
+      "sourceImage": "Image #2",
+      "title": "第【20】题｜图形规律推理",
+      "description": "观察 2×2 方格中外轮廓形状和斜线填充状态的变化规律，选择问号处应出现的图形。",
+      "instruction": "点击你认为正确的选项。",
+      "structure": {
+        "type": "graphic_pattern",
+        "layout": {
+          "type": "grid",
+          "rows": 2,
+          "cols": 2
+        },
+        "stemCells": [
+          {
+            "row": 1,
+            "col": 1,
+            "role": "figure",
+            "assetFile": "stem-01-top-left.svg",
+            "alt": "题干小图 1：空心正方形轮廓。"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "role": "figure",
+            "assetFile": "stem-02-top-right.svg",
+            "alt": "题干小图 2：正方形内部为斜线条纹填充。"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "role": "figure",
+            "assetFile": "stem-03-bottom-left.svg",
+            "alt": "题干小图 3：空心圆形轮廓。"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "role": "gap",
+            "assetFile": "gap-question.svg",
+            "alt": "问号空缺：深棕色问号居中显示。"
+          }
+        ],
+        "options": [
+          {
+            "key": "A",
+            "assetFile": "option-a.svg",
+            "alt": "选项 A：正方形内部为斜线条纹填充。"
+          },
+          {
+            "key": "B",
+            "assetFile": "option-b.svg",
+            "alt": "选项 B：空心正方形轮廓。"
+          },
+          {
+            "key": "C",
+            "assetFile": "option-c.svg",
+            "alt": "选项 C：正方形内部为交叉网格条纹填充。"
+          },
+          {
+            "key": "D",
+            "assetFile": "option-d.svg",
+            "alt": "选项 D：空心圆形轮廓。"
+          },
+          {
+            "key": "E",
+            "assetFile": "option-e.svg",
+            "alt": "选项 E：圆形内部为斜线条纹填充。"
+          },
+          {
+            "key": "F",
+            "assetFile": "option-f.svg",
+            "alt": "选项 F：圆形内部为竖向条纹填充。"
+          },
+          {
+            "key": "G",
+            "assetFile": "option-g.svg",
+            "alt": "选项 G：圆形内部为斜线条纹填充，条纹方向与 E 相近。"
+          },
+          {
+            "key": "H",
+            "assetFile": "option-h.svg",
+            "alt": "选项 H：圆形内部为交叉网格条纹填充。"
+          }
+        ]
+      },
+      "assets": [
+        {
+          "id": "asset_q20_stem_overall",
+          "fileName": "stem-overall.svg",
+          "role": "stem-overall",
+          "docsPath": "docs/web-test-materials/q20/stem-overall.svg",
+          "publicPath": "public/assets/questions/q20/stem-overall.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干组合图整体：2×2 方格内左上为空心正方形，右上为斜线填充正方形，左下为空心圆形，右下为问号空缺。"
+        },
+        {
+          "id": "asset_q20_stem_01_top_left",
+          "fileName": "stem-01-top-left.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q20/stem-01-top-left.svg",
+          "publicPath": "public/assets/questions/q20/stem-01-top-left.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 1：空心正方形轮廓。"
+        },
+        {
+          "id": "asset_q20_stem_02_top_right",
+          "fileName": "stem-02-top-right.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q20/stem-02-top-right.svg",
+          "publicPath": "public/assets/questions/q20/stem-02-top-right.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 2：正方形内部为斜线条纹填充。"
+        },
+        {
+          "id": "asset_q20_stem_03_bottom_left",
+          "fileName": "stem-03-bottom-left.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q20/stem-03-bottom-left.svg",
+          "publicPath": "public/assets/questions/q20/stem-03-bottom-left.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 3：空心圆形轮廓。"
+        },
+        {
+          "id": "asset_q20_gap_question",
+          "fileName": "gap-question.svg",
+          "role": "gap",
+          "docsPath": "docs/web-test-materials/q20/gap-question.svg",
+          "publicPath": "public/assets/questions/q20/gap-question.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "问号空缺：深棕色问号居中显示。"
+        },
+        {
+          "id": "asset_q20_option_a",
+          "fileName": "option-a.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q20/option-a.svg",
+          "publicPath": "public/assets/questions/q20/option-a.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 A：正方形内部为斜线条纹填充。"
+        },
+        {
+          "id": "asset_q20_option_b",
+          "fileName": "option-b.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q20/option-b.svg",
+          "publicPath": "public/assets/questions/q20/option-b.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 B：空心正方形轮廓。"
+        },
+        {
+          "id": "asset_q20_option_c",
+          "fileName": "option-c.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q20/option-c.svg",
+          "publicPath": "public/assets/questions/q20/option-c.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 C：正方形内部为交叉网格条纹填充。"
+        },
+        {
+          "id": "asset_q20_option_d",
+          "fileName": "option-d.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q20/option-d.svg",
+          "publicPath": "public/assets/questions/q20/option-d.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 D：空心圆形轮廓。"
+        },
+        {
+          "id": "asset_q20_option_e",
+          "fileName": "option-e.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q20/option-e.svg",
+          "publicPath": "public/assets/questions/q20/option-e.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 E：圆形内部为斜线条纹填充。"
+        },
+        {
+          "id": "asset_q20_option_f",
+          "fileName": "option-f.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q20/option-f.svg",
+          "publicPath": "public/assets/questions/q20/option-f.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 F：圆形内部为竖向条纹填充。"
+        },
+        {
+          "id": "asset_q20_option_g",
+          "fileName": "option-g.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q20/option-g.svg",
+          "publicPath": "public/assets/questions/q20/option-g.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 G：圆形内部为斜线条纹填充，条纹方向与 E 相近。"
+        },
+        {
+          "id": "asset_q20_option_h",
+          "fileName": "option-h.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q20/option-h.svg",
+          "publicPath": "public/assets/questions/q20/option-h.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 H：圆形内部为交叉网格条纹填充。"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "questionId": "q21",
+      "number": 21,
+      "sourceImage": "Image #2",
+      "title": "第【21】题｜图形规律推理",
+      "description": "观察 2×2 方格中折线箭头状轮廓的朝向变化规律，选择问号处应出现的图形。",
+      "instruction": "点击你认为正确的选项。",
+      "structure": {
+        "type": "graphic_pattern",
+        "layout": {
+          "type": "grid",
+          "rows": 2,
+          "cols": 2
+        },
+        "stemCells": [
+          {
+            "row": 1,
+            "col": 1,
+            "role": "figure",
+            "assetFile": "stem-01-top-left.svg",
+            "alt": "题干小图 1：折线轮廓呈向上或向右的尖角形。"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "role": "figure",
+            "assetFile": "stem-02-top-right.svg",
+            "alt": "题干小图 2：折线轮廓呈相邻方向旋转后的尖角形。"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "role": "figure",
+            "assetFile": "stem-03-bottom-left.svg",
+            "alt": "题干小图 3：折线轮廓呈另一方向的凹折尖角形。"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "role": "gap",
+            "assetFile": "gap-question.svg",
+            "alt": "问号空缺：深棕色问号居中显示。"
+          }
+        ],
+        "options": [
+          {
+            "key": "A",
+            "assetFile": "option-a.svg",
+            "alt": "选项 A：尖角向上的折线星角形轮廓。"
+          },
+          {
+            "key": "B",
+            "assetFile": "option-b.svg",
+            "alt": "选项 B：简单空心三角形轮廓，尖角向上。"
+          },
+          {
+            "key": "C",
+            "assetFile": "option-c.svg",
+            "alt": "选项 C：尖角向上、底部内凹的折线轮廓。"
+          },
+          {
+            "key": "D",
+            "assetFile": "option-d.svg",
+            "alt": "选项 D：尖角向左或向右的折线星角形轮廓。"
+          },
+          {
+            "key": "E",
+            "assetFile": "option-e.svg",
+            "alt": "选项 E：尖角向下的凹折箭头状轮廓。"
+          },
+          {
+            "key": "F",
+            "assetFile": "option-f.svg",
+            "alt": "选项 F：尖角向上的 V 形凹折轮廓。"
+          },
+          {
+            "key": "G",
+            "assetFile": "option-g.svg",
+            "alt": "选项 G：尖角向右的凹折箭头状轮廓。"
+          },
+          {
+            "key": "H",
+            "assetFile": "option-h.svg",
+            "alt": "选项 H：尖角向下或向左的折线箭头状轮廓。"
+          }
+        ]
+      },
+      "assets": [
+        {
+          "id": "asset_q21_stem_overall",
+          "fileName": "stem-overall.svg",
+          "role": "stem-overall",
+          "docsPath": "docs/web-test-materials/q21/stem-overall.svg",
+          "publicPath": "public/assets/questions/q21/stem-overall.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干组合图整体：2×2 方格内前三格为折线围成的箭头或凹折三角形轮廓，右下格为问号空缺。"
+        },
+        {
+          "id": "asset_q21_stem_01_top_left",
+          "fileName": "stem-01-top-left.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q21/stem-01-top-left.svg",
+          "publicPath": "public/assets/questions/q21/stem-01-top-left.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 1：折线轮廓呈向上或向右的尖角形。"
+        },
+        {
+          "id": "asset_q21_stem_02_top_right",
+          "fileName": "stem-02-top-right.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q21/stem-02-top-right.svg",
+          "publicPath": "public/assets/questions/q21/stem-02-top-right.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 2：折线轮廓呈相邻方向旋转后的尖角形。"
+        },
+        {
+          "id": "asset_q21_stem_03_bottom_left",
+          "fileName": "stem-03-bottom-left.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q21/stem-03-bottom-left.svg",
+          "publicPath": "public/assets/questions/q21/stem-03-bottom-left.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 3：折线轮廓呈另一方向的凹折尖角形。"
+        },
+        {
+          "id": "asset_q21_gap_question",
+          "fileName": "gap-question.svg",
+          "role": "gap",
+          "docsPath": "docs/web-test-materials/q21/gap-question.svg",
+          "publicPath": "public/assets/questions/q21/gap-question.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "问号空缺：深棕色问号居中显示。"
+        },
+        {
+          "id": "asset_q21_option_a",
+          "fileName": "option-a.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q21/option-a.svg",
+          "publicPath": "public/assets/questions/q21/option-a.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 A：尖角向上的折线星角形轮廓。"
+        },
+        {
+          "id": "asset_q21_option_b",
+          "fileName": "option-b.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q21/option-b.svg",
+          "publicPath": "public/assets/questions/q21/option-b.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 B：简单空心三角形轮廓，尖角向上。"
+        },
+        {
+          "id": "asset_q21_option_c",
+          "fileName": "option-c.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q21/option-c.svg",
+          "publicPath": "public/assets/questions/q21/option-c.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 C：尖角向上、底部内凹的折线轮廓。"
+        },
+        {
+          "id": "asset_q21_option_d",
+          "fileName": "option-d.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q21/option-d.svg",
+          "publicPath": "public/assets/questions/q21/option-d.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 D：尖角向左或向右的折线星角形轮廓。"
+        },
+        {
+          "id": "asset_q21_option_e",
+          "fileName": "option-e.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q21/option-e.svg",
+          "publicPath": "public/assets/questions/q21/option-e.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 E：尖角向下的凹折箭头状轮廓。"
+        },
+        {
+          "id": "asset_q21_option_f",
+          "fileName": "option-f.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q21/option-f.svg",
+          "publicPath": "public/assets/questions/q21/option-f.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 F：尖角向上的 V 形凹折轮廓。"
+        },
+        {
+          "id": "asset_q21_option_g",
+          "fileName": "option-g.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q21/option-g.svg",
+          "publicPath": "public/assets/questions/q21/option-g.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 G：尖角向右的凹折箭头状轮廓。"
+        },
+        {
+          "id": "asset_q21_option_h",
+          "fileName": "option-h.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q21/option-h.svg",
+          "publicPath": "public/assets/questions/q21/option-h.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 H：尖角向下或向左的折线箭头状轮廓。"
+        }
+      ],
+      "warnings": [
+        "q21 原图线条较浅且轮廓复杂，选项朝向为近似文字描述，需后续按原图重绘确认。"
+      ]
+    },
+    {
+      "questionId": "q22",
+      "number": 22,
+      "sourceImage": "Image #2",
+      "title": "第【22】题｜图形规律推理",
+      "description": "观察 2×2 方格中三角形与正方形外框、内部圆点空实和数量的变化规律，选择问号处应出现的图形。",
+      "instruction": "点击你认为正确的选项。",
+      "structure": {
+        "type": "graphic_pattern",
+        "layout": {
+          "type": "grid",
+          "rows": 2,
+          "cols": 2
+        },
+        "stemCells": [
+          {
+            "row": 1,
+            "col": 1,
+            "role": "figure",
+            "assetFile": "stem-01-top-left.svg",
+            "alt": "题干小图 1：三角形轮廓内有三枚空心圆点。"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "role": "figure",
+            "assetFile": "stem-02-top-right.svg",
+            "alt": "题干小图 2：三角形轮廓内有三枚深棕色实心圆点。"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "role": "figure",
+            "assetFile": "stem-03-bottom-left.svg",
+            "alt": "题干小图 3：正方形轮廓内有四枚空心圆点。"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "role": "gap",
+            "assetFile": "gap-question.svg",
+            "alt": "问号空缺：深棕色问号居中显示。"
+          }
+        ],
+        "options": [
+          {
+            "key": "A",
+            "assetFile": "option-a.svg",
+            "alt": "选项 A：三角形轮廓内有三枚空心圆点。"
+          },
+          {
+            "key": "B",
+            "assetFile": "option-b.svg",
+            "alt": "选项 B：三角形轮廓内有三枚深棕色实心圆点。"
+          },
+          {
+            "key": "C",
+            "assetFile": "option-c.svg",
+            "alt": "选项 C：三角形轮廓内有三枚空心圆点，排列方式与 A 略有不同。"
+          },
+          {
+            "key": "D",
+            "assetFile": "option-d.svg",
+            "alt": "选项 D：正方形轮廓内有四枚空心圆点。"
+          },
+          {
+            "key": "E",
+            "assetFile": "option-e.svg",
+            "alt": "选项 E：正方形轮廓内有四枚深棕色实心圆点。"
+          },
+          {
+            "key": "F",
+            "assetFile": "option-f.svg",
+            "alt": "选项 F：正方形轮廓内有三枚空心圆点。"
+          },
+          {
+            "key": "G",
+            "assetFile": "option-g.svg",
+            "alt": "选项 G：正方形轮廓内有五枚深棕色实心圆点。"
+          },
+          {
+            "key": "H",
+            "assetFile": "option-h.svg",
+            "alt": "选项 H：正方形轮廓内有五枚空心圆点。"
+          }
+        ]
+      },
+      "assets": [
+        {
+          "id": "asset_q22_stem_overall",
+          "fileName": "stem-overall.svg",
+          "role": "stem-overall",
+          "docsPath": "docs/web-test-materials/q22/stem-overall.svg",
+          "publicPath": "public/assets/questions/q22/stem-overall.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干组合图整体：2×2 方格内左上为带空心圆点的三角形，右上为带实心圆点的三角形，左下为带空心圆点的正方形，右下为问号空缺。"
+        },
+        {
+          "id": "asset_q22_stem_01_top_left",
+          "fileName": "stem-01-top-left.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q22/stem-01-top-left.svg",
+          "publicPath": "public/assets/questions/q22/stem-01-top-left.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 1：三角形轮廓内有三枚空心圆点。"
+        },
+        {
+          "id": "asset_q22_stem_02_top_right",
+          "fileName": "stem-02-top-right.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q22/stem-02-top-right.svg",
+          "publicPath": "public/assets/questions/q22/stem-02-top-right.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 2：三角形轮廓内有三枚深棕色实心圆点。"
+        },
+        {
+          "id": "asset_q22_stem_03_bottom_left",
+          "fileName": "stem-03-bottom-left.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q22/stem-03-bottom-left.svg",
+          "publicPath": "public/assets/questions/q22/stem-03-bottom-left.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 3：正方形轮廓内有四枚空心圆点。"
+        },
+        {
+          "id": "asset_q22_gap_question",
+          "fileName": "gap-question.svg",
+          "role": "gap",
+          "docsPath": "docs/web-test-materials/q22/gap-question.svg",
+          "publicPath": "public/assets/questions/q22/gap-question.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "问号空缺：深棕色问号居中显示。"
+        },
+        {
+          "id": "asset_q22_option_a",
+          "fileName": "option-a.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q22/option-a.svg",
+          "publicPath": "public/assets/questions/q22/option-a.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 A：三角形轮廓内有三枚空心圆点。"
+        },
+        {
+          "id": "asset_q22_option_b",
+          "fileName": "option-b.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q22/option-b.svg",
+          "publicPath": "public/assets/questions/q22/option-b.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 B：三角形轮廓内有三枚深棕色实心圆点。"
+        },
+        {
+          "id": "asset_q22_option_c",
+          "fileName": "option-c.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q22/option-c.svg",
+          "publicPath": "public/assets/questions/q22/option-c.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 C：三角形轮廓内有三枚空心圆点，排列方式与 A 略有不同。"
+        },
+        {
+          "id": "asset_q22_option_d",
+          "fileName": "option-d.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q22/option-d.svg",
+          "publicPath": "public/assets/questions/q22/option-d.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 D：正方形轮廓内有四枚空心圆点。"
+        },
+        {
+          "id": "asset_q22_option_e",
+          "fileName": "option-e.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q22/option-e.svg",
+          "publicPath": "public/assets/questions/q22/option-e.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 E：正方形轮廓内有四枚深棕色实心圆点。"
+        },
+        {
+          "id": "asset_q22_option_f",
+          "fileName": "option-f.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q22/option-f.svg",
+          "publicPath": "public/assets/questions/q22/option-f.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 F：正方形轮廓内有三枚空心圆点。"
+        },
+        {
+          "id": "asset_q22_option_g",
+          "fileName": "option-g.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q22/option-g.svg",
+          "publicPath": "public/assets/questions/q22/option-g.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 G：正方形轮廓内有五枚深棕色实心圆点。"
+        },
+        {
+          "id": "asset_q22_option_h",
+          "fileName": "option-h.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q22/option-h.svg",
+          "publicPath": "public/assets/questions/q22/option-h.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 H：正方形轮廓内有五枚空心圆点。"
+        }
+      ],
+      "warnings": [
+        "底部选项局部有阴影，圆点数量已按可见图形记录，仍建议复核。"
+      ]
+    },
+    {
+      "questionId": "q23",
+      "number": 23,
+      "sourceImage": "Image #3",
+      "title": "第【23】题｜图形规律推理",
+      "description": "观察 2×2 方格中括线、圆形或方形标记、三角箭头的组合变化规律，选择问号处应出现的图形。",
+      "instruction": "点击你认为正确的选项。",
+      "structure": {
+        "type": "graphic_pattern",
+        "layout": {
+          "type": "grid",
+          "rows": 2,
+          "cols": 2
+        },
+        "stemCells": [
+          {
+            "row": 1,
+            "col": 1,
+            "role": "figure",
+            "assetFile": "stem-01-top-left.svg",
+            "alt": "题干小图 1：括线旁有空心圆，另有深棕色实心三角位于上方。"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "role": "figure",
+            "assetFile": "stem-02-top-right.svg",
+            "alt": "题干小图 2：括线旁有深棕色实心圆，右侧有深棕色实心三角。"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "role": "figure",
+            "assetFile": "stem-03-bottom-left.svg",
+            "alt": "题干小图 3：括线旁有空心方形，另有深棕色实心三角位于下方。"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "role": "gap",
+            "assetFile": "gap-question.svg",
+            "alt": "问号空缺：深棕色问号居中显示。"
+          }
+        ],
+        "options": [
+          {
+            "key": "A",
+            "assetFile": "option-a.svg",
+            "alt": "选项 A：括线连接深棕色实心方块，右侧为空心三角。"
+          },
+          {
+            "key": "B",
+            "assetFile": "option-b.svg",
+            "alt": "选项 B：深棕色实心方块与深棕色实心三角横向排列。"
+          },
+          {
+            "key": "C",
+            "assetFile": "option-c.svg",
+            "alt": "选项 C：括线连接深棕色实心方块，右侧无明显三角。"
+          },
+          {
+            "key": "D",
+            "assetFile": "option-d.svg",
+            "alt": "选项 D：深棕色实心方块右侧接深棕色实心三角。"
+          },
+          {
+            "key": "E",
+            "assetFile": "option-e.svg",
+            "alt": "选项 E：深棕色实心左指三角、空心方块与括线组合。"
+          },
+          {
+            "key": "F",
+            "assetFile": "option-f.svg",
+            "alt": "选项 F：空心左指三角、空心方块与括线组合。"
+          },
+          {
+            "key": "G",
+            "assetFile": "option-g.svg",
+            "alt": "选项 G：空心左指三角、深棕色实心方块与括线组合。"
+          },
+          {
+            "key": "H",
+            "assetFile": "option-h.svg",
+            "alt": "选项 H：深棕色实心下指三角、深棕色实心方块与括线组合。"
+          }
+        ]
+      },
+      "assets": [
+        {
+          "id": "asset_q23_stem_overall",
+          "fileName": "stem-overall.svg",
+          "role": "stem-overall",
+          "docsPath": "docs/web-test-materials/q23/stem-overall.svg",
+          "publicPath": "public/assets/questions/q23/stem-overall.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干组合图整体：2×2 方格内前三格为括线、圆/方标记和实心三角的组合，右下格为问号空缺。"
+        },
+        {
+          "id": "asset_q23_stem_01_top_left",
+          "fileName": "stem-01-top-left.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q23/stem-01-top-left.svg",
+          "publicPath": "public/assets/questions/q23/stem-01-top-left.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 1：括线旁有空心圆，另有深棕色实心三角位于上方。"
+        },
+        {
+          "id": "asset_q23_stem_02_top_right",
+          "fileName": "stem-02-top-right.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q23/stem-02-top-right.svg",
+          "publicPath": "public/assets/questions/q23/stem-02-top-right.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 2：括线旁有深棕色实心圆，右侧有深棕色实心三角。"
+        },
+        {
+          "id": "asset_q23_stem_03_bottom_left",
+          "fileName": "stem-03-bottom-left.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q23/stem-03-bottom-left.svg",
+          "publicPath": "public/assets/questions/q23/stem-03-bottom-left.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 3：括线旁有空心方形，另有深棕色实心三角位于下方。"
+        },
+        {
+          "id": "asset_q23_gap_question",
+          "fileName": "gap-question.svg",
+          "role": "gap",
+          "docsPath": "docs/web-test-materials/q23/gap-question.svg",
+          "publicPath": "public/assets/questions/q23/gap-question.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "问号空缺：深棕色问号居中显示。"
+        },
+        {
+          "id": "asset_q23_option_a",
+          "fileName": "option-a.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q23/option-a.svg",
+          "publicPath": "public/assets/questions/q23/option-a.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 A：括线连接深棕色实心方块，右侧为空心三角。"
+        },
+        {
+          "id": "asset_q23_option_b",
+          "fileName": "option-b.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q23/option-b.svg",
+          "publicPath": "public/assets/questions/q23/option-b.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 B：深棕色实心方块与深棕色实心三角横向排列。"
+        },
+        {
+          "id": "asset_q23_option_c",
+          "fileName": "option-c.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q23/option-c.svg",
+          "publicPath": "public/assets/questions/q23/option-c.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 C：括线连接深棕色实心方块，右侧无明显三角。"
+        },
+        {
+          "id": "asset_q23_option_d",
+          "fileName": "option-d.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q23/option-d.svg",
+          "publicPath": "public/assets/questions/q23/option-d.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 D：深棕色实心方块右侧接深棕色实心三角。"
+        },
+        {
+          "id": "asset_q23_option_e",
+          "fileName": "option-e.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q23/option-e.svg",
+          "publicPath": "public/assets/questions/q23/option-e.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 E：深棕色实心左指三角、空心方块与括线组合。"
+        },
+        {
+          "id": "asset_q23_option_f",
+          "fileName": "option-f.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q23/option-f.svg",
+          "publicPath": "public/assets/questions/q23/option-f.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 F：空心左指三角、空心方块与括线组合。"
+        },
+        {
+          "id": "asset_q23_option_g",
+          "fileName": "option-g.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q23/option-g.svg",
+          "publicPath": "public/assets/questions/q23/option-g.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 G：空心左指三角、深棕色实心方块与括线组合。"
+        },
+        {
+          "id": "asset_q23_option_h",
+          "fileName": "option-h.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q23/option-h.svg",
+          "publicPath": "public/assets/questions/q23/option-h.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 H：深棕色实心下指三角、深棕色实心方块与括线组合。"
+        }
+      ],
+      "warnings": [
+        "q23 构件较小且角度复杂，括线开口方向、三角朝向和空实状态均需后续按原图复核。"
+      ]
+    },
+    {
+      "questionId": "q24",
+      "number": 24,
+      "sourceImage": "Image #3",
+      "title": "第【24】题｜图形规律推理",
+      "description": "观察 2×2 方格中斜线填充 L 形块的旋转或翻转变化规律，选择问号处应出现的图形。",
+      "instruction": "点击你认为正确的选项。",
+      "structure": {
+        "type": "graphic_pattern",
+        "layout": {
+          "type": "grid",
+          "rows": 2,
+          "cols": 2
+        },
+        "stemCells": [
+          {
+            "row": 1,
+            "col": 1,
+            "role": "figure",
+            "assetFile": "stem-01-top-left.svg",
+            "alt": "题干小图 1：斜线填充 L 形块，缺口位于右上附近。"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "role": "figure",
+            "assetFile": "stem-02-top-right.svg",
+            "alt": "题干小图 2：斜线填充 L 形块，整体相对小图 1 旋转。"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "role": "figure",
+            "assetFile": "stem-03-bottom-left.svg",
+            "alt": "题干小图 3：斜线填充 L 形块，缺口位于左上或右上相邻方向。"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "role": "gap",
+            "assetFile": "gap-question.svg",
+            "alt": "问号空缺：深棕色问号居中显示。"
+          }
+        ],
+        "options": [
+          {
+            "key": "A",
+            "assetFile": "option-a.svg",
+            "alt": "选项 A：斜线填充 L 形块，竖段在左侧、横段在上侧。"
+          },
+          {
+            "key": "B",
+            "assetFile": "option-b.svg",
+            "alt": "选项 B：斜线填充 L 形块，竖段在左侧、横段在下侧。"
+          },
+          {
+            "key": "C",
+            "assetFile": "option-c.svg",
+            "alt": "选项 C：斜线填充 L 形块，横段在上侧、竖段在右侧。"
+          },
+          {
+            "key": "D",
+            "assetFile": "option-d.svg",
+            "alt": "选项 D：斜线填充 L 形块，整体呈右上拐角。"
+          },
+          {
+            "key": "E",
+            "assetFile": "option-e.svg",
+            "alt": "选项 E：浅色斜线填充 L 形块，整体较淡。"
+          },
+          {
+            "key": "F",
+            "assetFile": "option-f.svg",
+            "alt": "选项 F：斜线填充 L 形块，整体呈下方拐角。"
+          },
+          {
+            "key": "G",
+            "assetFile": "option-g.svg",
+            "alt": "选项 G：空心 L 形轮廓，无斜线填充。"
+          },
+          {
+            "key": "H",
+            "assetFile": "option-h.svg",
+            "alt": "选项 H：深棕色实心 L 形块。"
+          }
+        ]
+      },
+      "assets": [
+        {
+          "id": "asset_q24_stem_overall",
+          "fileName": "stem-overall.svg",
+          "role": "stem-overall",
+          "docsPath": "docs/web-test-materials/q24/stem-overall.svg",
+          "publicPath": "public/assets/questions/q24/stem-overall.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干组合图整体：2×2 方格内前三格为斜线填充的 L 形块，右下格为问号空缺。"
+        },
+        {
+          "id": "asset_q24_stem_01_top_left",
+          "fileName": "stem-01-top-left.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q24/stem-01-top-left.svg",
+          "publicPath": "public/assets/questions/q24/stem-01-top-left.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 1：斜线填充 L 形块，缺口位于右上附近。"
+        },
+        {
+          "id": "asset_q24_stem_02_top_right",
+          "fileName": "stem-02-top-right.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q24/stem-02-top-right.svg",
+          "publicPath": "public/assets/questions/q24/stem-02-top-right.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 2：斜线填充 L 形块，整体相对小图 1 旋转。"
+        },
+        {
+          "id": "asset_q24_stem_03_bottom_left",
+          "fileName": "stem-03-bottom-left.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q24/stem-03-bottom-left.svg",
+          "publicPath": "public/assets/questions/q24/stem-03-bottom-left.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 3：斜线填充 L 形块，缺口位于左上或右上相邻方向。"
+        },
+        {
+          "id": "asset_q24_gap_question",
+          "fileName": "gap-question.svg",
+          "role": "gap",
+          "docsPath": "docs/web-test-materials/q24/gap-question.svg",
+          "publicPath": "public/assets/questions/q24/gap-question.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "问号空缺：深棕色问号居中显示。"
+        },
+        {
+          "id": "asset_q24_option_a",
+          "fileName": "option-a.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q24/option-a.svg",
+          "publicPath": "public/assets/questions/q24/option-a.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 A：斜线填充 L 形块，竖段在左侧、横段在上侧。"
+        },
+        {
+          "id": "asset_q24_option_b",
+          "fileName": "option-b.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q24/option-b.svg",
+          "publicPath": "public/assets/questions/q24/option-b.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 B：斜线填充 L 形块，竖段在左侧、横段在下侧。"
+        },
+        {
+          "id": "asset_q24_option_c",
+          "fileName": "option-c.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q24/option-c.svg",
+          "publicPath": "public/assets/questions/q24/option-c.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 C：斜线填充 L 形块，横段在上侧、竖段在右侧。"
+        },
+        {
+          "id": "asset_q24_option_d",
+          "fileName": "option-d.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q24/option-d.svg",
+          "publicPath": "public/assets/questions/q24/option-d.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 D：斜线填充 L 形块，整体呈右上拐角。"
+        },
+        {
+          "id": "asset_q24_option_e",
+          "fileName": "option-e.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q24/option-e.svg",
+          "publicPath": "public/assets/questions/q24/option-e.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 E：浅色斜线填充 L 形块，整体较淡。"
+        },
+        {
+          "id": "asset_q24_option_f",
+          "fileName": "option-f.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q24/option-f.svg",
+          "publicPath": "public/assets/questions/q24/option-f.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 F：斜线填充 L 形块，整体呈下方拐角。"
+        },
+        {
+          "id": "asset_q24_option_g",
+          "fileName": "option-g.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q24/option-g.svg",
+          "publicPath": "public/assets/questions/q24/option-g.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 G：空心 L 形轮廓，无斜线填充。"
+        },
+        {
+          "id": "asset_q24_option_h",
+          "fileName": "option-h.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q24/option-h.svg",
+          "publicPath": "public/assets/questions/q24/option-h.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 H：深棕色实心 L 形块。"
+        }
+      ],
+      "warnings": [
+        "q24 拍摄阴影导致选项 E 和部分斜线较淡，L 形旋转方向需复核后精修。"
+      ]
+    },
+    {
+      "questionId": "q25",
+      "number": 25,
+      "sourceImage": "Image #3",
+      "title": "第【25】题｜图形规律推理",
+      "description": "观察 2×2 方格中三角形朝向、内部两枚圆点位置与空实状态的变化规律，选择问号处应出现的图形。",
+      "instruction": "点击你认为正确的选项。",
+      "structure": {
+        "type": "graphic_pattern",
+        "layout": {
+          "type": "grid",
+          "rows": 2,
+          "cols": 2
+        },
+        "stemCells": [
+          {
+            "row": 1,
+            "col": 1,
+            "role": "figure",
+            "assetFile": "stem-01-top-left.svg",
+            "alt": "题干小图 1：三角形轮廓内有两枚深棕色实心圆点，圆点靠右侧上下排列。"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "role": "figure",
+            "assetFile": "stem-02-top-right.svg",
+            "alt": "题干小图 2：三角形轮廓内有两枚空心圆点。"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "role": "figure",
+            "assetFile": "stem-03-bottom-left.svg",
+            "alt": "题干小图 3：三角形轮廓内有两枚空心圆点，排列方向与小图 2 不同。"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "role": "gap",
+            "assetFile": "gap-question.svg",
+            "alt": "问号空缺：深棕色问号居中显示。"
+          }
+        ],
+        "options": [
+          {
+            "key": "A",
+            "assetFile": "option-a.svg",
+            "alt": "选项 A：正置三角形内有两枚深棕色实心圆点，圆点靠上或靠左排列。"
+          },
+          {
+            "key": "B",
+            "assetFile": "option-b.svg",
+            "alt": "选项 B：右指三角形内有两枚深棕色实心圆点。"
+          },
+          {
+            "key": "C",
+            "assetFile": "option-c.svg",
+            "alt": "选项 C：正置三角形内有两枚空心圆点。"
+          },
+          {
+            "key": "D",
+            "assetFile": "option-d.svg",
+            "alt": "选项 D：右指三角形内有两枚深棕色实心圆点，圆点纵向排列。"
+          },
+          {
+            "key": "E",
+            "assetFile": "option-e.svg",
+            "alt": "选项 E：倒置三角形内有两枚深棕色实心圆点。"
+          },
+          {
+            "key": "F",
+            "assetFile": "option-f.svg",
+            "alt": "选项 F：三角形内有两枚深棕色实心圆点，圆点分布在左右两侧。"
+          },
+          {
+            "key": "G",
+            "assetFile": "option-g.svg",
+            "alt": "选项 G：倒置三角形内有两枚空心圆点。"
+          },
+          {
+            "key": "H",
+            "assetFile": "option-h.svg",
+            "alt": "选项 H：右指三角形内有两枚空心圆点。"
+          }
+        ]
+      },
+      "assets": [
+        {
+          "id": "asset_q25_stem_overall",
+          "fileName": "stem-overall.svg",
+          "role": "stem-overall",
+          "docsPath": "docs/web-test-materials/q25/stem-overall.svg",
+          "publicPath": "public/assets/questions/q25/stem-overall.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干组合图整体：2×2 方格内前三格为三角形轮廓和两枚圆点，右下格为问号空缺。"
+        },
+        {
+          "id": "asset_q25_stem_01_top_left",
+          "fileName": "stem-01-top-left.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q25/stem-01-top-left.svg",
+          "publicPath": "public/assets/questions/q25/stem-01-top-left.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 1：三角形轮廓内有两枚深棕色实心圆点，圆点靠右侧上下排列。"
+        },
+        {
+          "id": "asset_q25_stem_02_top_right",
+          "fileName": "stem-02-top-right.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q25/stem-02-top-right.svg",
+          "publicPath": "public/assets/questions/q25/stem-02-top-right.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 2：三角形轮廓内有两枚空心圆点。"
+        },
+        {
+          "id": "asset_q25_stem_03_bottom_left",
+          "fileName": "stem-03-bottom-left.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q25/stem-03-bottom-left.svg",
+          "publicPath": "public/assets/questions/q25/stem-03-bottom-left.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 3：三角形轮廓内有两枚空心圆点，排列方向与小图 2 不同。"
+        },
+        {
+          "id": "asset_q25_gap_question",
+          "fileName": "gap-question.svg",
+          "role": "gap",
+          "docsPath": "docs/web-test-materials/q25/gap-question.svg",
+          "publicPath": "public/assets/questions/q25/gap-question.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "问号空缺：深棕色问号居中显示。"
+        },
+        {
+          "id": "asset_q25_option_a",
+          "fileName": "option-a.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q25/option-a.svg",
+          "publicPath": "public/assets/questions/q25/option-a.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 A：正置三角形内有两枚深棕色实心圆点，圆点靠上或靠左排列。"
+        },
+        {
+          "id": "asset_q25_option_b",
+          "fileName": "option-b.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q25/option-b.svg",
+          "publicPath": "public/assets/questions/q25/option-b.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 B：右指三角形内有两枚深棕色实心圆点。"
+        },
+        {
+          "id": "asset_q25_option_c",
+          "fileName": "option-c.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q25/option-c.svg",
+          "publicPath": "public/assets/questions/q25/option-c.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 C：正置三角形内有两枚空心圆点。"
+        },
+        {
+          "id": "asset_q25_option_d",
+          "fileName": "option-d.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q25/option-d.svg",
+          "publicPath": "public/assets/questions/q25/option-d.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 D：右指三角形内有两枚深棕色实心圆点，圆点纵向排列。"
+        },
+        {
+          "id": "asset_q25_option_e",
+          "fileName": "option-e.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q25/option-e.svg",
+          "publicPath": "public/assets/questions/q25/option-e.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 E：倒置三角形内有两枚深棕色实心圆点。"
+        },
+        {
+          "id": "asset_q25_option_f",
+          "fileName": "option-f.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q25/option-f.svg",
+          "publicPath": "public/assets/questions/q25/option-f.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 F：三角形内有两枚深棕色实心圆点，圆点分布在左右两侧。"
+        },
+        {
+          "id": "asset_q25_option_g",
+          "fileName": "option-g.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q25/option-g.svg",
+          "publicPath": "public/assets/questions/q25/option-g.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 G：倒置三角形内有两枚空心圆点。"
+        },
+        {
+          "id": "asset_q25_option_h",
+          "fileName": "option-h.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q25/option-h.svg",
+          "publicPath": "public/assets/questions/q25/option-h.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 H：右指三角形内有两枚空心圆点。"
+        }
+      ],
+      "warnings": [
+        "q25 三角形方向和圆点位置受页面旋转影响，当前为近似描述。"
+      ]
+    },
+    {
+      "questionId": "q26",
+      "number": 26,
+      "sourceImage": "Image #3",
+      "title": "第【26】题｜图形规律推理",
+      "description": "观察 2×2 方格中方形或菱形外框内 a、b 字母位置的变化规律，选择问号处应出现的图形。",
+      "instruction": "点击你认为正确的选项。",
+      "structure": {
+        "type": "graphic_pattern",
+        "layout": {
+          "type": "grid",
+          "rows": 2,
+          "cols": 2
+        },
+        "stemCells": [
+          {
+            "row": 1,
+            "col": 1,
+            "role": "figure",
+            "assetFile": "stem-01-top-left.svg",
+            "alt": "题干小图 1：菱形框内 a 位于上方偏右，b 位于下方偏左。"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "role": "figure",
+            "assetFile": "stem-02-top-right.svg",
+            "alt": "题干小图 2：外方框内有内方框，a、b 分别位于内框上下或左右相对位置。"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "role": "figure",
+            "assetFile": "stem-03-bottom-left.svg",
+            "alt": "题干小图 3：方形框内 a 位于上方偏左，b 位于下方偏右。"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "role": "gap",
+            "assetFile": "gap-question.svg",
+            "alt": "问号空缺：深棕色问号居中显示。"
+          }
+        ],
+        "options": [
+          {
+            "key": "A",
+            "assetFile": "option-a.svg",
+            "alt": "选项 A：方形框内 a、b 横向排列。"
+          },
+          {
+            "key": "B",
+            "assetFile": "option-b.svg",
+            "alt": "选项 B：菱形框内 b 位于上方，a 位于下方。"
+          },
+          {
+            "key": "C",
+            "assetFile": "option-c.svg",
+            "alt": "选项 C：方形框内 b 位于左侧，a 位于右侧。"
+          },
+          {
+            "key": "D",
+            "assetFile": "option-d.svg",
+            "alt": "选项 D：菱形框内 a 位于上方，b 位于下方。"
+          },
+          {
+            "key": "E",
+            "assetFile": "option-e.svg",
+            "alt": "选项 E：菱形框内 a、b 横向排列。"
+          },
+          {
+            "key": "F",
+            "assetFile": "option-f.svg",
+            "alt": "选项 F：菱形框内 a、b 横向排列，顺序与 E 相反。"
+          },
+          {
+            "key": "G",
+            "assetFile": "option-g.svg",
+            "alt": "选项 G：方形框内 a 位于右上附近，b 位于左下附近。"
+          },
+          {
+            "key": "H",
+            "assetFile": "option-h.svg",
+            "alt": "选项 H：菱形框内 b 位于左上附近，a 位于右下附近。"
+          }
+        ]
+      },
+      "assets": [
+        {
+          "id": "asset_q26_stem_overall",
+          "fileName": "stem-overall.svg",
+          "role": "stem-overall",
+          "docsPath": "docs/web-test-materials/q26/stem-overall.svg",
+          "publicPath": "public/assets/questions/q26/stem-overall.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干组合图整体：2×2 方格内前三格为方形或菱形框中的 a、b 字母，右下格为问号空缺。"
+        },
+        {
+          "id": "asset_q26_stem_01_top_left",
+          "fileName": "stem-01-top-left.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q26/stem-01-top-left.svg",
+          "publicPath": "public/assets/questions/q26/stem-01-top-left.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 1：菱形框内 a 位于上方偏右，b 位于下方偏左。"
+        },
+        {
+          "id": "asset_q26_stem_02_top_right",
+          "fileName": "stem-02-top-right.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q26/stem-02-top-right.svg",
+          "publicPath": "public/assets/questions/q26/stem-02-top-right.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 2：外方框内有内方框，a、b 分别位于内框上下或左右相对位置。"
+        },
+        {
+          "id": "asset_q26_stem_03_bottom_left",
+          "fileName": "stem-03-bottom-left.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q26/stem-03-bottom-left.svg",
+          "publicPath": "public/assets/questions/q26/stem-03-bottom-left.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 3：方形框内 a 位于上方偏左，b 位于下方偏右。"
+        },
+        {
+          "id": "asset_q26_gap_question",
+          "fileName": "gap-question.svg",
+          "role": "gap",
+          "docsPath": "docs/web-test-materials/q26/gap-question.svg",
+          "publicPath": "public/assets/questions/q26/gap-question.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "问号空缺：深棕色问号居中显示。"
+        },
+        {
+          "id": "asset_q26_option_a",
+          "fileName": "option-a.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q26/option-a.svg",
+          "publicPath": "public/assets/questions/q26/option-a.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 A：方形框内 a、b 横向排列。"
+        },
+        {
+          "id": "asset_q26_option_b",
+          "fileName": "option-b.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q26/option-b.svg",
+          "publicPath": "public/assets/questions/q26/option-b.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 B：菱形框内 b 位于上方，a 位于下方。"
+        },
+        {
+          "id": "asset_q26_option_c",
+          "fileName": "option-c.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q26/option-c.svg",
+          "publicPath": "public/assets/questions/q26/option-c.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 C：方形框内 b 位于左侧，a 位于右侧。"
+        },
+        {
+          "id": "asset_q26_option_d",
+          "fileName": "option-d.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q26/option-d.svg",
+          "publicPath": "public/assets/questions/q26/option-d.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 D：菱形框内 a 位于上方，b 位于下方。"
+        },
+        {
+          "id": "asset_q26_option_e",
+          "fileName": "option-e.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q26/option-e.svg",
+          "publicPath": "public/assets/questions/q26/option-e.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 E：菱形框内 a、b 横向排列。"
+        },
+        {
+          "id": "asset_q26_option_f",
+          "fileName": "option-f.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q26/option-f.svg",
+          "publicPath": "public/assets/questions/q26/option-f.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 F：菱形框内 a、b 横向排列，顺序与 E 相反。"
+        },
+        {
+          "id": "asset_q26_option_g",
+          "fileName": "option-g.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q26/option-g.svg",
+          "publicPath": "public/assets/questions/q26/option-g.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 G：方形框内 a 位于右上附近，b 位于左下附近。"
+        },
+        {
+          "id": "asset_q26_option_h",
+          "fileName": "option-h.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q26/option-h.svg",
+          "publicPath": "public/assets/questions/q26/option-h.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 H：菱形框内 b 位于左上附近，a 位于右下附近。"
+        }
+      ],
+      "warnings": [
+        "q26 字母较小且部分被页面阴影影响，a、b 的具体角位需原图复核。"
+      ]
+    },
+    {
+      "questionId": "q27",
+      "number": 27,
+      "sourceImage": "Image #4",
+      "title": "第【27】题｜图形规律推理",
+      "description": "观察 2×2 方格中分割六边形内圆点所在分区与空实状态的变化规律，选择问号处应出现的图形。",
+      "instruction": "点击你认为正确的选项。",
+      "structure": {
+        "type": "graphic_pattern",
+        "layout": {
+          "type": "grid",
+          "rows": 2,
+          "cols": 2
+        },
+        "stemCells": [
+          {
+            "row": 1,
+            "col": 1,
+            "role": "figure",
+            "assetFile": "stem-01-top-left.svg",
+            "alt": "题干小图 1：六边形被斜线分割，深棕色实心圆点位于上部偏左分区。"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "role": "figure",
+            "assetFile": "stem-02-top-right.svg",
+            "alt": "题干小图 2：六边形被斜线分割，深棕色实心圆点位于上部或右上分区。"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "role": "figure",
+            "assetFile": "stem-03-bottom-left.svg",
+            "alt": "题干小图 3：六边形被斜线分割，深棕色实心圆点位于下部偏右分区。"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "role": "gap",
+            "assetFile": "gap-question.svg",
+            "alt": "问号空缺：深棕色问号居中显示。"
+          }
+        ],
+        "options": [
+          {
+            "key": "A",
+            "assetFile": "option-a.svg",
+            "alt": "选项 A：分割六边形内有一枚空心圆点，圆点位于右上附近。"
+          },
+          {
+            "key": "B",
+            "assetFile": "option-b.svg",
+            "alt": "选项 B：分割六边形内有一枚空心圆点，圆点位于右下附近。"
+          },
+          {
+            "key": "C",
+            "assetFile": "option-c.svg",
+            "alt": "选项 C：分割六边形内有一枚空心圆点，圆点位于左下附近。"
+          },
+          {
+            "key": "D",
+            "assetFile": "option-d.svg",
+            "alt": "选项 D：分割六边形内有一枚空心圆点，圆点位于中央或上方分区。"
+          },
+          {
+            "key": "E",
+            "assetFile": "option-e.svg",
+            "alt": "选项 E：分割六边形内有一枚深棕色实心圆点，圆点位于右上附近。"
+          },
+          {
+            "key": "F",
+            "assetFile": "option-f.svg",
+            "alt": "选项 F：分割六边形内有一枚深棕色实心圆点，圆点位于右下附近。"
+          },
+          {
+            "key": "G",
+            "assetFile": "option-g.svg",
+            "alt": "选项 G：分割六边形内有一枚深棕色实心圆点，圆点位于左下附近。"
+          },
+          {
+            "key": "H",
+            "assetFile": "option-h.svg",
+            "alt": "选项 H：分割六边形内有一枚深棕色实心圆点，圆点位于左上附近。"
+          }
+        ]
+      },
+      "assets": [
+        {
+          "id": "asset_q27_stem_overall",
+          "fileName": "stem-overall.svg",
+          "role": "stem-overall",
+          "docsPath": "docs/web-test-materials/q27/stem-overall.svg",
+          "publicPath": "public/assets/questions/q27/stem-overall.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干组合图整体：2×2 方格内前三格为分割六边形和一枚圆点，右下格为问号空缺。"
+        },
+        {
+          "id": "asset_q27_stem_01_top_left",
+          "fileName": "stem-01-top-left.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q27/stem-01-top-left.svg",
+          "publicPath": "public/assets/questions/q27/stem-01-top-left.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 1：六边形被斜线分割，深棕色实心圆点位于上部偏左分区。"
+        },
+        {
+          "id": "asset_q27_stem_02_top_right",
+          "fileName": "stem-02-top-right.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q27/stem-02-top-right.svg",
+          "publicPath": "public/assets/questions/q27/stem-02-top-right.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 2：六边形被斜线分割，深棕色实心圆点位于上部或右上分区。"
+        },
+        {
+          "id": "asset_q27_stem_03_bottom_left",
+          "fileName": "stem-03-bottom-left.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q27/stem-03-bottom-left.svg",
+          "publicPath": "public/assets/questions/q27/stem-03-bottom-left.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 3：六边形被斜线分割，深棕色实心圆点位于下部偏右分区。"
+        },
+        {
+          "id": "asset_q27_gap_question",
+          "fileName": "gap-question.svg",
+          "role": "gap",
+          "docsPath": "docs/web-test-materials/q27/gap-question.svg",
+          "publicPath": "public/assets/questions/q27/gap-question.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "问号空缺：深棕色问号居中显示。"
+        },
+        {
+          "id": "asset_q27_option_a",
+          "fileName": "option-a.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q27/option-a.svg",
+          "publicPath": "public/assets/questions/q27/option-a.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 A：分割六边形内有一枚空心圆点，圆点位于右上附近。"
+        },
+        {
+          "id": "asset_q27_option_b",
+          "fileName": "option-b.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q27/option-b.svg",
+          "publicPath": "public/assets/questions/q27/option-b.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 B：分割六边形内有一枚空心圆点，圆点位于右下附近。"
+        },
+        {
+          "id": "asset_q27_option_c",
+          "fileName": "option-c.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q27/option-c.svg",
+          "publicPath": "public/assets/questions/q27/option-c.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 C：分割六边形内有一枚空心圆点，圆点位于左下附近。"
+        },
+        {
+          "id": "asset_q27_option_d",
+          "fileName": "option-d.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q27/option-d.svg",
+          "publicPath": "public/assets/questions/q27/option-d.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 D：分割六边形内有一枚空心圆点，圆点位于中央或上方分区。"
+        },
+        {
+          "id": "asset_q27_option_e",
+          "fileName": "option-e.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q27/option-e.svg",
+          "publicPath": "public/assets/questions/q27/option-e.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 E：分割六边形内有一枚深棕色实心圆点，圆点位于右上附近。"
+        },
+        {
+          "id": "asset_q27_option_f",
+          "fileName": "option-f.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q27/option-f.svg",
+          "publicPath": "public/assets/questions/q27/option-f.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 F：分割六边形内有一枚深棕色实心圆点，圆点位于右下附近。"
+        },
+        {
+          "id": "asset_q27_option_g",
+          "fileName": "option-g.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q27/option-g.svg",
+          "publicPath": "public/assets/questions/q27/option-g.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 G：分割六边形内有一枚深棕色实心圆点，圆点位于左下附近。"
+        },
+        {
+          "id": "asset_q27_option_h",
+          "fileName": "option-h.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q27/option-h.svg",
+          "publicPath": "public/assets/questions/q27/option-h.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 H：分割六边形内有一枚深棕色实心圆点，圆点位于左上附近。"
+        }
+      ],
+      "warnings": [
+        "q27 六边形分割线较密，圆点所属分区按照片近似记录，需后续精修时复核。"
+      ]
+    },
+    {
+      "questionId": "q28",
+      "number": 28,
+      "sourceImage": "Image #4",
+      "title": "第【28】题｜图形规律推理",
+      "description": "观察 2×2 方格中分割圆角方形与分割三角形内两枚圆点的位置和空实变化规律，选择问号处应出现的图形。",
+      "instruction": "点击你认为正确的选项。",
+      "structure": {
+        "type": "graphic_pattern",
+        "layout": {
+          "type": "grid",
+          "rows": 2,
+          "cols": 2
+        },
+        "stemCells": [
+          {
+            "row": 1,
+            "col": 1,
+            "role": "figure",
+            "assetFile": "stem-01-top-left.svg",
+            "alt": "题干小图 1：圆角方形被十字分割，内部有两枚深棕色实心圆点。"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "role": "figure",
+            "assetFile": "stem-02-top-right.svg",
+            "alt": "题干小图 2：圆角方形被十字分割，内部有两枚深棕色实心圆点，位置与小图 1 不同。"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "role": "figure",
+            "assetFile": "stem-03-bottom-left.svg",
+            "alt": "题干小图 3：三角形被内部分割线分成多个区域，内部有两枚深棕色实心圆点。"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "role": "gap",
+            "assetFile": "gap-question.svg",
+            "alt": "问号空缺：深棕色问号居中显示。"
+          }
+        ],
+        "options": [
+          {
+            "key": "A",
+            "assetFile": "option-a.svg",
+            "alt": "选项 A：分割三角形内有两枚深棕色实心圆点，圆点靠右侧上下排列。"
+          },
+          {
+            "key": "B",
+            "assetFile": "option-b.svg",
+            "alt": "选项 B：分割三角形内有两枚深棕色实心圆点，分别位于上部和下部区域。"
+          },
+          {
+            "key": "C",
+            "assetFile": "option-c.svg",
+            "alt": "选项 C：分割三角形内有两枚空心圆点。"
+          },
+          {
+            "key": "D",
+            "assetFile": "option-d.svg",
+            "alt": "选项 D：分割三角形内有两枚深棕色实心圆点，圆点位于右侧区域附近。"
+          },
+          {
+            "key": "E",
+            "assetFile": "option-e.svg",
+            "alt": "选项 E：分割三角形内有两枚深棕色实心圆点，圆点靠左侧上下排列。"
+          },
+          {
+            "key": "F",
+            "assetFile": "option-f.svg",
+            "alt": "选项 F：分割三角形内有一枚空心圆点和一枚深棕色实心圆点。"
+          },
+          {
+            "key": "G",
+            "assetFile": "option-g.svg",
+            "alt": "选项 G：分割三角形内有两枚空心圆点，圆点分处两个区域。"
+          },
+          {
+            "key": "H",
+            "assetFile": "option-h.svg",
+            "alt": "选项 H：倒置分割三角形内有两枚深棕色实心圆点。"
+          }
+        ]
+      },
+      "assets": [
+        {
+          "id": "asset_q28_stem_overall",
+          "fileName": "stem-overall.svg",
+          "role": "stem-overall",
+          "docsPath": "docs/web-test-materials/q28/stem-overall.svg",
+          "publicPath": "public/assets/questions/q28/stem-overall.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干组合图整体：2×2 方格内上排为分割圆角方形和两枚实心圆点，左下为分割三角形和两枚实心圆点，右下为问号空缺。"
+        },
+        {
+          "id": "asset_q28_stem_01_top_left",
+          "fileName": "stem-01-top-left.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q28/stem-01-top-left.svg",
+          "publicPath": "public/assets/questions/q28/stem-01-top-left.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 1：圆角方形被十字分割，内部有两枚深棕色实心圆点。"
+        },
+        {
+          "id": "asset_q28_stem_02_top_right",
+          "fileName": "stem-02-top-right.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q28/stem-02-top-right.svg",
+          "publicPath": "public/assets/questions/q28/stem-02-top-right.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 2：圆角方形被十字分割，内部有两枚深棕色实心圆点，位置与小图 1 不同。"
+        },
+        {
+          "id": "asset_q28_stem_03_bottom_left",
+          "fileName": "stem-03-bottom-left.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q28/stem-03-bottom-left.svg",
+          "publicPath": "public/assets/questions/q28/stem-03-bottom-left.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 3：三角形被内部分割线分成多个区域，内部有两枚深棕色实心圆点。"
+        },
+        {
+          "id": "asset_q28_gap_question",
+          "fileName": "gap-question.svg",
+          "role": "gap",
+          "docsPath": "docs/web-test-materials/q28/gap-question.svg",
+          "publicPath": "public/assets/questions/q28/gap-question.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "问号空缺：深棕色问号居中显示。"
+        },
+        {
+          "id": "asset_q28_option_a",
+          "fileName": "option-a.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q28/option-a.svg",
+          "publicPath": "public/assets/questions/q28/option-a.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 A：分割三角形内有两枚深棕色实心圆点，圆点靠右侧上下排列。"
+        },
+        {
+          "id": "asset_q28_option_b",
+          "fileName": "option-b.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q28/option-b.svg",
+          "publicPath": "public/assets/questions/q28/option-b.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 B：分割三角形内有两枚深棕色实心圆点，分别位于上部和下部区域。"
+        },
+        {
+          "id": "asset_q28_option_c",
+          "fileName": "option-c.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q28/option-c.svg",
+          "publicPath": "public/assets/questions/q28/option-c.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 C：分割三角形内有两枚空心圆点。"
+        },
+        {
+          "id": "asset_q28_option_d",
+          "fileName": "option-d.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q28/option-d.svg",
+          "publicPath": "public/assets/questions/q28/option-d.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 D：分割三角形内有两枚深棕色实心圆点，圆点位于右侧区域附近。"
+        },
+        {
+          "id": "asset_q28_option_e",
+          "fileName": "option-e.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q28/option-e.svg",
+          "publicPath": "public/assets/questions/q28/option-e.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 E：分割三角形内有两枚深棕色实心圆点，圆点靠左侧上下排列。"
+        },
+        {
+          "id": "asset_q28_option_f",
+          "fileName": "option-f.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q28/option-f.svg",
+          "publicPath": "public/assets/questions/q28/option-f.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 F：分割三角形内有一枚空心圆点和一枚深棕色实心圆点。"
+        },
+        {
+          "id": "asset_q28_option_g",
+          "fileName": "option-g.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q28/option-g.svg",
+          "publicPath": "public/assets/questions/q28/option-g.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 G：分割三角形内有两枚空心圆点，圆点分处两个区域。"
+        },
+        {
+          "id": "asset_q28_option_h",
+          "fileName": "option-h.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q28/option-h.svg",
+          "publicPath": "public/assets/questions/q28/option-h.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 H：倒置分割三角形内有两枚深棕色实心圆点。"
+        }
+      ],
+      "warnings": [
+        "q28 图形分割线与圆点位置复杂，选项描述为近似，SVG 已按结构化描述基础重绘，需对照原图精修。"
+      ]
+    },
+    {
+      "questionId": "q29",
+      "number": 29,
+      "sourceImage": "Image #4",
+      "title": "第【29】题｜图形规律推理",
+      "description": "观察 2×2 方格中圆形或六边形外框与内部 L 形箭头方向的变化规律，选择问号处应出现的图形。",
+      "instruction": "点击你认为正确的选项。",
+      "structure": {
+        "type": "graphic_pattern",
+        "layout": {
+          "type": "grid",
+          "rows": 2,
+          "cols": 2
+        },
+        "stemCells": [
+          {
+            "row": 1,
+            "col": 1,
+            "role": "figure",
+            "assetFile": "stem-01-top-left.svg",
+            "alt": "题干小图 1：圆形外框内有 L 形折线，箭头指向右侧。"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "role": "figure",
+            "assetFile": "stem-02-top-right.svg",
+            "alt": "题干小图 2：圆形外框内有 L 形折线，箭头指向下方。"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "role": "figure",
+            "assetFile": "stem-03-bottom-left.svg",
+            "alt": "题干小图 3：六边形外框内有 L 形折线，箭头指向右侧。"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "role": "gap",
+            "assetFile": "gap-question.svg",
+            "alt": "问号空缺：深棕色问号居中显示。"
+          }
+        ],
+        "options": [
+          {
+            "key": "A",
+            "assetFile": "option-a.svg",
+            "alt": "选项 A：圆形外框内有 L 形折线，箭头指向右侧。"
+          },
+          {
+            "key": "B",
+            "assetFile": "option-b.svg",
+            "alt": "选项 B：圆形外框内有 L 形折线，箭头指向下方。"
+          },
+          {
+            "key": "C",
+            "assetFile": "option-c.svg",
+            "alt": "选项 C：圆形外框内有 L 形折线，箭头指向左侧。"
+          },
+          {
+            "key": "D",
+            "assetFile": "option-d.svg",
+            "alt": "选项 D：圆形外框内有 L 形折线，箭头指向上方。"
+          },
+          {
+            "key": "E",
+            "assetFile": "option-e.svg",
+            "alt": "选项 E：六边形外框内有 L 形折线，箭头指向右侧。"
+          },
+          {
+            "key": "F",
+            "assetFile": "option-f.svg",
+            "alt": "选项 F：六边形外框内有 L 形折线，箭头指向下方。"
+          },
+          {
+            "key": "G",
+            "assetFile": "option-g.svg",
+            "alt": "选项 G：六边形外框内有 L 形折线，箭头指向左侧。"
+          },
+          {
+            "key": "H",
+            "assetFile": "option-h.svg",
+            "alt": "选项 H：六边形外框内有 L 形折线，箭头指向右侧或上右方向。"
+          }
+        ]
+      },
+      "assets": [
+        {
+          "id": "asset_q29_stem_overall",
+          "fileName": "stem-overall.svg",
+          "role": "stem-overall",
+          "docsPath": "docs/web-test-materials/q29/stem-overall.svg",
+          "publicPath": "public/assets/questions/q29/stem-overall.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干组合图整体：2×2 方格内左上为圆形外框向右箭头，右上为圆形外框向下箭头，左下为六边形外框向右箭头，右下为问号空缺。"
+        },
+        {
+          "id": "asset_q29_stem_01_top_left",
+          "fileName": "stem-01-top-left.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q29/stem-01-top-left.svg",
+          "publicPath": "public/assets/questions/q29/stem-01-top-left.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 1：圆形外框内有 L 形折线，箭头指向右侧。"
+        },
+        {
+          "id": "asset_q29_stem_02_top_right",
+          "fileName": "stem-02-top-right.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q29/stem-02-top-right.svg",
+          "publicPath": "public/assets/questions/q29/stem-02-top-right.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 2：圆形外框内有 L 形折线，箭头指向下方。"
+        },
+        {
+          "id": "asset_q29_stem_03_bottom_left",
+          "fileName": "stem-03-bottom-left.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q29/stem-03-bottom-left.svg",
+          "publicPath": "public/assets/questions/q29/stem-03-bottom-left.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 3：六边形外框内有 L 形折线，箭头指向右侧。"
+        },
+        {
+          "id": "asset_q29_gap_question",
+          "fileName": "gap-question.svg",
+          "role": "gap",
+          "docsPath": "docs/web-test-materials/q29/gap-question.svg",
+          "publicPath": "public/assets/questions/q29/gap-question.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "问号空缺：深棕色问号居中显示。"
+        },
+        {
+          "id": "asset_q29_option_a",
+          "fileName": "option-a.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q29/option-a.svg",
+          "publicPath": "public/assets/questions/q29/option-a.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 A：圆形外框内有 L 形折线，箭头指向右侧。"
+        },
+        {
+          "id": "asset_q29_option_b",
+          "fileName": "option-b.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q29/option-b.svg",
+          "publicPath": "public/assets/questions/q29/option-b.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 B：圆形外框内有 L 形折线，箭头指向下方。"
+        },
+        {
+          "id": "asset_q29_option_c",
+          "fileName": "option-c.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q29/option-c.svg",
+          "publicPath": "public/assets/questions/q29/option-c.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 C：圆形外框内有 L 形折线，箭头指向左侧。"
+        },
+        {
+          "id": "asset_q29_option_d",
+          "fileName": "option-d.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q29/option-d.svg",
+          "publicPath": "public/assets/questions/q29/option-d.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 D：圆形外框内有 L 形折线，箭头指向上方。"
+        },
+        {
+          "id": "asset_q29_option_e",
+          "fileName": "option-e.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q29/option-e.svg",
+          "publicPath": "public/assets/questions/q29/option-e.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 E：六边形外框内有 L 形折线，箭头指向右侧。"
+        },
+        {
+          "id": "asset_q29_option_f",
+          "fileName": "option-f.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q29/option-f.svg",
+          "publicPath": "public/assets/questions/q29/option-f.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 F：六边形外框内有 L 形折线，箭头指向下方。"
+        },
+        {
+          "id": "asset_q29_option_g",
+          "fileName": "option-g.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q29/option-g.svg",
+          "publicPath": "public/assets/questions/q29/option-g.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 G：六边形外框内有 L 形折线，箭头指向左侧。"
+        },
+        {
+          "id": "asset_q29_option_h",
+          "fileName": "option-h.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q29/option-h.svg",
+          "publicPath": "public/assets/questions/q29/option-h.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 H：六边形外框内有 L 形折线，箭头指向右侧或上右方向。"
+        }
+      ],
+      "warnings": [
+        "选项 H 的箭头朝向在照片中略倾斜，需按原图复核。"
+      ]
+    },
+    {
+      "questionId": "q30",
+      "number": 30,
+      "sourceImage": "Image #4",
+      "title": "第【30】题｜图形规律推理",
+      "description": "观察 2×2 方格中三角形朝向与内部圆点空实状态的变化规律，选择问号处应出现的图形。",
+      "instruction": "点击你认为正确的选项。",
+      "structure": {
+        "type": "graphic_pattern",
+        "layout": {
+          "type": "grid",
+          "rows": 2,
+          "cols": 2
+        },
+        "stemCells": [
+          {
+            "row": 1,
+            "col": 1,
+            "role": "figure",
+            "assetFile": "stem-01-top-left.svg",
+            "alt": "题干小图 1：三角形轮廓内有一枚空心圆点。"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "role": "figure",
+            "assetFile": "stem-02-top-right.svg",
+            "alt": "题干小图 2：三角形轮廓内有一枚深棕色实心圆点。"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "role": "figure",
+            "assetFile": "stem-03-bottom-left.svg",
+            "alt": "题干小图 3：三角形轮廓内有一枚空心圆点，三角形方向与小图 1 不同。"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "role": "gap",
+            "assetFile": "gap-question.svg",
+            "alt": "问号空缺：深棕色问号居中显示。"
+          }
+        ],
+        "options": [
+          {
+            "key": "A",
+            "assetFile": "option-a.svg",
+            "alt": "选项 A：单独一枚空心圆点，未见明显三角形轮廓。"
+          },
+          {
+            "key": "B",
+            "assetFile": "option-b.svg",
+            "alt": "选项 B：三角形轮廓内有一枚空心圆点，三角形偏向上或左上。"
+          },
+          {
+            "key": "C",
+            "assetFile": "option-c.svg",
+            "alt": "选项 C：正置三角形轮廓内有一枚空心圆点。"
+          },
+          {
+            "key": "D",
+            "assetFile": "option-d.svg",
+            "alt": "选项 D：右指三角形轮廓内有一枚空心圆点。"
+          },
+          {
+            "key": "E",
+            "assetFile": "option-e.svg",
+            "alt": "选项 E：正置三角形轮廓内有一枚深棕色实心圆点。"
+          },
+          {
+            "key": "F",
+            "assetFile": "option-f.svg",
+            "alt": "选项 F：三角形轮廓内有一枚深棕色实心圆点，三角形偏向上或左上。"
+          },
+          {
+            "key": "G",
+            "assetFile": "option-g.svg",
+            "alt": "选项 G：正置三角形轮廓内有一枚深棕色实心圆点。"
+          },
+          {
+            "key": "H",
+            "assetFile": "option-h.svg",
+            "alt": "选项 H：右指三角形轮廓内有一枚深棕色实心圆点。"
+          }
+        ]
+      },
+      "assets": [
+        {
+          "id": "asset_q30_stem_overall",
+          "fileName": "stem-overall.svg",
+          "role": "stem-overall",
+          "docsPath": "docs/web-test-materials/q30/stem-overall.svg",
+          "publicPath": "public/assets/questions/q30/stem-overall.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干组合图整体：2×2 方格内左上为带空心圆的三角形，右上为带实心圆的三角形，左下为带空心圆的三角形，右下为问号空缺。"
+        },
+        {
+          "id": "asset_q30_stem_01_top_left",
+          "fileName": "stem-01-top-left.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q30/stem-01-top-left.svg",
+          "publicPath": "public/assets/questions/q30/stem-01-top-left.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 1：三角形轮廓内有一枚空心圆点。"
+        },
+        {
+          "id": "asset_q30_stem_02_top_right",
+          "fileName": "stem-02-top-right.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q30/stem-02-top-right.svg",
+          "publicPath": "public/assets/questions/q30/stem-02-top-right.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 2：三角形轮廓内有一枚深棕色实心圆点。"
+        },
+        {
+          "id": "asset_q30_stem_03_bottom_left",
+          "fileName": "stem-03-bottom-left.svg",
+          "role": "stem-cell",
+          "docsPath": "docs/web-test-materials/q30/stem-03-bottom-left.svg",
+          "publicPath": "public/assets/questions/q30/stem-03-bottom-left.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "题干小图 3：三角形轮廓内有一枚空心圆点，三角形方向与小图 1 不同。"
+        },
+        {
+          "id": "asset_q30_gap_question",
+          "fileName": "gap-question.svg",
+          "role": "gap",
+          "docsPath": "docs/web-test-materials/q30/gap-question.svg",
+          "publicPath": "public/assets/questions/q30/gap-question.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "问号空缺：深棕色问号居中显示。"
+        },
+        {
+          "id": "asset_q30_option_a",
+          "fileName": "option-a.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q30/option-a.svg",
+          "publicPath": "public/assets/questions/q30/option-a.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 A：单独一枚空心圆点，未见明显三角形轮廓。"
+        },
+        {
+          "id": "asset_q30_option_b",
+          "fileName": "option-b.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q30/option-b.svg",
+          "publicPath": "public/assets/questions/q30/option-b.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 B：三角形轮廓内有一枚空心圆点，三角形偏向上或左上。"
+        },
+        {
+          "id": "asset_q30_option_c",
+          "fileName": "option-c.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q30/option-c.svg",
+          "publicPath": "public/assets/questions/q30/option-c.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 C：正置三角形轮廓内有一枚空心圆点。"
+        },
+        {
+          "id": "asset_q30_option_d",
+          "fileName": "option-d.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q30/option-d.svg",
+          "publicPath": "public/assets/questions/q30/option-d.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 D：右指三角形轮廓内有一枚空心圆点。"
+        },
+        {
+          "id": "asset_q30_option_e",
+          "fileName": "option-e.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q30/option-e.svg",
+          "publicPath": "public/assets/questions/q30/option-e.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 E：正置三角形轮廓内有一枚深棕色实心圆点。"
+        },
+        {
+          "id": "asset_q30_option_f",
+          "fileName": "option-f.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q30/option-f.svg",
+          "publicPath": "public/assets/questions/q30/option-f.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 F：三角形轮廓内有一枚深棕色实心圆点，三角形偏向上或左上。"
+        },
+        {
+          "id": "asset_q30_option_g",
+          "fileName": "option-g.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q30/option-g.svg",
+          "publicPath": "public/assets/questions/q30/option-g.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 G：正置三角形轮廓内有一枚深棕色实心圆点。"
+        },
+        {
+          "id": "asset_q30_option_h",
+          "fileName": "option-h.svg",
+          "role": "option",
+          "docsPath": "docs/web-test-materials/q30/option-h.svg",
+          "publicPath": "public/assets/questions/q30/option-h.svg",
+          "type": "svg",
+          "svgStatus": "placeholder-generated",
+          "alt": "选项 H：右指三角形轮廓内有一枚深棕色实心圆点。"
+        }
+      ],
+      "warnings": [
+        "选项 A 在照片中看似只有圆点，是否存在极浅三角形轮廓需复核。"
+      ]
+    }
+  ]
+}

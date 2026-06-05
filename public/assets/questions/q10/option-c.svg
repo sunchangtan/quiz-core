@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img">
+  <title>选项图形：q 形深棕色符号，圆弧在左下，竖笔在右。</title>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs><clipPath id="clipq10optioncsvg"><circle cx="80" cy="80" r="45"/></clipPath></defs>
+  <circle cx="80" cy="80" r="45" fill="none" stroke="#4b160b" stroke-width="3.2"/>
+  <rect x="35" y="80" width="45" height="45" fill="#4b160b" clip-path="url(#clipq10optioncsvg)"/>
+
+</svg>

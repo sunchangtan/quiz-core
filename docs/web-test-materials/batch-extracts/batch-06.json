@@ -1,0 +1,706 @@
+{
+  "batch": 6,
+  "sourceImages": [
+    "Image #1",
+    "Image #2",
+    "Image #3"
+  ],
+  "status": "json-first-extraction",
+  "assetStyle": {
+    "background": "#ffffff",
+    "strokeOrFill": "#4b160b",
+    "notes": "This batch currently creates q79-q90 directories only. SVG files are intentionally deferred as pending redraw assets."
+  },
+  "questions": [
+    {
+      "id": "q79",
+      "sourceQuestionNumber": 79,
+      "title": "第【79】题｜圆形点位与条纹规律推理",
+      "description": "观察 3×3 方格中圆形内部条纹半区、空心点与实心点的位置变化，选择可填入空缺处的图形。",
+      "instruction": "点击你认为符合规律的选项。",
+      "structure": {
+        "grid": "3×3 方格；多格为浅绿色空缺格。",
+        "cells": [
+          "r1c1：圆形内含一块竖向条纹半区，并有一个实心点和一个空心点。",
+          "r1c2：圆形内含一块横向条纹半区，并有一个实心点和一个空心点。",
+          "r1c3：圆形内含一块竖向条纹半区，并有一个实心点和一个空心点。",
+          "r2c1：圆形内含一块横向条纹半区，并有一个实心点和一个空心点。",
+          "r2c2：浅绿色空缺格。",
+          "r2c3：圆形内含一块横向或侧向条纹半区，并有一个实心点和一个空心点。",
+          "r3c1：浅绿色空缺格。",
+          "r3c2：圆形内含一块横向条纹半区，并有一个实心点和一个空心点。",
+          "r3c3：浅绿色空缺格。"
+        ],
+        "gap": "浅绿色空缺格为待判断位置；独立素材使用 gap-question.svg 表示。"
+      },
+      "options": {
+        "A": "圆形图案，内部有条纹半区、一个空心点和一个实心点。",
+        "B": "圆形图案，内部有横向条纹半区、一个空心点和一个实心点。",
+        "C": "圆形图案，内部有水平分割条纹半区、一个空心点和一个实心点。",
+        "D": "圆形图案，内部有竖向条纹半区、一个空心点和一个实心点。",
+        "E": "圆形图案，右侧为竖向条纹半区，左侧有空心点与实心点。",
+        "F": "圆形图案，下方为条纹半区，上方有空心点与实心点。",
+        "G": "圆形图案，下方或右下为条纹半区，上方有空心点与实心点。",
+        "H": "圆形图案，右侧为竖向条纹半区，左侧有空心点与实心点。"
+      },
+      "assets": {
+        "docsDir": "docs/web-test-materials/q79/",
+        "publicDir": "public/assets/questions/q79/",
+        "status": "directories-created-only",
+        "items": {
+          "stem-overall.svg": "题干整体：3×3 方格中若干圆形点纹图案与浅绿色空缺格。",
+          "stem-r1c1.svg": "题干 r1c1：带条纹半区、空心点和实心点的圆形。",
+          "stem-r1c2.svg": "题干 r1c2：带横向条纹半区、空心点和实心点的圆形。",
+          "stem-r1c3.svg": "题干 r1c3：带竖向条纹半区、空心点和实心点的圆形。",
+          "stem-r2c1.svg": "题干 r2c1：带横向条纹半区、空心点和实心点的圆形。",
+          "stem-r2c3.svg": "题干 r2c3：带条纹半区、空心点和实心点的圆形。",
+          "stem-r3c2.svg": "题干 r3c2：带横向条纹半区、空心点和实心点的圆形。",
+          "gap-question.svg": "浅绿色空缺格的问号占位素材。",
+          "option-a.svg": "选项 A：带条纹半区和两点的圆形。",
+          "option-b.svg": "选项 B：带横向条纹半区和两点的圆形。",
+          "option-c.svg": "选项 C：带水平分割条纹半区和两点的圆形。",
+          "option-d.svg": "选项 D：带竖向条纹半区和两点的圆形。",
+          "option-e.svg": "选项 E：右侧竖向条纹半区圆形。",
+          "option-f.svg": "选项 F：下方条纹半区圆形。",
+          "option-g.svg": "选项 G：下方或右下条纹半区圆形。",
+          "option-h.svg": "选项 H：右侧竖向条纹半区圆形。"
+        }
+      },
+      "warnings": [
+        "照片中 q79 圆内条纹方向和点位较小，部分选项的精确点位需后续重绘 SVG 时复核。",
+        "未推断答案。"
+      ]
+    },
+    {
+      "id": "q80",
+      "sourceQuestionNumber": 80,
+      "title": "第【80】题｜数字方格规律推理",
+      "description": "观察 4×4 方格中的数字 1、2、3、4 与浅绿色空缺格的排列规律，选择空缺处应填入的数字。",
+      "instruction": "点击你认为符合规律的选项。",
+      "structure": {
+        "grid": "4×4 方格；浅绿色格为待判断位置。",
+        "cells": [
+          "r1c1：1；r1c2：2；r1c3：4；r1c4：浅绿色空缺格。",
+          "r2c1：4；r2c2：3；r2c3：3；r2c4：2。",
+          "r3c1：浅绿色空缺格；r3c2：4；r3c3：2；r3c4：浅绿色空缺格。",
+          "r4c1：2；r4c2：1；r4c3：浅绿色空缺格；r4c4：4。"
+        ],
+        "gap": "多个浅绿色空缺格；独立素材使用 gap-question.svg 表示。"
+      },
+      "options": {
+        "A": "数字 1。",
+        "B": "数字 2。",
+        "C": "数字 3。",
+        "D": "数字 4。",
+        "E": "原图未显示该选项。",
+        "F": "原图未显示该选项。",
+        "G": "原图未显示该选项。",
+        "H": "原图未显示该选项。"
+      },
+      "assets": {
+        "docsDir": "docs/web-test-materials/q80/",
+        "publicDir": "public/assets/questions/q80/",
+        "status": "directories-created-only",
+        "items": {
+          "stem-overall.svg": "题干整体：4×4 数字方格，含数字 1、2、3、4 和浅绿色空缺格。",
+          "stem-r1c1.svg": "题干 r1c1：数字 1。",
+          "stem-r1c2.svg": "题干 r1c2：数字 2。",
+          "stem-r1c3.svg": "题干 r1c3：数字 4。",
+          "stem-r2c1.svg": "题干 r2c1：数字 4。",
+          "stem-r2c2.svg": "题干 r2c2：数字 3。",
+          "stem-r2c3.svg": "题干 r2c3：数字 3。",
+          "stem-r2c4.svg": "题干 r2c4：数字 2。",
+          "stem-r3c2.svg": "题干 r3c2：数字 4。",
+          "stem-r3c3.svg": "题干 r3c3：数字 2。",
+          "stem-r4c1.svg": "题干 r4c1：数字 2。",
+          "stem-r4c2.svg": "题干 r4c2：数字 1。",
+          "stem-r4c4.svg": "题干 r4c4：数字 4。",
+          "gap-question.svg": "浅绿色空缺格的问号占位素材。",
+          "option-a.svg": "选项 A：数字 1。",
+          "option-b.svg": "选项 B：数字 2。",
+          "option-c.svg": "选项 C：数字 3。",
+          "option-d.svg": "选项 D：数字 4。",
+          "option-e.svg": "原图未显示选项 E。",
+          "option-f.svg": "原图未显示选项 F。",
+          "option-g.svg": "原图未显示选项 G。",
+          "option-h.svg": "原图未显示选项 H。"
+        }
+      },
+      "warnings": [
+        "原图 q80 只显示 A-D 四个数字选项，未显示 E-H。",
+        "未推断答案。"
+      ]
+    },
+    {
+      "id": "q81",
+      "sourceQuestionNumber": 81,
+      "title": "第【81】题｜基础几何图形方格推理",
+      "description": "观察 4×4 方格中圆形、三角形、菱形、正方形和浅绿色空缺格的排列规律，选择空缺处应出现的图形。",
+      "instruction": "点击你认为符合规律的选项。",
+      "structure": {
+        "grid": "4×4 方格；包含圆形、三角形、菱形、正方形和浅绿色空缺格。",
+        "cells": [
+          "r1c1：圆形；r1c2：三角形；r1c3：菱形；r1c4：浅绿色空缺格。",
+          "r2c1：菱形；r2c2：正方形；r2c3：正方形；r2c4：三角形。",
+          "r3c1：正方形；r3c2：菱形；r3c3：浅绿色空缺格；r3c4：正方形。",
+          "r4c1：浅绿色空缺格；r4c2：浅绿色空缺格；r4c3：圆形；r4c4：浅绿色空缺格。"
+        ],
+        "gap": "浅绿色格为待判断位置；独立素材使用 gap-question.svg 表示。"
+      },
+      "options": {
+        "A": "圆形。",
+        "B": "三角形。",
+        "C": "菱形。",
+        "D": "正方形。",
+        "E": "原图未显示该选项。",
+        "F": "原图未显示该选项。",
+        "G": "原图未显示该选项。",
+        "H": "原图未显示该选项。"
+      },
+      "assets": {
+        "docsDir": "docs/web-test-materials/q81/",
+        "publicDir": "public/assets/questions/q81/",
+        "status": "directories-created-only",
+        "items": {
+          "stem-overall.svg": "题干整体：4×4 几何图形方格，含圆形、三角形、菱形、正方形和浅绿色空缺格。",
+          "stem-r1c1.svg": "题干 r1c1：圆形。",
+          "stem-r1c2.svg": "题干 r1c2：三角形。",
+          "stem-r1c3.svg": "题干 r1c3：菱形。",
+          "stem-r2c1.svg": "题干 r2c1：菱形。",
+          "stem-r2c2.svg": "题干 r2c2：正方形。",
+          "stem-r2c3.svg": "题干 r2c3：正方形。",
+          "stem-r2c4.svg": "题干 r2c4：三角形。",
+          "stem-r3c1.svg": "题干 r3c1：正方形。",
+          "stem-r3c2.svg": "题干 r3c2：菱形。",
+          "stem-r3c4.svg": "题干 r3c4：正方形。",
+          "stem-r4c3.svg": "题干 r4c3：圆形。",
+          "gap-question.svg": "浅绿色空缺格的问号占位素材。",
+          "option-a.svg": "选项 A：圆形。",
+          "option-b.svg": "选项 B：三角形。",
+          "option-c.svg": "选项 C：菱形。",
+          "option-d.svg": "选项 D：正方形。",
+          "option-e.svg": "原图未显示选项 E。",
+          "option-f.svg": "原图未显示选项 F。",
+          "option-g.svg": "原图未显示选项 G。",
+          "option-h.svg": "原图未显示选项 H。"
+        }
+      },
+      "warnings": [
+        "原图 q81 只显示 A-D 四个选项，未显示 E-H。",
+        "个别格位受透视影响，后续重绘时需复核 r3/r4 的空缺位置。",
+        "未推断答案。"
+      ]
+    },
+    {
+      "id": "q82",
+      "sourceQuestionNumber": 82,
+      "title": "第【82】题｜几何图形与条纹图形方格推理",
+      "description": "观察 4×4 方格中圆形、斜线圆、正方形、菱形、三角形和浅绿色空缺格的排列规律，选择可填入空缺处的图形。",
+      "instruction": "点击你认为符合规律的选项。",
+      "structure": {
+        "grid": "4×4 方格；含多种几何图形与多个浅绿色空缺格。",
+        "cells": [
+          "r1c1：菱形；r1c2：倒三角形；r1c3：浅绿色空缺格；r1c4：菱形。",
+          "r2c1：正方形；r2c2：圆形；r2c3：斜线填充圆形；r2c4：倒三角形。",
+          "r3c1：圆形；r3c2：浅绿色空缺格；r3c3：浅绿色空缺格；r3c4：浅绿色空缺格。",
+          "r4c1：浅绿色空缺格；r4c2：菱形；r4c3：浅绿色空缺格；r4c4：正方形。"
+        ],
+        "gap": "浅绿色格为待判断位置；独立素材使用 gap-question.svg 表示。"
+      },
+      "options": {
+        "A": "空心圆形。",
+        "B": "斜线填充圆形。",
+        "C": "菱形。",
+        "D": "窄菱形。",
+        "E": "正方形。",
+        "F": "三角形。",
+        "G": "右指或斜向三角形。",
+        "H": "倒三角形。"
+      },
+      "assets": {
+        "docsDir": "docs/web-test-materials/q82/",
+        "publicDir": "public/assets/questions/q82/",
+        "status": "directories-created-only",
+        "items": {
+          "stem-overall.svg": "题干整体：4×4 几何图形方格，含圆形、斜线圆、正方形、菱形、三角形和浅绿色空缺格。",
+          "stem-r1c1.svg": "题干 r1c1：菱形。",
+          "stem-r1c2.svg": "题干 r1c2：倒三角形。",
+          "stem-r1c4.svg": "题干 r1c4：菱形。",
+          "stem-r2c1.svg": "题干 r2c1：正方形。",
+          "stem-r2c2.svg": "题干 r2c2：圆形。",
+          "stem-r2c3.svg": "题干 r2c3：斜线填充圆形。",
+          "stem-r2c4.svg": "题干 r2c4：倒三角形。",
+          "stem-r3c1.svg": "题干 r3c1：圆形。",
+          "stem-r4c2.svg": "题干 r4c2：菱形。",
+          "stem-r4c4.svg": "题干 r4c4：正方形。",
+          "gap-question.svg": "浅绿色空缺格的问号占位素材。",
+          "option-a.svg": "选项 A：空心圆形。",
+          "option-b.svg": "选项 B：斜线填充圆形。",
+          "option-c.svg": "选项 C：菱形。",
+          "option-d.svg": "选项 D：窄菱形。",
+          "option-e.svg": "选项 E：正方形。",
+          "option-f.svg": "选项 F：三角形。",
+          "option-g.svg": "选项 G：右指或斜向三角形。",
+          "option-h.svg": "选项 H：倒三角形。"
+        }
+      },
+      "warnings": [
+        "q82 选项 F/G/H 的三角形朝向受照片倾斜影响，后续 SVG 精修时需复核。",
+        "未推断答案。"
+      ]
+    },
+    {
+      "id": "q83",
+      "sourceQuestionNumber": 83,
+      "title": "第【83】题｜动物头像方格推理",
+      "description": "观察 4×4 方格中猪、狗、狐狸、蓝色小猫头像与浅绿色空缺格的排列规律，选择空缺处应出现的动物头像。",
+      "instruction": "点击你认为符合规律的选项。",
+      "structure": {
+        "grid": "4×4 方格；动物头像包括猪、狗、狐狸、蓝色小猫。",
+        "cells": [
+          "r1c1：猪头像；r1c2：狗头像；r1c3：狗头像；r1c4：狐狸头像。",
+          "r2c1：蓝色小猫头像；r2c2：狐狸头像；r2c3：浅绿色空缺格；r2c4：浅绿色空缺格。",
+          "r3c1：浅绿色空缺格；r3c2：蓝色小猫头像；r3c3：蓝色小猫头像；r3c4：浅绿色空缺格。",
+          "r4c1：浅绿色空缺格；r4c2：猪头像；r4c3：浅绿色空缺格；r4c4：狗头像。"
+        ],
+        "gap": "浅绿色格为待判断位置；独立素材使用 gap-question.svg 表示。"
+      },
+      "options": {
+        "A": "猪头像。",
+        "B": "狗头像。",
+        "C": "狐狸头像。",
+        "D": "蓝色小猫头像。",
+        "E": "原图未显示该选项。",
+        "F": "原图未显示该选项。",
+        "G": "原图未显示该选项。",
+        "H": "原图未显示该选项。"
+      },
+      "assets": {
+        "docsDir": "docs/web-test-materials/q83/",
+        "publicDir": "public/assets/questions/q83/",
+        "status": "directories-created-only",
+        "items": {
+          "stem-overall.svg": "题干整体：4×4 动物头像方格，含猪、狗、狐狸、蓝色小猫和浅绿色空缺格。",
+          "stem-pig.svg": "猪头像小图。",
+          "stem-dog.svg": "狗头像小图。",
+          "stem-fox.svg": "狐狸头像小图。",
+          "stem-blue-cat.svg": "蓝色小猫头像小图。",
+          "gap-question.svg": "浅绿色空缺格的问号占位素材。",
+          "option-a.svg": "选项 A：猪头像。",
+          "option-b.svg": "选项 B：狗头像。",
+          "option-c.svg": "选项 C：狐狸头像。",
+          "option-d.svg": "选项 D：蓝色小猫头像。",
+          "option-e.svg": "原图未显示选项 E。",
+          "option-f.svg": "原图未显示选项 F。",
+          "option-g.svg": "原图未显示选项 G。",
+          "option-h.svg": "原图未显示选项 H。"
+        }
+      },
+      "warnings": [
+        "原图 q83 只显示 A-D 四个动物选项，未显示 E-H。",
+        "动物头像适合后续用简化线稿重绘，颜色需统一转为 #4b160b。",
+        "未推断答案。"
+      ]
+    },
+    {
+      "id": "q84",
+      "sourceQuestionNumber": 84,
+      "title": "第【84】题｜几何图形方格推理",
+      "description": "观察 4×4 方格中三角形、圆形、菱形、正方形与浅绿色空缺格的排列规律，选择空缺处应出现的图形。",
+      "instruction": "点击你认为符合规律的选项。",
+      "structure": {
+        "grid": "4×4 方格；包含三角形、圆形、菱形、正方形和浅绿色空缺格。",
+        "cells": [
+          "r1c1：倒三角形；r1c2：圆形；r1c3：浅绿色空缺格；r1c4：浅绿色空缺格。",
+          "r2c1：菱形；r2c2：正方形；r2c3：三角形；r2c4：菱形。",
+          "r3c1：正方形；r3c2：浅绿色空缺格；r3c3：菱形；r3c4：浅绿色空缺格。",
+          "r4c1：圆形；r4c2：浅绿色空缺格；r4c3：浅绿色空缺格；r4c4：圆形。"
+        ],
+        "gap": "浅绿色格为待判断位置；独立素材使用 gap-question.svg 表示。"
+      },
+      "options": {
+        "A": "倒三角形。",
+        "B": "右向或斜向三角形。",
+        "C": "上三角形。",
+        "D": "左向或斜向三角形。",
+        "E": "圆形。",
+        "F": "菱形。",
+        "G": "菱形。",
+        "H": "正方形。"
+      },
+      "assets": {
+        "docsDir": "docs/web-test-materials/q84/",
+        "publicDir": "public/assets/questions/q84/",
+        "status": "directories-created-only",
+        "items": {
+          "stem-overall.svg": "题干整体：4×4 几何图形方格，含三角形、圆形、菱形、正方形和浅绿色空缺格。",
+          "stem-r1c1.svg": "题干 r1c1：倒三角形。",
+          "stem-r1c2.svg": "题干 r1c2：圆形。",
+          "stem-r2c1.svg": "题干 r2c1：菱形。",
+          "stem-r2c2.svg": "题干 r2c2：正方形。",
+          "stem-r2c3.svg": "题干 r2c3：三角形。",
+          "stem-r2c4.svg": "题干 r2c4：菱形。",
+          "stem-r3c1.svg": "题干 r3c1：正方形。",
+          "stem-r3c3.svg": "题干 r3c3：菱形。",
+          "stem-r4c1.svg": "题干 r4c1：圆形。",
+          "stem-r4c4.svg": "题干 r4c4：圆形。",
+          "gap-question.svg": "浅绿色空缺格的问号占位素材。",
+          "option-a.svg": "选项 A：倒三角形。",
+          "option-b.svg": "选项 B：右向或斜向三角形。",
+          "option-c.svg": "选项 C：上三角形。",
+          "option-d.svg": "选项 D：左向或斜向三角形。",
+          "option-e.svg": "选项 E：圆形。",
+          "option-f.svg": "选项 F：菱形。",
+          "option-g.svg": "选项 G：菱形。",
+          "option-h.svg": "选项 H：正方形。"
+        }
+      },
+      "warnings": [
+        "q84 多个三角形选项的朝向在照片中较小，后续 SVG 重绘需复核 A-D 的准确朝向。",
+        "未推断答案。"
+      ]
+    },
+    {
+      "id": "q85",
+      "sourceQuestionNumber": 85,
+      "title": "第【85】题｜几何图形方格推理",
+      "description": "观察 4×4 方格中三角形、圆形、正方形、小正方形或长方形与浅绿色空缺格的排列规律，选择空缺处应出现的图形。",
+      "instruction": "点击你认为符合规律的选项。",
+      "structure": {
+        "grid": "4×4 方格；包含不同大小或方向的几何图形和浅绿色空缺格。",
+        "cells": [
+          "r1c1：上三角形；r1c2：圆形；r1c3：正方形；r1c4：三角形。",
+          "r2c1：横向长方形或宽正方形；r2c2：小正方形；r2c3：正方形；r2c4：圆形。",
+          "r3c1：浅绿色空缺格；r3c2：浅绿色空缺格；r3c3：圆形；r3c4：浅绿色空缺格。",
+          "r4c1：圆形；r4c2：小正方形；r4c3：浅绿色空缺格；r4c4：正方形或长方形。"
+        ],
+        "gap": "浅绿色格为待判断位置；独立素材使用 gap-question.svg 表示。"
+      },
+      "options": {
+        "A": "上三角形。",
+        "B": "三角形。",
+        "C": "倒三角形。",
+        "D": "左向或斜向三角形。",
+        "E": "圆形。",
+        "F": "正方形或长方形。",
+        "G": "小正方形。",
+        "H": "更小的正方形。"
+      },
+      "assets": {
+        "docsDir": "docs/web-test-materials/q85/",
+        "publicDir": "public/assets/questions/q85/",
+        "status": "directories-created-only",
+        "items": {
+          "stem-overall.svg": "题干整体：4×4 几何图形方格，含三角形、圆形、正方形、小正方形或长方形和浅绿色空缺格。",
+          "stem-r1c1.svg": "题干 r1c1：上三角形。",
+          "stem-r1c2.svg": "题干 r1c2：圆形。",
+          "stem-r1c3.svg": "题干 r1c3：正方形。",
+          "stem-r1c4.svg": "题干 r1c4：三角形。",
+          "stem-r2c1.svg": "题干 r2c1：横向长方形或宽正方形。",
+          "stem-r2c2.svg": "题干 r2c2：小正方形。",
+          "stem-r2c3.svg": "题干 r2c3：正方形。",
+          "stem-r2c4.svg": "题干 r2c4：圆形。",
+          "stem-r3c3.svg": "题干 r3c3：圆形。",
+          "stem-r4c1.svg": "题干 r4c1：圆形。",
+          "stem-r4c2.svg": "题干 r4c2：小正方形。",
+          "stem-r4c4.svg": "题干 r4c4：正方形或长方形。",
+          "gap-question.svg": "浅绿色空缺格的问号占位素材。",
+          "option-a.svg": "选项 A：上三角形。",
+          "option-b.svg": "选项 B：三角形。",
+          "option-c.svg": "选项 C：倒三角形。",
+          "option-d.svg": "选项 D：左向或斜向三角形。",
+          "option-e.svg": "选项 E：圆形。",
+          "option-f.svg": "选项 F：正方形或长方形。",
+          "option-g.svg": "选项 G：小正方形。",
+          "option-h.svg": "选项 H：更小的正方形。"
+        }
+      },
+      "warnings": [
+        "q85 中部分方形大小差异、长方形方向和三角形朝向需后续 SVG 重绘时复核。",
+        "未推断答案。"
+      ]
+    },
+    {
+      "id": "q86",
+      "sourceQuestionNumber": 86,
+      "title": "第【86】题｜几何图形方格推理",
+      "description": "观察 4×4 方格中三角形、正方形、菱形、圆形与浅绿色空缺格的排列规律，选择空缺处应出现的图形。",
+      "instruction": "点击你认为符合规律的选项。",
+      "structure": {
+        "grid": "4×4 方格；含三角形、正方形、菱形、圆形和浅绿色空缺格。",
+        "cells": [
+          "r1c1：上三角形；r1c2：正方形；r1c3：菱形；r1c4：浅绿色空缺格。",
+          "r2c1：菱形；r2c2：圆形；r2c3：浅绿色空缺格；r2c4：正方形。",
+          "r3c1：圆形；r3c2：浅绿色空缺格；r3c3：正方形；r3c4：浅绿色空缺格。",
+          "r4c1：浅绿色空缺格；r4c2：倒三角形；r4c3：三角形；r4c4：菱形。"
+        ],
+        "gap": "浅绿色格为待判断位置；独立素材使用 gap-question.svg 表示。"
+      },
+      "options": {
+        "A": "上三角形。",
+        "B": "倒三角形。",
+        "C": "左向或斜向三角形。",
+        "D": "右向或斜向三角形。",
+        "E": "圆形。",
+        "F": "正方形。",
+        "G": "菱形。",
+        "H": "小正方形。"
+      },
+      "assets": {
+        "docsDir": "docs/web-test-materials/q86/",
+        "publicDir": "public/assets/questions/q86/",
+        "status": "directories-created-only",
+        "items": {
+          "stem-overall.svg": "题干整体：4×4 几何图形方格，含三角形、正方形、菱形、圆形和浅绿色空缺格。",
+          "stem-r1c1.svg": "题干 r1c1：上三角形。",
+          "stem-r1c2.svg": "题干 r1c2：正方形。",
+          "stem-r1c3.svg": "题干 r1c3：菱形。",
+          "stem-r2c1.svg": "题干 r2c1：菱形。",
+          "stem-r2c2.svg": "题干 r2c2：圆形。",
+          "stem-r2c4.svg": "题干 r2c4：正方形。",
+          "stem-r3c1.svg": "题干 r3c1：圆形。",
+          "stem-r3c3.svg": "题干 r3c3：正方形。",
+          "stem-r4c2.svg": "题干 r4c2：倒三角形。",
+          "stem-r4c3.svg": "题干 r4c3：三角形。",
+          "stem-r4c4.svg": "题干 r4c4：菱形。",
+          "gap-question.svg": "浅绿色空缺格的问号占位素材。",
+          "option-a.svg": "选项 A：上三角形。",
+          "option-b.svg": "选项 B：倒三角形。",
+          "option-c.svg": "选项 C：左向或斜向三角形。",
+          "option-d.svg": "选项 D：右向或斜向三角形。",
+          "option-e.svg": "选项 E：圆形。",
+          "option-f.svg": "选项 F：正方形。",
+          "option-g.svg": "选项 G：菱形。",
+          "option-h.svg": "选项 H：小正方形。"
+        }
+      },
+      "warnings": [
+        "q86 选项 A-D 的三角形朝向需在后续 SVG 重绘时复核。",
+        "未推断答案。"
+      ]
+    },
+    {
+      "id": "q87",
+      "sourceQuestionNumber": 87,
+      "title": "第【87】题｜圆形填充纹理方格推理",
+      "description": "观察 4×4 方格中空心圆、竖线圆、斜线圆、横线圆、网格圆和实心圆的排列规律，选择空缺处应出现的圆形纹理。",
+      "instruction": "点击你认为符合规律的选项。",
+      "structure": {
+        "grid": "4×4 方格；包含不同纹理的圆形和浅绿色空缺格。",
+        "cells": [
+          "r1c1：空心圆；r1c2：竖向条纹圆；r1c3：斜向条纹圆；r1c4：空心圆。",
+          "r2c1：斜向条纹圆；r2c2：网格条纹圆；r2c3：浅绿色空缺格；r2c4：横向条纹圆。",
+          "r3c1：网格条纹圆；r3c2：浅绿色空缺格；r3c3：浅绿色空缺格；r3c4：网格条纹圆。",
+          "r4c1：竖向条纹圆；r4c2：浅绿色空缺格；r4c3：浅绿色空缺格；r4c4：斜向条纹圆。"
+        ],
+        "gap": "浅绿色格为待判断位置；独立素材使用 gap-question.svg 表示。"
+      },
+      "options": {
+        "A": "空心圆。",
+        "B": "竖向条纹圆。",
+        "C": "斜向条纹圆。",
+        "D": "另一方向斜向条纹圆。",
+        "E": "斜向条纹圆。",
+        "F": "网格条纹圆。",
+        "G": "实心圆。",
+        "H": "原图中该选项不清晰或未完整显示。"
+      },
+      "assets": {
+        "docsDir": "docs/web-test-materials/q87/",
+        "publicDir": "public/assets/questions/q87/",
+        "status": "directories-created-only",
+        "items": {
+          "stem-overall.svg": "题干整体：4×4 圆形纹理方格，含空心圆、条纹圆、网格圆和浅绿色空缺格。",
+          "stem-r1c1.svg": "题干 r1c1：空心圆。",
+          "stem-r1c2.svg": "题干 r1c2：竖向条纹圆。",
+          "stem-r1c3.svg": "题干 r1c3：斜向条纹圆。",
+          "stem-r1c4.svg": "题干 r1c4：空心圆。",
+          "stem-r2c1.svg": "题干 r2c1：斜向条纹圆。",
+          "stem-r2c2.svg": "题干 r2c2：网格条纹圆。",
+          "stem-r2c4.svg": "题干 r2c4：横向条纹圆。",
+          "stem-r3c1.svg": "题干 r3c1：网格条纹圆。",
+          "stem-r3c4.svg": "题干 r3c4：网格条纹圆。",
+          "stem-r4c1.svg": "题干 r4c1：竖向条纹圆。",
+          "stem-r4c4.svg": "题干 r4c4：斜向条纹圆。",
+          "gap-question.svg": "浅绿色空缺格的问号占位素材。",
+          "option-a.svg": "选项 A：空心圆。",
+          "option-b.svg": "选项 B：竖向条纹圆。",
+          "option-c.svg": "选项 C：斜向条纹圆。",
+          "option-d.svg": "选项 D：另一方向斜向条纹圆。",
+          "option-e.svg": "选项 E：斜向条纹圆。",
+          "option-f.svg": "选项 F：网格条纹圆。",
+          "option-g.svg": "选项 G：实心圆。",
+          "option-h.svg": "选项 H：原图不清晰或未完整显示的圆形纹理。"
+        }
+      },
+      "warnings": [
+        "q87 选项 H 未在照片中清晰显示，需后续复核。",
+        "斜线方向需在 SVG 精修时按原图重新确认。",
+        "未推断答案。"
+      ]
+    },
+    {
+      "id": "q88",
+      "sourceQuestionNumber": 88,
+      "title": "第【88】题｜动物头像方格推理",
+      "description": "观察 4×4 方格中蓝色小猫、狗、黄色小鸟、白色圆脸小鸟与浅绿色空缺格的排列规律，选择空缺处应出现的动物头像。",
+      "instruction": "点击你认为符合规律的选项。",
+      "structure": {
+        "grid": "4×4 方格；动物头像包括蓝色小猫、狗、黄色小鸟、白色圆脸小鸟。",
+        "cells": [
+          "r1c1：蓝色小猫头像；r1c2：狗头像；r1c3：狗头像；r1c4：黄色小鸟头像。",
+          "r2c1：白色圆脸小鸟头像；r2c2：黄色小鸟头像；r2c3：浅绿色空缺格；r2c4：白色圆脸小鸟头像。",
+          "r3c1：黄色小鸟头像；r3c2：浅绿色空缺格；r3c3：浅绿色空缺格；r3c4：蓝色小猫头像。",
+          "r4c1：浅绿色空缺格；r4c2：蓝色小猫头像；r4c3：黄色小鸟头像；r4c4：浅绿色空缺格。"
+        ],
+        "gap": "浅绿色格为待判断位置；独立素材使用 gap-question.svg 表示。"
+      },
+      "options": {
+        "A": "蓝色小猫头像。",
+        "B": "狗头像。",
+        "C": "黄色小鸟头像。",
+        "D": "白色圆脸小鸟头像。",
+        "E": "原图未显示该选项。",
+        "F": "原图未显示该选项。",
+        "G": "原图未显示该选项。",
+        "H": "原图未显示该选项。"
+      },
+      "assets": {
+        "docsDir": "docs/web-test-materials/q88/",
+        "publicDir": "public/assets/questions/q88/",
+        "status": "directories-created-only",
+        "items": {
+          "stem-overall.svg": "题干整体：4×4 动物头像方格，含蓝色小猫、狗、黄色小鸟、白色圆脸小鸟和浅绿色空缺格。",
+          "stem-blue-cat.svg": "蓝色小猫头像小图。",
+          "stem-dog.svg": "狗头像小图。",
+          "stem-yellow-bird.svg": "黄色小鸟头像小图。",
+          "stem-white-bird.svg": "白色圆脸小鸟头像小图。",
+          "gap-question.svg": "浅绿色空缺格的问号占位素材。",
+          "option-a.svg": "选项 A：蓝色小猫头像。",
+          "option-b.svg": "选项 B：狗头像。",
+          "option-c.svg": "选项 C：黄色小鸟头像。",
+          "option-d.svg": "选项 D：白色圆脸小鸟头像。",
+          "option-e.svg": "原图未显示选项 E。",
+          "option-f.svg": "原图未显示选项 F。",
+          "option-g.svg": "原图未显示选项 G。",
+          "option-h.svg": "原图未显示选项 H。"
+        }
+      },
+      "warnings": [
+        "原图 q88 只显示 A-D 四个动物选项，未显示 E-H。",
+        "动物头像适合后续用简化线稿重绘，颜色需统一转为 #4b160b。",
+        "未推断答案。"
+      ]
+    },
+    {
+      "id": "q89",
+      "sourceQuestionNumber": 89,
+      "title": "第【89】题｜表情符号方格推理",
+      "description": "观察 4×4 方格中不同眼睛和嘴形组合的圆脸表情与浅绿色空缺格的排列规律，选择空缺处应出现的表情。",
+      "instruction": "点击你认为符合规律的选项。",
+      "structure": {
+        "grid": "4×4 方格；包含圆脸表情图案和浅绿色空缺格。",
+        "cells": [
+          "r1c1：横线眼横线嘴的中性表情；r1c2：弯眼三角嘴表情；r1c3：横线眼三角嘴表情；r1c4：浅绿色空缺格。",
+          "r2c1：斜眼三角嘴表情；r2c2：圆点眼小圆嘴表情；r2c3：圆点眼表情；r2c4：浅绿色空缺格。",
+          "r3c1：浅绿色空缺格；r3c2：浅绿色空缺格；r3c3：弯眼三角嘴表情；r3c4：浅绿色空缺格。",
+          "r4c1：弯眼笑脸表情；r4c2：横线眼表情；r4c3：浅绿色空缺格；r4c4：横线眼三角嘴表情。"
+        ],
+        "gap": "浅绿色格为待判断位置；独立素材使用 gap-question.svg 表示。"
+      },
+      "options": {
+        "A": "横线眼、横线嘴的中性圆脸。",
+        "B": "弯眼、弯嘴的笑脸。",
+        "C": "横线眼或斜眼配三角嘴的圆脸。",
+        "D": "圆点眼、小圆嘴的惊讶圆脸。",
+        "E": "弯眼、弯嘴的圆脸。",
+        "F": "圆点眼和小圆嘴的圆脸。",
+        "G": "弯眼配三角嘴的圆脸。",
+        "H": "斜眼配三角嘴的圆脸。"
+      },
+      "assets": {
+        "docsDir": "docs/web-test-materials/q89/",
+        "publicDir": "public/assets/questions/q89/",
+        "status": "directories-created-only",
+        "items": {
+          "stem-overall.svg": "题干整体：4×4 表情方格，含多种圆脸表情和浅绿色空缺格。",
+          "stem-face-neutral.svg": "横线眼横线嘴的中性表情。",
+          "stem-face-smile.svg": "弯眼笑脸表情。",
+          "stem-face-triangle-mouth.svg": "三角嘴圆脸表情。",
+          "stem-face-surprised.svg": "圆点眼小圆嘴表情。",
+          "gap-question.svg": "浅绿色空缺格的问号占位素材。",
+          "option-a.svg": "选项 A：横线眼、横线嘴的中性圆脸。",
+          "option-b.svg": "选项 B：弯眼、弯嘴的笑脸。",
+          "option-c.svg": "选项 C：横线眼或斜眼配三角嘴的圆脸。",
+          "option-d.svg": "选项 D：圆点眼、小圆嘴的惊讶圆脸。",
+          "option-e.svg": "选项 E：弯眼、弯嘴的圆脸。",
+          "option-f.svg": "选项 F：圆点眼和小圆嘴的圆脸。",
+          "option-g.svg": "选项 G：弯眼配三角嘴的圆脸。",
+          "option-h.svg": "选项 H：斜眼配三角嘴的圆脸。"
+        }
+      },
+      "warnings": [
+        "q89 表情细节较小，个别眼型和嘴形需后续 SVG 精修时复核。",
+        "未推断答案。"
+      ]
+    },
+    {
+      "id": "q90",
+      "sourceQuestionNumber": 90,
+      "title": "第【90】题｜表情符号方格推理",
+      "description": "观察 4×4 方格中笑脸、中性脸、皱眉脸等圆脸表情与浅绿色空缺格的排列规律，选择空缺处应出现的表情。",
+      "instruction": "点击你认为符合规律的选项。",
+      "structure": {
+        "grid": "4×4 方格；包含不同眼睛和嘴形组合的圆脸表情。",
+        "cells": [
+          "r1c1：弯眼笑脸；r1c2：横线眼中性脸；r1c3：皱眉或紧闭眼表情；r1c4：浅绿色空缺格。",
+          "r2c1：弯眼笑脸；r2c2：横线眼中性脸；r2c3：浅绿色空缺格；r2c4：斜眼或皱眉表情。",
+          "r3c1：浅绿色空缺格；r3c2：浅绿色空缺格；r3c3：浅绿色空缺格；r3c4：横线眼中性脸。",
+          "r4c1：横线眼中性脸；r4c2：弯眼笑脸；r4c3：弯眼笑脸；r4c4：浅绿色空缺格。"
+        ],
+        "gap": "浅绿色格为待判断位置；独立素材使用 gap-question.svg 表示。"
+      },
+      "options": {
+        "A": "弯眼笑脸。",
+        "B": "横线眼中性脸。",
+        "C": "皱眉或紧闭眼表情。",
+        "D": "横线眼中性脸。",
+        "E": "弯眼笑脸。",
+        "F": "弯眼笑脸。",
+        "G": "斜眼或忧愁表情。",
+        "H": "横线眼或闭眼中性表情。"
+      },
+      "assets": {
+        "docsDir": "docs/web-test-materials/q90/",
+        "publicDir": "public/assets/questions/q90/",
+        "status": "directories-created-only",
+        "items": {
+          "stem-overall.svg": "题干整体：4×4 表情方格，含笑脸、中性脸、皱眉脸和浅绿色空缺格。",
+          "stem-face-smile.svg": "弯眼笑脸。",
+          "stem-face-neutral.svg": "横线眼中性脸。",
+          "stem-face-frown.svg": "皱眉或紧闭眼表情。",
+          "stem-face-slanted.svg": "斜眼或忧愁表情。",
+          "gap-question.svg": "浅绿色空缺格的问号占位素材。",
+          "option-a.svg": "选项 A：弯眼笑脸。",
+          "option-b.svg": "选项 B：横线眼中性脸。",
+          "option-c.svg": "选项 C：皱眉或紧闭眼表情。",
+          "option-d.svg": "选项 D：横线眼中性脸。",
+          "option-e.svg": "选项 E：弯眼笑脸。",
+          "option-f.svg": "选项 F：弯眼笑脸。",
+          "option-g.svg": "选项 G：斜眼或忧愁表情。",
+          "option-h.svg": "选项 H：横线眼或闭眼中性表情。"
+        }
+      },
+      "warnings": [
+        "q90 表情线条较小，C/G/H 等选项的准确眼型和嘴形需后续 SVG 重绘时复核。",
+        "未推断答案。"
+      ]
+    }
+  ],
+  "globalWarnings": [
+    "本批次按用户调整后的优先级先完成 JSON；SVG 仅创建目录，未绘制正式素材。",
+    "所有正式 SVG 后续应使用纯白背景和 #4b160b 线条或填充，不包含题号、选项字母、答案、解析、外框卡片或阴影。",
+    "q80、q81、q83、q88 原图只显示 A-D 选项；JSON 中 E-H 明确标记为原图未显示。",
+    "拍摄图片有旋转、透视和页面弯曲，细节型图案在 SVG 精修前应二次复核。"
+  ]
+}

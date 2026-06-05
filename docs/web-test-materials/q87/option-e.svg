@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img">
+  <title>选项 E：斜向条纹圆。</title>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs><clipPath id="clipq87optionesvg"><circle cx="80" cy="80" r="45"/></clipPath></defs>
+  <circle cx="80" cy="80" r="45" fill="none" stroke="#4b160b" stroke-width="3.2"/>
+  <defs><clipPath id="clipq87optionesvgr"><rect x="35" y="35" width="90" height="90"/></clipPath></defs>
+  <line x1="-80" y1="28" x2="30" y2="132" stroke="#4b160b" stroke-width="3.2" clip-path="url(#clipq87optionesvgr)"/>
+  <line x1="-66" y1="28" x2="44" y2="132" stroke="#4b160b" stroke-width="3.2" clip-path="url(#clipq87optionesvgr)"/>
+  <line x1="-52" y1="28" x2="58" y2="132" stroke="#4b160b" stroke-width="3.2" clip-path="url(#clipq87optionesvgr)"/>
+  <line x1="-38" y1="28" x2="72" y2="132" stroke="#4b160b" stroke-width="3.2" clip-path="url(#clipq87optionesvgr)"/>
+  <line x1="-24" y1="28" x2="86" y2="132" stroke="#4b160b" stroke-width="3.2" clip-path="url(#clipq87optionesvgr)"/>
+  <line x1="-10" y1="28" x2="100" y2="132" stroke="#4b160b" stroke-width="3.2" clip-path="url(#clipq87optionesvgr)"/>
+  <line x1="4" y1="28" x2="114" y2="132" stroke="#4b160b" stroke-width="3.2" clip-path="url(#clipq87optionesvgr)"/>
+  <line x1="18" y1="28" x2="128" y2="132" stroke="#4b160b" stroke-width="3.2" clip-path="url(#clipq87optionesvgr)"/>
+  <line x1="32" y1="28" x2="142" y2="132" stroke="#4b160b" stroke-width="3.2" clip-path="url(#clipq87optionesvgr)"/>
+  <line x1="46" y1="28" x2="156" y2="132" stroke="#4b160b" stroke-width="3.2" clip-path="url(#clipq87optionesvgr)"/>
+  <line x1="60" y1="28" x2="170" y2="132" stroke="#4b160b" stroke-width="3.2" clip-path="url(#clipq87optionesvgr)"/>
+  <line x1="74" y1="28" x2="184" y2="132" stroke="#4b160b" stroke-width="3.2" clip-path="url(#clipq87optionesvgr)"/>
+  <line x1="88" y1="28" x2="198" y2="132" stroke="#4b160b" stroke-width="3.2" clip-path="url(#clipq87optionesvgr)"/>
+  <line x1="102" y1="28" x2="212" y2="132" stroke="#4b160b" stroke-width="3.2" clip-path="url(#clipq87optionesvgr)"/>
+  <line x1="116" y1="28" x2="226" y2="132" stroke="#4b160b" stroke-width="3.2" clip-path="url(#clipq87optionesvgr)"/>
+  <line x1="130" y1="28" x2="240" y2="132" stroke="#4b160b" stroke-width="3.2" clip-path="url(#clipq87optionesvgr)"/>
+  <line x1="144" y1="28" x2="254" y2="132" stroke="#4b160b" stroke-width="3.2" clip-path="url(#clipq87optionesvgr)"/>
+  <line x1="158" y1="28" x2="268" y2="132" stroke="#4b160b" stroke-width="3.2" clip-path="url(#clipq87optionesvgr)"/>
+  <line x1="172" y1="28" x2="282" y2="132" stroke="#4b160b" stroke-width="3.2" clip-path="url(#clipq87optionesvgr)"/>
+
+</svg>

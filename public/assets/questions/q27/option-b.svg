@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img">
+  <title>选项 B：分割六边形内有一枚空心圆点，圆点位于右下附近。</title>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs><clipPath id="clipq27optionbsvg"><circle cx="80" cy="80" r="45"/></clipPath></defs>
+  <circle cx="80" cy="80" r="45" fill="none" stroke="#4b160b" stroke-width="3.2"/>
+  <circle cx="62" cy="62" r="6" fill="none" stroke="#4b160b" stroke-width="3.2"/>
+  <circle cx="100" cy="98" r="6" fill="#4b160b" stroke="#4b160b" stroke-width="3.2"/>
+
+</svg>

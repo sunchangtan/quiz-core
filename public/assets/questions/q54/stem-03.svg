@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img">
+  <title>第54题题干小图：第1行第3列：圆内上半区域为竖向条纹，下方有空心点和实心点。</title>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs><clipPath id="clipq54stem03svg"><circle cx="80" cy="80" r="45"/></clipPath></defs>
+  <circle cx="80" cy="80" r="45" fill="none" stroke="#4b160b" stroke-width="3.2"/>
+  <defs><clipPath id="clipq54stem03svgr"><rect x="35" y="35" width="90" height="45"/></clipPath></defs>
+  <line x1="45" y1="35" x2="45" y2="125" stroke="#4b160b" stroke-width="3.2" clip-path="url(#clipq54stem03svgr)"/>
+  <line x1="57" y1="35" x2="57" y2="125" stroke="#4b160b" stroke-width="3.2" clip-path="url(#clipq54stem03svgr)"/>
+  <line x1="69" y1="35" x2="69" y2="125" stroke="#4b160b" stroke-width="3.2" clip-path="url(#clipq54stem03svgr)"/>
+  <line x1="81" y1="35" x2="81" y2="125" stroke="#4b160b" stroke-width="3.2" clip-path="url(#clipq54stem03svgr)"/>
+  <line x1="93" y1="35" x2="93" y2="125" stroke="#4b160b" stroke-width="3.2" clip-path="url(#clipq54stem03svgr)"/>
+  <line x1="105" y1="35" x2="105" y2="125" stroke="#4b160b" stroke-width="3.2" clip-path="url(#clipq54stem03svgr)"/>
+  <line x1="117" y1="35" x2="117" y2="125" stroke="#4b160b" stroke-width="3.2" clip-path="url(#clipq54stem03svgr)"/>
+  <circle cx="62" cy="62" r="6" fill="none" stroke="#4b160b" stroke-width="3.2"/>
+  <circle cx="100" cy="98" r="6" fill="#4b160b" stroke="#4b160b" stroke-width="3.2"/>
+
+</svg>

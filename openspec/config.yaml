@@ -1,0 +1,41 @@
+schema: spec-driven
+
+# Project context (optional)
+# This is shown to AI when creating artifacts.
+# Add your tech stack, conventions, style guides, domain knowledge, etc.
+# Example:
+#   context: |
+#     Tech stack: TypeScript, React, Node.js
+#     We use conventional commits
+#     Domain: e-commerce platform
+
+# Per-artifact rules (optional)
+# Add custom rules for specific artifacts.
+# Example:
+#   rules:
+#     proposal:
+#       - Keep proposals under 500 words
+#       - Always include a "Non-goals" section
+#     tasks:
+#       - Break tasks into chunks of max 2 hours
+
+context: |
+  语言：中文（简体）
+  所有 OpenSpec 产出物必须使用简体中文撰写。
+  
+  项目文档规范：
+  - proposal.md 使用中文描述背景、目标、非目标、影响范围、风险。
+  - design.md 使用中文描述架构方案、数据模型、接口设计、状态机、异常处理、兼容性方案。
+  - tasks.md 使用中文拆分开发任务，任务粒度必须可执行、可验证。
+  - specs/**/*.md 使用中文描述业务规格和验收标准。
+  
+  技术表达规范：
+  - 代码标识符、类名、方法名、表名、字段名、接口路径、枚举值保持英文原文。
+  - API、SDK、DTO、VO、BO、Repository、Service、Controller、Entity、Schema、Migration 等技术术语可以保留英文。
+  - 不要把代码、SQL、接口路径、配置项翻译成中文。
+  - 中文文档中允许保留 Given / When / Then 结构。
+  
+  需求质量要求：
+  - 如果需求存在冲突、缺失、不自洽，必须先输出“问题清单”和“待确认事项”，不要直接进入实现。
+  - 涉及数据库、接口、权限、状态机、核销、导出、审批、财务、安全相关需求时，必须补充验收标准和测试场景。
+  - 涉及历史兼容或存量数据时，必须说明迁移方案和回滚方案。

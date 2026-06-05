@@ -1,0 +1,1215 @@
+{
+  "batch": "05",
+  "sourceImages": [
+    "Image #1",
+    "Image #2",
+    "Image #3",
+    "Image #4"
+  ],
+  "scope": {
+    "questionNumbers": [
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78
+    ],
+    "notes": "按原图可见题号提取；本次按用户要求只写 JSON 并创建题号目录，未生成 SVG 文件。"
+  },
+  "assetPolicy": {
+    "svgGeneration": "skipped",
+    "reason": "用户要求优先收敛输出 batch JSON；SVG 后续可按本 JSON 的 asset alt 描述补绘。",
+    "intendedAssetNames": [
+      "stem-overall.svg",
+      "gap-question.svg",
+      "option-a.svg",
+      "option-b.svg",
+      "option-c.svg",
+      "option-d.svg",
+      "option-e.svg",
+      "option-f.svg",
+      "option-g.svg",
+      "option-h.svg"
+    ]
+  },
+  "questions": [
+    {
+      "id": "q63",
+      "number": 63,
+      "title": "第【63】题｜图形矩阵推理",
+      "description": "观察 4×4 方格中三角形、圆形、正方形、菱形及条纹圆的位置变化，判断右下 2×2 问号区块应出现的组合。",
+      "instruction": "从选项中选择可填入 ?1、?2、?3、?4 的 2×2 图形组合。",
+      "structure": {
+        "layout": "4×4 方格，右下 2×2 为缺失区块。",
+        "given": [
+          "第1行：竖向菱形、右指三角形、正方形、横向菱形。",
+          "第2行：略倾斜正方形、圆形、斜线条纹圆、倒三角形。",
+          "第3行：圆形、略倾斜正方形、?1、?2。",
+          "第4行：左指三角形、竖向菱形、?3、?4。"
+        ],
+        "gaps": [
+          "?1 位于第3行第3列",
+          "?2 位于第3行第4列",
+          "?3 位于第4行第3列",
+          "?4 位于第4行第4列"
+        ]
+      },
+      "options": {
+        "A": {
+          "presentInImage": true,
+          "description": "2×2：左上为上指三角形，右上为圆形，左下为横向菱形，右下为正方形。"
+        },
+        "B": {
+          "presentInImage": true,
+          "description": "2×2：左上为上指三角形，右上为斜线条纹圆，左下为横向菱形，右下为正方形。"
+        },
+        "C": {
+          "presentInImage": true,
+          "description": "2×2：左上为上指三角形，右上为圆形，左下为竖向菱形，右下为正方形。"
+        },
+        "D": {
+          "presentInImage": true,
+          "description": "2×2：左上为左指三角形，右上为斜线条纹圆，左下为竖向菱形，右下为正方形。"
+        },
+        "E": {
+          "presentInImage": false,
+          "description": "原图该题未显示 E 选项。"
+        },
+        "F": {
+          "presentInImage": false,
+          "description": "原图该题未显示 F 选项。"
+        },
+        "G": {
+          "presentInImage": false,
+          "description": "原图该题未显示 G 选项。"
+        },
+        "H": {
+          "presentInImage": false,
+          "description": "原图该题未显示 H 选项。"
+        }
+      },
+      "assets": {
+        "status": "not_generated",
+        "alts": {
+          "stem-overall.svg": "第63题题干整体：4×4 几何图形矩阵，右下 2×2 为 ?1 至 ?4。",
+          "gap-question.svg": "第63题问号区块：2×2 缺失格分别标记 ?1、?2、?3、?4。",
+          "option-a.svg": "第63题选项A：上三角、圆、横向菱形、正方形组成的 2×2 方格。",
+          "option-b.svg": "第63题选项B：上三角、斜线条纹圆、横向菱形、正方形组成的 2×2 方格。",
+          "option-c.svg": "第63题选项C：上三角、圆、竖向菱形、正方形组成的 2×2 方格。",
+          "option-d.svg": "第63题选项D：左三角、斜线条纹圆、竖向菱形、正方形组成的 2×2 方格。",
+          "option-e.svg": "第63题选项E：原图未显示，未生成素材。",
+          "option-f.svg": "第63题选项F：原图未显示，未生成素材。",
+          "option-g.svg": "第63题选项G：原图未显示，未生成素材。",
+          "option-h.svg": "第63题选项H：原图未显示，未生成素材。"
+        }
+      },
+      "warnings": [
+        "原图该题只显示 A-D 四个选项；JSON 保留 E-H 键但标记为未显示。",
+        "个别正方形在照片中有透视倾斜，描述按印刷意图记录为正方形或略倾斜正方形。"
+      ]
+    },
+    {
+      "id": "q64",
+      "number": 64,
+      "title": "第【64】题｜图形矩阵推理",
+      "description": "观察 4×4 方格中星形、圆形、正方形、双环圆的排列关系，判断右下 2×2 问号区块。",
+      "instruction": "从选项中选择可填入 ?1、?2、?3、?4 的 2×2 图形组合。",
+      "structure": {
+        "layout": "4×4 方格，右下 2×2 为缺失区块。",
+        "given": [
+          "第1行：星形、圆形、正方形、星形。",
+          "第2行：正方形、双环圆、双环圆、圆形。",
+          "第3行：双环圆、正方形、?1、?2。",
+          "第4行：圆形、星形、?3、?4。"
+        ],
+        "gaps": [
+          "?1 位于第3行第3列",
+          "?2 位于第3行第4列",
+          "?3 位于第4行第3列",
+          "?4 位于第4行第4列"
+        ]
+      },
+      "options": {
+        "A": {
+          "presentInImage": true,
+          "description": "2×2：左上为星形，右上为圆形，左下为正方形，右下为双环圆。"
+        },
+        "B": {
+          "presentInImage": true,
+          "description": "2×2：左上为正方形，右上为星形，左下为双环圆，右下为圆形。"
+        },
+        "C": {
+          "presentInImage": true,
+          "description": "2×2：左上为正方形，右上为星形，左下为双环圆，右下为圆形。"
+        },
+        "D": {
+          "presentInImage": true,
+          "description": "2×2：左上为圆形，右上为双环圆，左下为星形，右下为正方形。"
+        },
+        "E": {
+          "presentInImage": false,
+          "description": "原图该题未显示 E 选项。"
+        },
+        "F": {
+          "presentInImage": false,
+          "description": "原图该题未显示 F 选项。"
+        },
+        "G": {
+          "presentInImage": false,
+          "description": "原图该题未显示 G 选项。"
+        },
+        "H": {
+          "presentInImage": false,
+          "description": "原图该题未显示 H 选项。"
+        }
+      },
+      "assets": {
+        "status": "not_generated",
+        "alts": {
+          "stem-overall.svg": "第64题题干整体：4×4 星形、圆形、正方形、双环圆矩阵，右下 2×2 为问号。",
+          "gap-question.svg": "第64题问号区块：2×2 缺失格分别标记 ?1、?2、?3、?4。",
+          "option-a.svg": "第64题选项A：星形、圆形、正方形、双环圆组成的 2×2 方格。",
+          "option-b.svg": "第64题选项B：正方形、星形、双环圆、圆形组成的 2×2 方格。",
+          "option-c.svg": "第64题选项C：正方形、星形、双环圆、圆形组成的 2×2 方格。",
+          "option-d.svg": "第64题选项D：圆形、双环圆、星形、正方形组成的 2×2 方格。",
+          "option-e.svg": "第64题选项E：原图未显示，未生成素材。",
+          "option-f.svg": "第64题选项F：原图未显示，未生成素材。",
+          "option-g.svg": "第64题选项G：原图未显示，未生成素材。",
+          "option-h.svg": "第64题选项H：原图未显示，未生成素材。"
+        }
+      },
+      "warnings": [
+        "原图该题只显示 A-D 四个选项；JSON 保留 E-H 键但标记为未显示。",
+        "照片中 B 与 C 选项极为相似，当前按可见内容记录为同一组图形，需后续高清源复核。"
+      ]
+    },
+    {
+      "id": "q65",
+      "number": 65,
+      "title": "第【65】题｜表情矩阵推理",
+      "description": "观察 4×4 方格中笑脸、平直表情、难过表情的排列关系，判断右下 2×2 问号区块。",
+      "instruction": "从选项中选择可填入 ?1、?2、?3、?4 的 2×2 表情组合。",
+      "structure": {
+        "layout": "4×4 方格，右下 2×2 为缺失区块。",
+        "given": [
+          "第1行：笑脸、平直表情、难过表情、笑脸。",
+          "第2行：难过表情、平直表情、平直表情、微笑表情。",
+          "第3行：平直表情、难过表情、?1、?2。",
+          "第4行：微笑表情、笑脸、?3、?4。"
+        ],
+        "gaps": [
+          "?1 位于第3行第3列",
+          "?2 位于第3行第4列",
+          "?3 位于第4行第3列",
+          "?4 位于第4行第4列"
+        ]
+      },
+      "options": {
+        "A": {
+          "presentInImage": true,
+          "description": "2×2：左上为难过表情，右上为笑脸，左下为平直表情，右下为笑脸。"
+        },
+        "B": {
+          "presentInImage": true,
+          "description": "2×2：左上为笑脸，右上为平直表情，左下为难过表情，右下为难过表情。"
+        },
+        "C": {
+          "presentInImage": true,
+          "description": "2×2：左上为难过表情，右上为平直表情，左下为笑脸，右下为难过表情。"
+        },
+        "D": {
+          "presentInImage": true,
+          "description": "2×2：左上为微笑或平直眼笑脸，右上为平直表情，左下为笑脸，右下为难过表情。"
+        },
+        "E": {
+          "presentInImage": false,
+          "description": "原图该题未显示 E 选项。"
+        },
+        "F": {
+          "presentInImage": false,
+          "description": "原图该题未显示 F 选项。"
+        },
+        "G": {
+          "presentInImage": false,
+          "description": "原图该题未显示 G 选项。"
+        },
+        "H": {
+          "presentInImage": false,
+          "description": "原图该题未显示 H 选项。"
+        }
+      },
+      "assets": {
+        "status": "not_generated",
+        "alts": {
+          "stem-overall.svg": "第65题题干整体：4×4 表情脸矩阵，右下 2×2 为问号。",
+          "gap-question.svg": "第65题问号区块：2×2 缺失格分别标记 ?1、?2、?3、?4。",
+          "option-a.svg": "第65题选项A：难过、笑脸、平直、笑脸组成的 2×2 表情方格。",
+          "option-b.svg": "第65题选项B：笑脸、平直、难过、难过组成的 2×2 表情方格。",
+          "option-c.svg": "第65题选项C：难过、平直、笑脸、难过组成的 2×2 表情方格。",
+          "option-d.svg": "第65题选项D：微笑或平直眼笑脸、平直、笑脸、难过组成的 2×2 表情方格。",
+          "option-e.svg": "第65题选项E：原图未显示，未生成素材。",
+          "option-f.svg": "第65题选项F：原图未显示，未生成素材。",
+          "option-g.svg": "第65题选项G：原图未显示，未生成素材。",
+          "option-h.svg": "第65题选项H：原图未显示，未生成素材。"
+        }
+      },
+      "warnings": [
+        "原图该题只显示 A-D 四个选项；JSON 保留 E-H 键但标记为未显示。",
+        "部分表情眼睛和嘴型较小，D 选项左上表情类型需高清源复核。"
+      ]
+    },
+    {
+      "id": "q66",
+      "number": 66,
+      "title": "第【66】题｜表情矩阵推理",
+      "description": "观察 4×4 方格中平直脸、笑脸、惊讶脸、三角嘴脸的排列关系，判断右下 2×2 问号区块。",
+      "instruction": "从选项中选择可填入 ?1、?2、?3、?4 的 2×2 表情组合。",
+      "structure": {
+        "layout": "4×4 方格，右下 2×2 为缺失区块。",
+        "given": [
+          "第1行：平直脸、开口笑脸、三角嘴平直脸、平直脸。",
+          "第2行：三角嘴平直脸、圆口惊讶脸、圆口惊讶脸、开口笑脸。",
+          "第3行：圆口惊讶脸、三角嘴平直脸、?1、?2。",
+          "第4行：开口笑脸、平直脸、?3、?4。"
+        ],
+        "gaps": [
+          "?1 位于第3行第3列",
+          "?2 位于第3行第4列",
+          "?3 位于第4行第3列",
+          "?4 位于第4行第4列"
+        ]
+      },
+      "options": {
+        "A": {
+          "presentInImage": true,
+          "description": "2×2：左上为开口笑脸，右上为圆口惊讶脸，左下为平直脸，右下为三角嘴平直脸。"
+        },
+        "B": {
+          "presentInImage": true,
+          "description": "2×2：左上为开口笑脸，右上为圆口惊讶脸，左下为平直脸，右下为开口笑脸。"
+        },
+        "C": {
+          "presentInImage": true,
+          "description": "2×2：左上为圆口惊讶脸，右上为开口笑脸，左下为平直脸，右下为三角嘴平直脸。"
+        },
+        "D": {
+          "presentInImage": true,
+          "description": "2×2：左上为圆口惊讶脸，右上为三角嘴平直脸，左下为平直脸，右下为开口笑脸。"
+        },
+        "E": {
+          "presentInImage": false,
+          "description": "原图该题未显示 E 选项。"
+        },
+        "F": {
+          "presentInImage": false,
+          "description": "原图该题未显示 F 选项。"
+        },
+        "G": {
+          "presentInImage": false,
+          "description": "原图该题未显示 G 选项。"
+        },
+        "H": {
+          "presentInImage": false,
+          "description": "原图该题未显示 H 选项。"
+        }
+      },
+      "assets": {
+        "status": "not_generated",
+        "alts": {
+          "stem-overall.svg": "第66题题干整体：4×4 表情脸矩阵，右下 2×2 为问号。",
+          "gap-question.svg": "第66题问号区块：2×2 缺失格分别标记 ?1、?2、?3、?4。",
+          "option-a.svg": "第66题选项A：开口笑、惊讶、平直、三角嘴组成的 2×2 表情方格。",
+          "option-b.svg": "第66题选项B：开口笑、惊讶、平直、开口笑组成的 2×2 表情方格。",
+          "option-c.svg": "第66题选项C：惊讶、开口笑、平直、三角嘴组成的 2×2 表情方格。",
+          "option-d.svg": "第66题选项D：惊讶、三角嘴、平直、开口笑组成的 2×2 表情方格。",
+          "option-e.svg": "第66题选项E：原图未显示，未生成素材。",
+          "option-f.svg": "第66题选项F：原图未显示，未生成素材。",
+          "option-g.svg": "第66题选项G：原图未显示，未生成素材。",
+          "option-h.svg": "第66题选项H：原图未显示，未生成素材。"
+        }
+      },
+      "warnings": [
+        "原图该题只显示 A-D 四个选项；JSON 保留 E-H 键但标记为未显示。",
+        "表情局部线条较细，三角嘴与平直嘴的细节需 SVG 阶段再次核对。"
+      ]
+    },
+    {
+      "id": "q67",
+      "number": 67,
+      "title": "第【67】题｜动物图案矩阵推理",
+      "description": "观察 4×4 方格中猫、狗、黄小鸡、白色小鸟图案的排列关系，判断右下 2×2 问号区块。",
+      "instruction": "从选项中选择可填入 ?1、?2、?3、?4 的 2×2 动物图案组合。",
+      "structure": {
+        "layout": "4×4 方格，右下 2×2 为缺失区块。",
+        "given": [
+          "第1行：蓝色猫头、黄色狗头、黄色狗头、黄色小鸡。",
+          "第2行：白色小鸟、黄色小鸡、蓝色猫头、白色小鸟。",
+          "第3行：黄色小鸡、白色小鸟、?1、?2。",
+          "第4行：黄色狗头、蓝色猫头、?3、?4。"
+        ],
+        "gaps": [
+          "?1 位于第3行第3列",
+          "?2 位于第3行第4列",
+          "?3 位于第4行第3列",
+          "?4 位于第4行第4列"
+        ]
+      },
+      "options": {
+        "A": {
+          "presentInImage": true,
+          "description": "2×2：左上为白色小鸟，右上为蓝色猫头，左下为黄色小鸡，右下为黄色狗头。"
+        },
+        "B": {
+          "presentInImage": true,
+          "description": "2×2：左上为黄色小鸡，右上为蓝色猫头，左下为白色小鸟，右下为黄色狗头。"
+        },
+        "C": {
+          "presentInImage": true,
+          "description": "2×2：左上为蓝色猫头，右上为白色小鸟，左下为黄色小鸡，右下为黄色狗头。"
+        },
+        "D": {
+          "presentInImage": true,
+          "description": "2×2：左上为白色小鸟，右上为黄色小鸡，左下为蓝色猫头，右下为黄色狗头。"
+        },
+        "E": {
+          "presentInImage": false,
+          "description": "原图该题未显示 E 选项。"
+        },
+        "F": {
+          "presentInImage": false,
+          "description": "原图该题未显示 F 选项。"
+        },
+        "G": {
+          "presentInImage": false,
+          "description": "原图该题未显示 G 选项。"
+        },
+        "H": {
+          "presentInImage": false,
+          "description": "原图该题未显示 H 选项。"
+        }
+      },
+      "assets": {
+        "status": "not_generated",
+        "alts": {
+          "stem-overall.svg": "第67题题干整体：4×4 动物头像矩阵，右下 2×2 为问号。",
+          "gap-question.svg": "第67题问号区块：2×2 缺失格分别标记 ?1、?2、?3、?4。",
+          "option-a.svg": "第67题选项A：白鸟、蓝猫、黄鸡、黄狗组成的 2×2 方格。",
+          "option-b.svg": "第67题选项B：黄鸡、蓝猫、白鸟、黄狗组成的 2×2 方格。",
+          "option-c.svg": "第67题选项C：蓝猫、白鸟、黄鸡、黄狗组成的 2×2 方格。",
+          "option-d.svg": "第67题选项D：白鸟、黄鸡、蓝猫、黄狗组成的 2×2 方格。",
+          "option-e.svg": "第67题选项E：原图未显示，未生成素材。",
+          "option-f.svg": "第67题选项F：原图未显示，未生成素材。",
+          "option-g.svg": "第67题选项G：原图未显示，未生成素材。",
+          "option-h.svg": "第67题选项H：原图未显示，未生成素材。"
+        }
+      },
+      "warnings": [
+        "原图该题只显示 A-D 四个选项；JSON 保留 E-H 键但标记为未显示。",
+        "动物图案为彩色印刷；后续若按统一深棕 SVG 重绘，需要保留形状身份而非颜色。"
+      ]
+    },
+    {
+      "id": "q68",
+      "number": 68,
+      "title": "第【68】题｜动物图案矩阵推理",
+      "description": "观察 4×4 方格中猪、狗、狐狸、猫图案的排列关系，判断右下 2×2 问号区块。",
+      "instruction": "从选项中选择可填入 ?1、?2、?3、?4 的 2×2 动物图案组合。",
+      "structure": {
+        "layout": "4×4 方格，右下 2×2 为缺失区块。",
+        "given": [
+          "第1行：粉色猪头、黄色狗头、黄色狗头、狐狸头。",
+          "第2行：蓝色猫头、狐狸头、粉色猪头、蓝色猫头。",
+          "第3行：狐狸头、蓝色猫头、?1、?2。",
+          "第4行：黄色狗头、粉色猪头、?3、?4。"
+        ],
+        "gaps": [
+          "?1 位于第3行第3列",
+          "?2 位于第3行第4列",
+          "?3 位于第4行第3列",
+          "?4 位于第4行第4列"
+        ]
+      },
+      "options": {
+        "A": {
+          "presentInImage": true,
+          "description": "2×2：左上为蓝色猫头，右上为粉色猪头，左下为狐狸头，右下为黄色狗头。"
+        },
+        "B": {
+          "presentInImage": true,
+          "description": "2×2：左上为黄色狗头，右上为粉色猪头，左下为狐狸头，右下为蓝色猫头。"
+        },
+        "C": {
+          "presentInImage": true,
+          "description": "2×2：左上为狐狸头，右上为粉色猪头，左下为蓝色猫头，右下为黄色狗头。"
+        },
+        "D": {
+          "presentInImage": true,
+          "description": "2×2：左上为黄色狗头，右上为粉色猪头，左下为狐狸头，右下为蓝色猫头。"
+        },
+        "E": {
+          "presentInImage": false,
+          "description": "原图该题未显示 E 选项。"
+        },
+        "F": {
+          "presentInImage": false,
+          "description": "原图该题未显示 F 选项。"
+        },
+        "G": {
+          "presentInImage": false,
+          "description": "原图该题未显示 G 选项。"
+        },
+        "H": {
+          "presentInImage": false,
+          "description": "原图该题未显示 H 选项。"
+        }
+      },
+      "assets": {
+        "status": "not_generated",
+        "alts": {
+          "stem-overall.svg": "第68题题干整体：4×4 动物头像矩阵，右下 2×2 为问号。",
+          "gap-question.svg": "第68题问号区块：2×2 缺失格分别标记 ?1、?2、?3、?4。",
+          "option-a.svg": "第68题选项A：蓝猫、粉猪、狐狸、黄狗组成的 2×2 方格。",
+          "option-b.svg": "第68题选项B：黄狗、粉猪、狐狸、蓝猫组成的 2×2 方格。",
+          "option-c.svg": "第68题选项C：狐狸、粉猪、蓝猫、黄狗组成的 2×2 方格。",
+          "option-d.svg": "第68题选项D：黄狗、粉猪、狐狸、蓝猫组成的 2×2 方格。",
+          "option-e.svg": "第68题选项E：原图未显示，未生成素材。",
+          "option-f.svg": "第68题选项F：原图未显示，未生成素材。",
+          "option-g.svg": "第68题选项G：原图未显示，未生成素材。",
+          "option-h.svg": "第68题选项H：原图未显示，未生成素材。"
+        }
+      },
+      "warnings": [
+        "原图该题只显示 A-D 四个选项；JSON 保留 E-H 键但标记为未显示。",
+        "照片中 B 与 D 选项看起来高度相似，当前按可见内容记录为同一组动物位置，需后续高清源复核。"
+      ]
+    },
+    {
+      "id": "q69",
+      "number": 69,
+      "title": "第【69】题｜图形矩阵推理",
+      "description": "观察 4×4 方格中三角形、圆形、正方形、菱形的排列关系，判断右下 2×2 问号区块。",
+      "instruction": "从选项中选择可填入 ?1、?2、?3、?4 的 2×2 图形组合。",
+      "structure": {
+        "layout": "4×4 方格，右下 2×2 为缺失区块。",
+        "given": [
+          "第1行：倒三角形、圆形、圆形、正方形。",
+          "第2行：横向菱形、正方形、右指三角形、竖向菱形。",
+          "第3行：正方形、横向菱形、?1、?2。",
+          "第4行：圆形、上指三角形、?3、?4。"
+        ],
+        "gaps": [
+          "?1 位于第3行第3列",
+          "?2 位于第3行第4列",
+          "?3 位于第4行第3列",
+          "?4 位于第4行第4列"
+        ]
+      },
+      "options": {
+        "A": {
+          "presentInImage": true,
+          "description": "2×2：左上为左指三角形，右上为横向菱形，左下为正方形，右下为圆形。"
+        },
+        "B": {
+          "presentInImage": true,
+          "description": "2×2：左上为竖向菱形，右上为左指三角形，左下为正方形，右下为圆形。"
+        },
+        "C": {
+          "presentInImage": true,
+          "description": "2×2：左上为左指三角形，右上为正方形，左下为横向菱形，右下为圆形。"
+        },
+        "D": {
+          "presentInImage": true,
+          "description": "2×2：左上为左指三角形，右上为正方形，左下为竖向菱形，右下为圆形。"
+        },
+        "E": {
+          "presentInImage": false,
+          "description": "原图该题未显示 E 选项。"
+        },
+        "F": {
+          "presentInImage": false,
+          "description": "原图该题未显示 F 选项。"
+        },
+        "G": {
+          "presentInImage": false,
+          "description": "原图该题未显示 G 选项。"
+        },
+        "H": {
+          "presentInImage": false,
+          "description": "原图该题未显示 H 选项。"
+        }
+      },
+      "assets": {
+        "status": "not_generated",
+        "alts": {
+          "stem-overall.svg": "第69题题干整体：4×4 几何图形矩阵，右下 2×2 为问号。",
+          "gap-question.svg": "第69题问号区块：2×2 缺失格分别标记 ?1、?2、?3、?4。",
+          "option-a.svg": "第69题选项A：左三角、横向菱形、正方形、圆形组成的 2×2 方格。",
+          "option-b.svg": "第69题选项B：竖向菱形、左三角、正方形、圆形组成的 2×2 方格。",
+          "option-c.svg": "第69题选项C：左三角、正方形、横向菱形、圆形组成的 2×2 方格。",
+          "option-d.svg": "第69题选项D：左三角、正方形、竖向菱形、圆形组成的 2×2 方格。",
+          "option-e.svg": "第69题选项E：原图未显示，未生成素材。",
+          "option-f.svg": "第69题选项F：原图未显示，未生成素材。",
+          "option-g.svg": "第69题选项G：原图未显示，未生成素材。",
+          "option-h.svg": "第69题选项H：原图未显示，未生成素材。"
+        }
+      },
+      "warnings": [
+        "原图该题只显示 A-D 四个选项；JSON 保留 E-H 键但标记为未显示。"
+      ]
+    },
+    {
+      "id": "q70",
+      "number": 70,
+      "title": "第【70】题｜符号矩阵推理",
+      "description": "观察 4×6 方格中圆、箭头、直线、加号、三角形的排列关系，判断右下 2×2 问号区块。",
+      "instruction": "从 A-H 中选择可填入右下 2×2 缺失区域的符号组合。",
+      "structure": {
+        "layout": "4×6 方格，右下 2×2 为缺失区块。",
+        "given": [
+          "第1行：圆、右箭头、上箭头、圆、横线、右箭头。",
+          "第2行：左箭头、横线、竖线、下箭头、左箭头、圆。",
+          "第3行：上三角形、加号、竖线、右三角形、缺失、缺失。",
+          "第4行：横线、圆、圆、加号、缺失、缺失。"
+        ],
+        "gaps": [
+          "缺失区块位于第3-4行、第5-6列。"
+        ]
+      },
+      "options": {
+        "A": {
+          "presentInImage": true,
+          "description": "2×2：左上为圆，右上为右箭头，左下为左箭头，右下为横线。"
+        },
+        "B": {
+          "presentInImage": true,
+          "description": "2×2：左上为上三角形，右上为加号，左下为横线，右下为圆。"
+        },
+        "C": {
+          "presentInImage": true,
+          "description": "2×2：左上为横线，右上为上三角形，左下为圆，右下为加号。"
+        },
+        "D": {
+          "presentInImage": true,
+          "description": "2×2：左上为圆，右上为横线，左下为加号，右下为上三角形。"
+        },
+        "E": {
+          "presentInImage": true,
+          "description": "2×2：左上为圆，右上为竖线，左下为加号，右下为下三角形。"
+        },
+        "F": {
+          "presentInImage": true,
+          "description": "2×2：左上为圆，右上为横线，左下为加号，右下为下三角形。"
+        },
+        "G": {
+          "presentInImage": true,
+          "description": "2×2：左上为横线，右上为圆，左下为下三角形，右下为加号。"
+        },
+        "H": {
+          "presentInImage": true,
+          "description": "2×2：左上为加号，右上为下三角形，左下为竖线，右下为圆。"
+        }
+      },
+      "assets": {
+        "status": "not_generated",
+        "alts": {
+          "stem-overall.svg": "第70题题干整体：4×6 符号矩阵，右下 2×2 为问号。",
+          "gap-question.svg": "第70题问号区块：位于第3-4行、第5-6列的 2×2 缺失区域。",
+          "option-a.svg": "第70题选项A：圆、右箭头、左箭头、横线组成的 2×2 方格。",
+          "option-b.svg": "第70题选项B：上三角、加号、横线、圆组成的 2×2 方格。",
+          "option-c.svg": "第70题选项C：横线、上三角、圆、加号组成的 2×2 方格。",
+          "option-d.svg": "第70题选项D：圆、横线、加号、上三角组成的 2×2 方格。",
+          "option-e.svg": "第70题选项E：圆、竖线、加号、下三角组成的 2×2 方格。",
+          "option-f.svg": "第70题选项F：圆、横线、加号、下三角组成的 2×2 方格。",
+          "option-g.svg": "第70题选项G：横线、圆、下三角、加号组成的 2×2 方格。",
+          "option-h.svg": "第70题选项H：加号、下三角、竖线、圆组成的 2×2 方格。"
+        }
+      },
+      "warnings": [
+        "题干右下缺失处的问号覆盖在 2×2 区块附近，当前按整块缺失记录。"
+      ]
+    },
+    {
+      "id": "q71",
+      "number": 71,
+      "title": "第【71】题｜形状与附加线矩阵推理",
+      "description": "观察 3×3 方格中三角形、圆形、方形及附加短线方向的变化，判断浅绿色缺失格应填入的图形。",
+      "instruction": "从可见选项中选择适合填入浅绿色缺失格的图形；本批仅整理 A-H 描述。",
+      "structure": {
+        "layout": "3×3 方格，底部一行浅绿色格为缺失区域。",
+        "given": [
+          "第1行可见三类图形：带底部横线的三角形、带侧边竖线的方形、带侧边短横线的圆形。",
+          "第2行可见三类图形：带侧边线的圆形、带侧边线的三角形、带侧边线的方形。",
+          "第3行：三个浅绿色空缺格。"
+        ],
+        "gaps": [
+          "第3行第1列为浅绿色空缺",
+          "第3行第2列为浅绿色空缺",
+          "第3行第3列为浅绿色空缺"
+        ]
+      },
+      "options": {
+        "A": {
+          "presentInImage": true,
+          "description": "单图：上指三角形，下方有一条水平短线。"
+        },
+        "B": {
+          "presentInImage": true,
+          "description": "单图：右指三角形，旁边有竖向短线。"
+        },
+        "C": {
+          "presentInImage": true,
+          "description": "单图：倒三角形，上方或旁边带水平短线。"
+        },
+        "D": {
+          "presentInImage": true,
+          "description": "单图：倒三角形，左侧带竖向短线。"
+        },
+        "E": {
+          "presentInImage": true,
+          "description": "单图：弧形或扇形轮廓，旁边带短线。"
+        },
+        "F": {
+          "presentInImage": true,
+          "description": "单图：倒三角形，旁边带竖线或短线。"
+        },
+        "G": {
+          "presentInImage": true,
+          "description": "单图：菱形或斜置四边形，旁边带竖向短线。"
+        },
+        "H": {
+          "presentInImage": true,
+          "description": "单图：三角形搭配底部水平短线。"
+        }
+      },
+      "assets": {
+        "status": "not_generated",
+        "alts": {
+          "stem-overall.svg": "第71题题干整体：3×3 形状与附加线矩阵，底行三个浅绿色缺失格。",
+          "gap-question.svg": "第71题缺失区域：底部一整行三个浅绿色空缺格。",
+          "option-a.svg": "第71题选项A：带底线的上指三角形。",
+          "option-b.svg": "第71题选项B：带竖线的右指三角形。",
+          "option-c.svg": "第71题选项C：带横线的倒三角形。",
+          "option-d.svg": "第71题选项D：带竖线的倒三角形。",
+          "option-e.svg": "第71题选项E：带短线的弧形或扇形轮廓。",
+          "option-f.svg": "第71题选项F：带竖线或短线的倒三角形。",
+          "option-g.svg": "第71题选项G：带竖线的菱形或斜置四边形。",
+          "option-h.svg": "第71题选项H：带底部横线的三角形。"
+        }
+      },
+      "warnings": [
+        "第71题照片为旋转拍摄且选项区局部较小；A-H 描述为低置信度。",
+        "原图该题似乎还有 I-O 等更多选项；本批按用户要求仅整理 A-H。",
+        "底部缺失格无 ? 编号，按浅绿色空缺记录。"
+      ]
+    },
+    {
+      "id": "q72",
+      "number": 72,
+      "title": "第【72】题｜箭头与矩形矩阵推理",
+      "description": "观察 3×3 方格中箭头、短矩形条数量和方向的组合变化，判断浅绿色缺失格。",
+      "instruction": "从可见选项中选择适合填入浅绿色缺失格的图形；本批仅整理 A-H 描述。",
+      "structure": {
+        "layout": "3×3 方格，至少两个浅绿色格为空缺。",
+        "given": [
+          "第1行：三条竖矩形加右箭头、两条横矩形加上箭头、左箭头加单个竖矩形。",
+          "第2行：左侧浅绿色空缺、左箭头加单个竖矩形、下箭头。",
+          "第3行：左箭头加横矩形、下箭头、右下浅绿色空缺。"
+        ],
+        "gaps": [
+          "第2行第1列为浅绿色空缺",
+          "第3行第3列为浅绿色空缺"
+        ]
+      },
+      "options": {
+        "A": {
+          "presentInImage": true,
+          "description": "单图：上箭头搭配一个水平矩形条。"
+        },
+        "B": {
+          "presentInImage": true,
+          "description": "单图：照片中较淡，疑似矩形条组合。"
+        },
+        "C": {
+          "presentInImage": true,
+          "description": "单图：右指折角或大于号形符号。"
+        },
+        "D": {
+          "presentInImage": true,
+          "description": "单图：小水平矩形条搭配右箭头。"
+        },
+        "E": {
+          "presentInImage": true,
+          "description": "单图：竖向矩形条搭配下箭头。"
+        },
+        "F": {
+          "presentInImage": true,
+          "description": "单图：多条竖向矩形条组合。"
+        },
+        "G": {
+          "presentInImage": true,
+          "description": "单图：三条竖向矩形条搭配右箭头。"
+        },
+        "H": {
+          "presentInImage": true,
+          "description": "单图：右箭头或水平箭头符号。"
+        }
+      },
+      "assets": {
+        "status": "not_generated",
+        "alts": {
+          "stem-overall.svg": "第72题题干整体：3×3 箭头和矩形条矩阵，含浅绿色空缺格。",
+          "gap-question.svg": "第72题缺失区域：第2行第1列和第3行第3列的浅绿色空缺格。",
+          "option-a.svg": "第72题选项A：上箭头与水平矩形条。",
+          "option-b.svg": "第72题选项B：疑似矩形条组合。",
+          "option-c.svg": "第72题选项C：右指折角符号。",
+          "option-d.svg": "第72题选项D：水平矩形条与右箭头。",
+          "option-e.svg": "第72题选项E：竖矩形条与下箭头。",
+          "option-f.svg": "第72题选项F：多条竖矩形条。",
+          "option-g.svg": "第72题选项G：三条竖矩形条与右箭头。",
+          "option-h.svg": "第72题选项H：右箭头符号。"
+        }
+      },
+      "warnings": [
+        "第72题照片为旋转拍摄，且选项 B、F 等印刷较淡；A-H 描述为低至中置信度。",
+        "原图该题可能还有 I-L 等更多选项；本批按用户要求仅整理 A-H。"
+      ]
+    },
+    {
+      "id": "q73",
+      "number": 73,
+      "title": "第【73】题｜星形标记矩阵推理",
+      "description": "观察 3×3 方格中八向星形与小圆点位置、实心或空心状态的变化，判断浅绿色缺失格。",
+      "instruction": "从 A-H 中选择适合填入浅绿色缺失格的星形标记。",
+      "structure": {
+        "layout": "3×3 方格，含多个浅绿色空缺格。",
+        "given": [
+          "题干以八向星形为主体，部分格子在星形周围带空心小圆或实心小圆。",
+          "可见格中小圆点分布在星形的上方、右上、左侧或左上附近。",
+          "浅绿色格表示待补位置。"
+        ],
+        "gaps": [
+          "图中至少三个浅绿色空缺格，分布于矩阵中部和底部。"
+        ]
+      },
+      "options": {
+        "A": {
+          "presentInImage": true,
+          "description": "星形，旁边未见明显小圆点或小圆点极淡。"
+        },
+        "B": {
+          "presentInImage": true,
+          "description": "星形，右上附近带空心小圆点。"
+        },
+        "C": {
+          "presentInImage": true,
+          "description": "星形，左侧附近带空心小圆点。"
+        },
+        "D": {
+          "presentInImage": true,
+          "description": "星形，右侧附近带空心小圆点。"
+        },
+        "E": {
+          "presentInImage": true,
+          "description": "星形，左下附近带空心小圆点。"
+        },
+        "F": {
+          "presentInImage": true,
+          "description": "星形，左侧或左下附近带空心小圆点。"
+        },
+        "G": {
+          "presentInImage": true,
+          "description": "星形，右上附近带空心小圆点。"
+        },
+        "H": {
+          "presentInImage": true,
+          "description": "星形，上方附近带空心小圆点。"
+        }
+      },
+      "assets": {
+        "status": "not_generated",
+        "alts": {
+          "stem-overall.svg": "第73题题干整体：3×3 星形与小圆点矩阵，含浅绿色空缺格。",
+          "gap-question.svg": "第73题缺失区域：矩阵中的浅绿色空缺格。",
+          "option-a.svg": "第73题选项A：星形，点位不明显。",
+          "option-b.svg": "第73题选项B：星形带右上空心圆点。",
+          "option-c.svg": "第73题选项C：星形带左侧空心圆点。",
+          "option-d.svg": "第73题选项D：星形带右侧空心圆点。",
+          "option-e.svg": "第73题选项E：星形带左下空心圆点。",
+          "option-f.svg": "第73题选项F：星形带左侧或左下空心圆点。",
+          "option-g.svg": "第73题选项G：星形带右上空心圆点。",
+          "option-h.svg": "第73题选项H：星形带上方空心圆点。"
+        }
+      },
+      "warnings": [
+        "第73题题号在右页上部边缘处，照片角度导致细小圆点位置和实心/空心状态不易辨认。",
+        "A-H 选项点位描述为低置信度，SVG 补绘前应使用高清源复核。"
+      ]
+    },
+    {
+      "id": "q74",
+      "number": 74,
+      "title": "第【74】题｜三角形与线段矩阵推理",
+      "description": "观察 3×3 方格中三角形、线段、箭头状符号和深色填充小三角的组合变化，判断浅绿色缺失格。",
+      "instruction": "从 A-H 中选择适合填入浅绿色缺失格的组合图形。",
+      "structure": {
+        "layout": "3×3 方格，含浅绿色空缺格。",
+        "given": [
+          "第1行三个格子为方框内的对角线和短线组合。",
+          "第2行含浅绿色空缺、折线加深色下三角、横向线段加深色箭头状标记。",
+          "第3行含空心三角形、带竖线的倒三角形、浅绿色空缺。"
+        ],
+        "gaps": [
+          "第2行第1列为浅绿色空缺",
+          "第3行第3列为浅绿色空缺"
+        ]
+      },
+      "options": {
+        "A": {
+          "presentInImage": true,
+          "description": "单图：倒三角形与顶部横线组成的 T 形关系。"
+        },
+        "B": {
+          "presentInImage": true,
+          "description": "单图：倒三角形，上方带两条水平短线。"
+        },
+        "C": {
+          "presentInImage": true,
+          "description": "单图：倒三角形，上方或侧边带多条水平短线和竖线。"
+        },
+        "D": {
+          "presentInImage": true,
+          "description": "单图：空心三角形与一条水平线相接。"
+        },
+        "E": {
+          "presentInImage": true,
+          "description": "单图：左指三角形、竖线和两条水平线组合。"
+        },
+        "F": {
+          "presentInImage": true,
+          "description": "单图：三角形与一条水平线组合。"
+        },
+        "G": {
+          "presentInImage": true,
+          "description": "单图：左指三角形与三条水平短线组合。"
+        },
+        "H": {
+          "presentInImage": true,
+          "description": "单图：深色填充三角形与水平线组合。"
+        }
+      },
+      "assets": {
+        "status": "not_generated",
+        "alts": {
+          "stem-overall.svg": "第74题题干整体：3×3 三角形、线段和深色标记矩阵，含浅绿色空缺格。",
+          "gap-question.svg": "第74题缺失区域：矩阵中的浅绿色空缺格。",
+          "option-a.svg": "第74题选项A：倒三角形与顶部横线。",
+          "option-b.svg": "第74题选项B：倒三角形与两条水平短线。",
+          "option-c.svg": "第74题选项C：倒三角形与多条短线。",
+          "option-d.svg": "第74题选项D：空心三角形与水平线。",
+          "option-e.svg": "第74题选项E：左指三角形、竖线和水平线。",
+          "option-f.svg": "第74题选项F：三角形与水平线。",
+          "option-g.svg": "第74题选项G：左指三角形与三条水平短线。",
+          "option-h.svg": "第74题选项H：深色填充三角形与水平线。"
+        }
+      },
+      "warnings": [
+        "第74题照片区域较远且有旋转，选项细线数量和三角形朝向为低置信度。",
+        "题干第一行方框内对角线细节未完全可靠识别，后续 SVG 补绘需高清复核。"
+      ]
+    },
+    {
+      "id": "q75",
+      "number": 75,
+      "title": "第【75】题｜方格阴影矩阵推理",
+      "description": "观察 3×3 方格中圆形分区与 2×2 小方格阴影区域的对应变化，判断浅绿色缺失格。",
+      "instruction": "从 A-H 中选择适合填入浅绿色缺失格的小方格阴影图。",
+      "structure": {
+        "layout": "3×3 方格，含圆形分区图和 2×2 小方格阴影图，部分格为浅绿色空缺。",
+        "given": [
+          "上方一行主要为圆形四分区图，部分扇区带斜线阴影。",
+          "下方格子主要为 2×2 小方格，某一个或某些小格带斜线阴影。",
+          "浅绿色格表示需要补全的位置。"
+        ],
+        "gaps": [
+          "矩阵中部右侧和底部中间附近可见浅绿色空缺格。"
+        ]
+      },
+      "options": {
+        "A": {
+          "presentInImage": true,
+          "description": "2×2 小方格，左下小格带斜线阴影。"
+        },
+        "B": {
+          "presentInImage": true,
+          "description": "2×2 小方格，右侧小格区域带斜线阴影。"
+        },
+        "C": {
+          "presentInImage": true,
+          "description": "2×2 小方格，上方或右上小格带斜线阴影。"
+        },
+        "D": {
+          "presentInImage": true,
+          "description": "2×2 小方格，左侧或上侧区域带斜线阴影。"
+        },
+        "E": {
+          "presentInImage": true,
+          "description": "2×2 小方格，下方或左下小格带斜线阴影。"
+        },
+        "F": {
+          "presentInImage": true,
+          "description": "2×2 小方格，左上小格带斜线阴影。"
+        },
+        "G": {
+          "presentInImage": true,
+          "description": "2×2 小方格，右下或右侧小格带斜线阴影。"
+        },
+        "H": {
+          "presentInImage": true,
+          "description": "2×2 小方格，右上小格带斜线阴影。"
+        }
+      },
+      "assets": {
+        "status": "not_generated",
+        "alts": {
+          "stem-overall.svg": "第75题题干整体：3×3 圆形分区与 2×2 阴影方格矩阵，含浅绿色空缺。",
+          "gap-question.svg": "第75题缺失区域：矩阵中的浅绿色空缺格。",
+          "option-a.svg": "第75题选项A：2×2 小方格左下阴影。",
+          "option-b.svg": "第75题选项B：2×2 小方格右侧阴影。",
+          "option-c.svg": "第75题选项C：2×2 小方格上方或右上阴影。",
+          "option-d.svg": "第75题选项D：2×2 小方格左侧或上侧阴影。",
+          "option-e.svg": "第75题选项E：2×2 小方格下方或左下阴影。",
+          "option-f.svg": "第75题选项F：2×2 小方格左上阴影。",
+          "option-g.svg": "第75题选项G：2×2 小方格右下或右侧阴影。",
+          "option-h.svg": "第75题选项H：2×2 小方格右上阴影。"
+        }
+      },
+      "warnings": [
+        "第75题照片有旋转和透视，选项小方格阴影具体位置为低至中置信度。",
+        "题干中圆形分区与方格阴影的对应关系仅做素材描述，不推断答案。"
+      ]
+    },
+    {
+      "id": "q76",
+      "number": 76,
+      "title": "第【76】题｜圆盘扇区矩阵推理",
+      "description": "观察 3×3 方格中八等分圆盘的深色扇区位置变化，判断浅绿色缺失格。",
+      "instruction": "从 A-H 中选择适合填入浅绿色缺失格的圆盘扇区图。",
+      "structure": {
+        "layout": "3×3 方格，多个圆盘被分为若干扇区，部分格为浅绿色空缺。",
+        "given": [
+          "可见圆盘均为分割圆，深色填充扇区位于不同钟点方向。",
+          "浅绿色格表示待补圆盘位置。"
+        ],
+        "gaps": [
+          "左下和右下附近可见浅绿色空缺格，中间也有浅绿色空缺格。"
+        ]
+      },
+      "options": {
+        "A": {
+          "presentInImage": true,
+          "description": "八等分圆盘，深色扇区位于右上约 1-2 点方向。"
+        },
+        "B": {
+          "presentInImage": true,
+          "description": "八等分圆盘，深色扇区位于右上至右侧方向。"
+        },
+        "C": {
+          "presentInImage": true,
+          "description": "八等分圆盘，深色扇区位于右侧约 3 点方向。"
+        },
+        "D": {
+          "presentInImage": true,
+          "description": "八等分圆盘，深色扇区位于右下约 4-5 点方向。"
+        },
+        "E": {
+          "presentInImage": true,
+          "description": "八等分圆盘，深色扇区位于左下约 7-8 点方向。"
+        },
+        "F": {
+          "presentInImage": true,
+          "description": "八等分圆盘，扇区位置在照片中较淡，疑似下方或左下方向。"
+        },
+        "G": {
+          "presentInImage": true,
+          "description": "八等分圆盘，深色扇区位于左上或上方附近。"
+        },
+        "H": {
+          "presentInImage": true,
+          "description": "八等分圆盘，深色扇区位于下方或右下附近。"
+        }
+      },
+      "assets": {
+        "status": "not_generated",
+        "alts": {
+          "stem-overall.svg": "第76题题干整体：3×3 八等分圆盘矩阵，含浅绿色空缺格。",
+          "gap-question.svg": "第76题缺失区域：矩阵中的浅绿色空缺格。",
+          "option-a.svg": "第76题选项A：深色扇区在右上方向的圆盘。",
+          "option-b.svg": "第76题选项B：深色扇区在右上至右侧方向的圆盘。",
+          "option-c.svg": "第76题选项C：深色扇区在右侧方向的圆盘。",
+          "option-d.svg": "第76题选项D：深色扇区在右下方向的圆盘。",
+          "option-e.svg": "第76题选项E：深色扇区在左下方向的圆盘。",
+          "option-f.svg": "第76题选项F：深色扇区位置较淡的圆盘。",
+          "option-g.svg": "第76题选项G：深色扇区在左上或上方的圆盘。",
+          "option-h.svg": "第76题选项H：深色扇区在下方或右下的圆盘。"
+        }
+      },
+      "warnings": [
+        "第76题选项扇区较小且照片底部有暗影，F-H 的扇区方向为低置信度。",
+        "只记录素材形态，不提供答案或解析。"
+      ]
+    },
+    {
+      "id": "q77",
+      "number": 77,
+      "title": "第【77】题｜圆点位置矩阵推理",
+      "description": "观察 3×3 方格中圆形内外小圆点的位置与实心状态变化，判断浅绿色缺失格。",
+      "instruction": "从 A-H 中选择适合填入浅绿色缺失格的圆点图。",
+      "structure": {
+        "layout": "3×3 方格，圆形主体搭配小圆点，若干格为浅绿色空缺。",
+        "given": [
+          "可见圆形中或圆周附近有一个小圆点，小圆点可能为空心或实心。",
+          "小圆点位置在左上、左下、右上、右下等方位变化。",
+          "浅绿色格表示待补位置。"
+        ],
+        "gaps": [
+          "矩阵中至少三个浅绿色空缺格，位于中部与底部。"
+        ]
+      },
+      "options": {
+        "A": {
+          "presentInImage": true,
+          "description": "圆形，实心小点位于右下或下方附近。"
+        },
+        "B": {
+          "presentInImage": true,
+          "description": "圆形，实心小点位于左侧或左下附近。"
+        },
+        "C": {
+          "presentInImage": true,
+          "description": "圆形，实心小点位于右上附近。"
+        },
+        "D": {
+          "presentInImage": true,
+          "description": "圆形，实心小点位于左侧或左下附近。"
+        },
+        "E": {
+          "presentInImage": true,
+          "description": "圆形，实心小点位于左上附近。"
+        },
+        "F": {
+          "presentInImage": true,
+          "description": "圆形，实心小点位于右上附近。"
+        },
+        "G": {
+          "presentInImage": true,
+          "description": "圆形，实心小点位于左下附近。"
+        },
+        "H": {
+          "presentInImage": true,
+          "description": "圆形，实心小点位于右侧或右下附近。"
+        }
+      },
+      "assets": {
+        "status": "not_generated",
+        "alts": {
+          "stem-overall.svg": "第77题题干整体：3×3 圆形与小圆点矩阵，含浅绿色空缺格。",
+          "gap-question.svg": "第77题缺失区域：矩阵中的浅绿色空缺格。",
+          "option-a.svg": "第77题选项A：圆形带右下附近实心点。",
+          "option-b.svg": "第77题选项B：圆形带左侧或左下实心点。",
+          "option-c.svg": "第77题选项C：圆形带右上实心点。",
+          "option-d.svg": "第77题选项D：圆形带左侧或左下实心点。",
+          "option-e.svg": "第77题选项E：圆形带左上实心点。",
+          "option-f.svg": "第77题选项F：圆形带右上实心点。",
+          "option-g.svg": "第77题选项G：圆形带左下实心点。",
+          "option-h.svg": "第77题选项H：圆形带右侧或右下实心点。"
+        }
+      },
+      "warnings": [
+        "第77题小圆点很小，且照片旋转、透视明显；A-H 点位为低至中置信度。",
+        "空心点和实心点在局部照片中不易区分，后续需高清源复核。"
+      ]
+    },
+    {
+      "id": "q78",
+      "number": 78,
+      "title": "第【78】题｜圆点位置矩阵推理",
+      "description": "观察 3×3 方格中圆形与小圆点的位置、空心或实心状态变化，判断浅绿色缺失格。",
+      "instruction": "从 A-H 中选择适合填入浅绿色缺失格的圆点图。",
+      "structure": {
+        "layout": "3×3 方格，圆形主体搭配一个小圆点，若干格为浅绿色空缺。",
+        "given": [
+          "可见圆形中有小圆点，部分为空心点，部分为实心点。",
+          "小圆点位置多在圆形上方、右上、左上、下方等方位变化。",
+          "浅绿色格表示待补位置。"
+        ],
+        "gaps": [
+          "矩阵中部和底部可见浅绿色空缺格。"
+        ]
+      },
+      "options": {
+        "A": {
+          "presentInImage": true,
+          "description": "圆形，空心小点位于右上附近。"
+        },
+        "B": {
+          "presentInImage": true,
+          "description": "圆形，实心小点位于左上附近。"
+        },
+        "C": {
+          "presentInImage": true,
+          "description": "圆形，空心小点位于右上或右侧附近。"
+        },
+        "D": {
+          "presentInImage": true,
+          "description": "圆形，实心小点位于右上附近。"
+        },
+        "E": {
+          "presentInImage": true,
+          "description": "圆形，空心小点位于左下附近。"
+        },
+        "F": {
+          "presentInImage": true,
+          "description": "圆形，实心小点位于左下附近。"
+        },
+        "G": {
+          "presentInImage": true,
+          "description": "圆形，空心小点位于右侧或右上附近。"
+        },
+        "H": {
+          "presentInImage": true,
+          "description": "圆形，实心小点位于右侧或右下附近。"
+        }
+      },
+      "assets": {
+        "status": "not_generated",
+        "alts": {
+          "stem-overall.svg": "第78题题干整体：3×3 圆形与空心/实心小点矩阵，含浅绿色空缺格。",
+          "gap-question.svg": "第78题缺失区域：矩阵中的浅绿色空缺格。",
+          "option-a.svg": "第78题选项A：圆形带右上空心点。",
+          "option-b.svg": "第78题选项B：圆形带左上实心点。",
+          "option-c.svg": "第78题选项C：圆形带右上或右侧空心点。",
+          "option-d.svg": "第78题选项D：圆形带右上实心点。",
+          "option-e.svg": "第78题选项E：圆形带左下空心点。",
+          "option-f.svg": "第78题选项F：圆形带左下实心点。",
+          "option-g.svg": "第78题选项G：圆形带右侧或右上空心点。",
+          "option-h.svg": "第78题选项H：圆形带右侧或右下实心点。"
+        }
+      },
+      "warnings": [
+        "第78题小圆点位置和空心/实心状态受照片清晰度影响，A-H 描述为低至中置信度。",
+        "只记录素材形态，不提供答案或解析。"
+      ]
+    }
+  ]
+}

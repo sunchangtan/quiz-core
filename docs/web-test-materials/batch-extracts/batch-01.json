@@ -1,0 +1,615 @@
+{
+  "batchId": "batch-01",
+  "agentRole": "batch-1-material-extraction",
+  "createdAt": "2026-06-05",
+  "scope": {
+    "processedQuestionIds": ["q4", "q5", "q6", "q7", "q8", "q9", "q10", "q11", "q12", "q13", "q14"],
+    "skippedQuestionIds": ["q1", "q2", "q3"],
+    "sourceImages": [
+      {
+        "image": "Image #1",
+        "processedQuestionIds": ["q4", "q5", "q6"],
+        "skippedQuestionIds": ["q3"]
+      },
+      {
+        "image": "Image #2",
+        "processedQuestionIds": ["q7", "q8", "q9", "q10"]
+      },
+      {
+        "image": "Image #3",
+        "processedQuestionIds": ["q11", "q12", "q13", "q14"]
+      }
+    ]
+  },
+  "svgStatus": {
+    "state": "directories_created_svg_pending",
+    "note": "Per user priority update, this pass writes the complete batch JSON first. q4-q14 directories were created under both allowed asset roots, but individual SVG files are intentionally pending."
+  },
+  "globalWarnings": [
+    "No answers or explanations are included.",
+    "SVG files listed in each asset map are required target filenames for the later drawing pass; they were not written in this priority-adjusted pass.",
+    "Descriptions are extracted from photographed pages. Some fine orientation details are marked for follow-up verification in per-question warnings."
+  ],
+  "questions": [
+    {
+      "id": "q4",
+      "questionNumber": 4,
+      "sourceImage": "Image #1",
+      "title": "第 4 题：圆形四象限填充补全",
+      "description": "2×2 方格题干，前三格均为被横竖十字分成四象限的圆形，分别呈现单个深色象限填充，右下格为问号。",
+      "instruction": "观察 2×2 题干中圆形象限填充位置的变化，从 A-H 中选择与问号处对应的图形。",
+      "structure": {
+        "layout": "2x2-grid",
+        "cells": [
+          {
+            "position": "top-left",
+            "asset": "stem-01-top-left.svg",
+            "type": "figure",
+            "description": "圆形被横线和竖线分为四象限，左上象限填充深棕色。"
+          },
+          {
+            "position": "top-right",
+            "asset": "stem-02-top-right.svg",
+            "type": "figure",
+            "description": "圆形被横线和竖线分为四象限，右上象限填充深棕色。"
+          },
+          {
+            "position": "bottom-left",
+            "asset": "stem-03-bottom-left.svg",
+            "type": "figure",
+            "description": "圆形被横线和竖线分为四象限，左下象限填充深棕色。"
+          },
+          {
+            "position": "bottom-right",
+            "asset": "gap-question.svg",
+            "type": "gap",
+            "description": "问号占位。"
+          }
+        ]
+      },
+      "options": [
+        { "key": "A", "asset": "option-a.svg", "description": "圆形十字分割，无深色填充。" },
+        { "key": "B", "asset": "option-b.svg", "description": "圆形十字分割，右上象限深色填充。" },
+        { "key": "C", "asset": "option-c.svg", "description": "圆形十字分割，右半侧深色填充。" },
+        { "key": "D", "asset": "option-d.svg", "description": "圆形十字分割，左下象限深色填充。" },
+        { "key": "E", "asset": "option-e.svg", "description": "圆形十字分割，左上象限深色填充。" },
+        { "key": "F", "asset": "option-f.svg", "description": "圆形十字分割，上半侧深色填充。" },
+        { "key": "G", "asset": "option-g.svg", "description": "圆形十字分割，下半侧深色填充。" },
+        { "key": "H", "asset": "option-h.svg", "description": "圆形十字分割，左半侧深色填充。" }
+      ],
+      "assetRoots": {
+        "docs": "docs/web-test-materials/q4/",
+        "public": "public/assets/questions/q4/"
+      },
+      "assets": {
+        "stem-overall.svg": "题干组合图整体：2×2 方格内依次呈现三个单象限填充圆形和一个问号空缺。",
+        "stem-01-top-left.svg": "题干小图：圆形十字分割，左上象限深色填充。",
+        "stem-02-top-right.svg": "题干小图：圆形十字分割，右上象限深色填充。",
+        "stem-03-bottom-left.svg": "题干小图：圆形十字分割，左下象限深色填充。",
+        "gap-question.svg": "题干空缺：问号占位。",
+        "option-a.svg": "选项图形：圆形十字分割，无深色填充。",
+        "option-b.svg": "选项图形：圆形十字分割，右上象限深色填充。",
+        "option-c.svg": "选项图形：圆形十字分割，右半侧深色填充。",
+        "option-d.svg": "选项图形：圆形十字分割，左下象限深色填充。",
+        "option-e.svg": "选项图形：圆形十字分割，左上象限深色填充。",
+        "option-f.svg": "选项图形：圆形十字分割，上半侧深色填充。",
+        "option-g.svg": "选项图形：圆形十字分割，下半侧深色填充。",
+        "option-h.svg": "选项图形：圆形十字分割，左半侧深色填充。"
+      },
+      "warnings": [
+        "选项 C/F/G/H 的半圆填充边界来自照片辨认，SVG 精修时建议对照原图复核。"
+      ]
+    },
+    {
+      "id": "q5",
+      "questionNumber": 5,
+      "sourceImage": "Image #1",
+      "title": "第 5 题：圆形象限位置补全",
+      "description": "2×2 方格题干，前三格是十字分割圆，深色填充象限沿格位变化，右下格为问号。",
+      "instruction": "观察圆形中深色象限在 2×2 题干中的位置关系，从 A-H 中选择问号处图形。",
+      "structure": {
+        "layout": "2x2-grid",
+        "cells": [
+          {
+            "position": "top-left",
+            "asset": "stem-01-top-left.svg",
+            "type": "figure",
+            "description": "圆形十字分割，左上象限深色填充。"
+          },
+          {
+            "position": "top-right",
+            "asset": "stem-02-top-right.svg",
+            "type": "figure",
+            "description": "圆形十字分割，左下象限深色填充。"
+          },
+          {
+            "position": "bottom-left",
+            "asset": "stem-03-bottom-left.svg",
+            "type": "figure",
+            "description": "圆形十字分割，右下象限深色填充。"
+          },
+          {
+            "position": "bottom-right",
+            "asset": "gap-question.svg",
+            "type": "gap",
+            "description": "问号占位。"
+          }
+        ]
+      },
+      "options": [
+        { "key": "A", "asset": "option-a.svg", "description": "圆形十字分割，右上象限深色填充。" },
+        { "key": "B", "asset": "option-b.svg", "description": "圆形十字分割，右下象限深色填充。" },
+        { "key": "C", "asset": "option-c.svg", "description": "圆形十字分割，左下象限深色填充。" },
+        { "key": "D", "asset": "option-d.svg", "description": "圆形十字分割，左上象限深色填充。" },
+        { "key": "E", "asset": "option-e.svg", "description": "圆形十字分割，右半侧深色填充。" },
+        { "key": "F", "asset": "option-f.svg", "description": "圆形十字分割，下半侧深色填充。" },
+        { "key": "G", "asset": "option-g.svg", "description": "圆形十字分割，上半侧深色填充。" },
+        { "key": "H", "asset": "option-h.svg", "description": "圆形十字分割，无深色填充。" }
+      ],
+      "assetRoots": {
+        "docs": "docs/web-test-materials/q5/",
+        "public": "public/assets/questions/q5/"
+      },
+      "assets": {
+        "stem-overall.svg": "题干组合图整体：2×2 方格内依次呈现三个单象限填充圆形和一个问号空缺。",
+        "stem-01-top-left.svg": "题干小图：圆形十字分割，左上象限深色填充。",
+        "stem-02-top-right.svg": "题干小图：圆形十字分割，左下象限深色填充。",
+        "stem-03-bottom-left.svg": "题干小图：圆形十字分割，右下象限深色填充。",
+        "gap-question.svg": "题干空缺：问号占位。",
+        "option-a.svg": "选项图形：圆形十字分割，右上象限深色填充。",
+        "option-b.svg": "选项图形：圆形十字分割，右下象限深色填充。",
+        "option-c.svg": "选项图形：圆形十字分割，左下象限深色填充。",
+        "option-d.svg": "选项图形：圆形十字分割，左上象限深色填充。",
+        "option-e.svg": "选项图形：圆形十字分割，右半侧深色填充。",
+        "option-f.svg": "选项图形：圆形十字分割，下半侧深色填充。",
+        "option-g.svg": "选项图形：圆形十字分割，上半侧深色填充。",
+        "option-h.svg": "选项图形：圆形十字分割，无深色填充。"
+      },
+      "warnings": [
+        "照片中圆形填充有纸张阴影，题干前三格象限方向和选项半圆方向已按可见主形提取，建议 SVG 绘制前复核。"
+      ]
+    },
+    {
+      "id": "q6",
+      "questionNumber": 6,
+      "sourceImage": "Image #1",
+      "title": "第 6 题：箭头方向补全",
+      "description": "2×2 方格题干，前三格是空心粗线箭头，方向分别为上、右、下，右下格为问号。",
+      "instruction": "观察 2×2 方格中箭头方向的变化，从 A-H 中选择问号处图形。",
+      "structure": {
+        "layout": "2x2-grid",
+        "cells": [
+          { "position": "top-left", "asset": "stem-01-top-left.svg", "type": "figure", "description": "空心粗线箭头，箭头朝上。" },
+          { "position": "top-right", "asset": "stem-02-top-right.svg", "type": "figure", "description": "空心粗线箭头，箭头朝右。" },
+          { "position": "bottom-left", "asset": "stem-03-bottom-left.svg", "type": "figure", "description": "空心粗线箭头，箭头朝下。" },
+          { "position": "bottom-right", "asset": "gap-question.svg", "type": "gap", "description": "问号占位。" }
+        ]
+      },
+      "options": [
+        { "key": "A", "asset": "option-a.svg", "description": "空心粗线箭头，朝上。" },
+        { "key": "B", "asset": "option-b.svg", "description": "空心粗线箭头，朝下。" },
+        { "key": "C", "asset": "option-c.svg", "description": "空心粗线箭头，朝左。" },
+        { "key": "D", "asset": "option-d.svg", "description": "空心粗线箭头，朝右。" },
+        { "key": "E", "asset": "option-e.svg", "description": "空心粗线斜向箭头，朝左上。" },
+        { "key": "F", "asset": "option-f.svg", "description": "空心粗线斜向箭头，朝右下。" },
+        { "key": "G", "asset": "option-g.svg", "description": "空心粗线斜向箭头，朝左下。" },
+        { "key": "H", "asset": "option-h.svg", "description": "空心粗线斜向箭头，朝右上。" }
+      ],
+      "assetRoots": {
+        "docs": "docs/web-test-materials/q6/",
+        "public": "public/assets/questions/q6/"
+      },
+      "assets": {
+        "stem-overall.svg": "题干组合图整体：2×2 方格内依次呈现朝上、朝右、朝下箭头和一个问号空缺。",
+        "stem-01-top-left.svg": "题干小图：空心粗线箭头朝上。",
+        "stem-02-top-right.svg": "题干小图：空心粗线箭头朝右。",
+        "stem-03-bottom-left.svg": "题干小图：空心粗线箭头朝下。",
+        "gap-question.svg": "题干空缺：问号占位。",
+        "option-a.svg": "选项图形：空心粗线箭头朝上。",
+        "option-b.svg": "选项图形：空心粗线箭头朝下。",
+        "option-c.svg": "选项图形：空心粗线箭头朝左。",
+        "option-d.svg": "选项图形：空心粗线箭头朝右。",
+        "option-e.svg": "选项图形：空心粗线斜向箭头朝左上。",
+        "option-f.svg": "选项图形：空心粗线斜向箭头朝右下。",
+        "option-g.svg": "选项图形：空心粗线斜向箭头朝左下。",
+        "option-h.svg": "选项图形：空心粗线斜向箭头朝右上。"
+      },
+      "warnings": [
+        "E-H 的斜向箭头方向为照片中可见方向的近似标注，SVG 绘制时需对照原图确认。"
+      ]
+    },
+    {
+      "id": "q7",
+      "questionNumber": 7,
+      "sourceImage": "Image #2",
+      "title": "第 7 题：实心三角形与矩形补全",
+      "description": "2×2 方格题干，上排为两个不同方向的实心三角形，左下为实心竖向矩形，右下为问号。",
+      "instruction": "观察三角形与矩形在 2×2 方格中的形状和方向关系，从 A-H 中选择问号处图形。",
+      "structure": {
+        "layout": "2x2-grid",
+        "cells": [
+          { "position": "top-left", "asset": "stem-01-top-left.svg", "type": "figure", "description": "深棕色实心三角形，尖端朝上。" },
+          { "position": "top-right", "asset": "stem-02-top-right.svg", "type": "figure", "description": "深棕色实心三角形，尖端朝下。" },
+          { "position": "bottom-left", "asset": "stem-03-bottom-left.svg", "type": "figure", "description": "深棕色实心竖向矩形。" },
+          { "position": "bottom-right", "asset": "gap-question.svg", "type": "gap", "description": "问号占位。" }
+        ]
+      },
+      "options": [
+        { "key": "A", "asset": "option-a.svg", "description": "深棕色实心三角形，尖端朝上。" },
+        { "key": "B", "asset": "option-b.svg", "description": "深棕色实心三角形，尖端朝下。" },
+        { "key": "C", "asset": "option-c.svg", "description": "深棕色实心三角形，尖端朝右上方向。" },
+        { "key": "D", "asset": "option-d.svg", "description": "深棕色实心三角形，尖端朝上或右上方向。" },
+        { "key": "E", "asset": "option-e.svg", "description": "深棕色实心竖向矩形。" },
+        { "key": "F", "asset": "option-f.svg", "description": "深棕色实心水平矩形。" },
+        { "key": "G", "asset": "option-g.svg", "description": "空心细线水平矩形。" },
+        { "key": "H", "asset": "option-h.svg", "description": "空心细线竖向矩形。" }
+      ],
+      "assetRoots": {
+        "docs": "docs/web-test-materials/q7/",
+        "public": "public/assets/questions/q7/"
+      },
+      "assets": {
+        "stem-overall.svg": "题干组合图整体：2×2 方格内依次呈现实心上三角、实心下三角、实心竖向矩形和一个问号空缺。",
+        "stem-01-top-left.svg": "题干小图：深棕色实心三角形，尖端朝上。",
+        "stem-02-top-right.svg": "题干小图：深棕色实心三角形，尖端朝下。",
+        "stem-03-bottom-left.svg": "题干小图：深棕色实心竖向矩形。",
+        "gap-question.svg": "题干空缺：问号占位。",
+        "option-a.svg": "选项图形：深棕色实心三角形，尖端朝上。",
+        "option-b.svg": "选项图形：深棕色实心三角形，尖端朝下。",
+        "option-c.svg": "选项图形：深棕色实心三角形，尖端朝右上方向。",
+        "option-d.svg": "选项图形：深棕色实心三角形，尖端朝上或右上方向。",
+        "option-e.svg": "选项图形：深棕色实心竖向矩形。",
+        "option-f.svg": "选项图形：深棕色实心水平矩形。",
+        "option-g.svg": "选项图形：空心细线水平矩形。",
+        "option-h.svg": "选项图形：空心细线竖向矩形。"
+      },
+      "warnings": [
+        "选项 C/D 的三角形朝向在照片中略受透视影响，当前为近似描述。"
+      ]
+    },
+    {
+      "id": "q8",
+      "questionNumber": 8,
+      "sourceImage": "Image #2",
+      "title": "第 8 题：实心三角形与圆形补全",
+      "description": "2×2 方格题干，上排为两个实心三角形，左下为实心圆，右下为问号。",
+      "instruction": "观察 2×2 方格内三角形方向与圆形的对应关系，从 A-H 中选择问号处图形。",
+      "structure": {
+        "layout": "2x2-grid",
+        "cells": [
+          { "position": "top-left", "asset": "stem-01-top-left.svg", "type": "figure", "description": "深棕色实心三角形，尖端朝上。" },
+          { "position": "top-right", "asset": "stem-02-top-right.svg", "type": "figure", "description": "深棕色实心三角形，尖端朝右。" },
+          { "position": "bottom-left", "asset": "stem-03-bottom-left.svg", "type": "figure", "description": "深棕色实心圆。" },
+          { "position": "bottom-right", "asset": "gap-question.svg", "type": "gap", "description": "问号占位。" }
+        ]
+      },
+      "options": [
+        { "key": "A", "asset": "option-a.svg", "description": "深棕色实心三角形，尖端朝上。" },
+        { "key": "B", "asset": "option-b.svg", "description": "深棕色实心三角形，尖端朝下。" },
+        { "key": "C", "asset": "option-c.svg", "description": "深棕色实心三角形，尖端朝下或右下方向。" },
+        { "key": "D", "asset": "option-d.svg", "description": "深棕色实心三角形，尖端朝左或左上方向。" },
+        { "key": "E", "asset": "option-e.svg", "description": "空心圆。" },
+        { "key": "F", "asset": "option-f.svg", "description": "深棕色实心圆。" },
+        { "key": "G", "asset": "option-g.svg", "description": "带斜线条纹填充的圆。" },
+        { "key": "H", "asset": "option-h.svg", "description": "空心竖向椭圆。" }
+      ],
+      "assetRoots": {
+        "docs": "docs/web-test-materials/q8/",
+        "public": "public/assets/questions/q8/"
+      },
+      "assets": {
+        "stem-overall.svg": "题干组合图整体：2×2 方格内依次呈现实心上三角、实心右三角、实心圆和一个问号空缺。",
+        "stem-01-top-left.svg": "题干小图：深棕色实心三角形，尖端朝上。",
+        "stem-02-top-right.svg": "题干小图：深棕色实心三角形，尖端朝右。",
+        "stem-03-bottom-left.svg": "题干小图：深棕色实心圆。",
+        "gap-question.svg": "题干空缺：问号占位。",
+        "option-a.svg": "选项图形：深棕色实心三角形，尖端朝上。",
+        "option-b.svg": "选项图形：深棕色实心三角形，尖端朝下。",
+        "option-c.svg": "选项图形：深棕色实心三角形，尖端朝下或右下方向。",
+        "option-d.svg": "选项图形：深棕色实心三角形，尖端朝左或左上方向。",
+        "option-e.svg": "选项图形：空心圆。",
+        "option-f.svg": "选项图形：深棕色实心圆。",
+        "option-g.svg": "选项图形：带斜线条纹填充的圆。",
+        "option-h.svg": "选项图形：空心竖向椭圆。"
+      },
+      "warnings": [
+        "题干 top-right 三角形和选项 C/D 的精确朝向受照片角度影响，当前描述为可见主方向。"
+      ]
+    },
+    {
+      "id": "q9",
+      "questionNumber": 9,
+      "sourceImage": "Image #2",
+      "title": "第 9 题：字母式线形符号补全",
+      "description": "2×2 方格题干，图形为由直线组成的字母式符号：上排为 A 形及其旋转/镜像变体，左下为 E 形符号，右下为问号。",
+      "instruction": "观察字母式线形符号在方格中的旋转或镜像关系，从 A-H 中选择问号处图形。",
+      "structure": {
+        "layout": "2x2-grid",
+        "cells": [
+          { "position": "top-left", "asset": "stem-01-top-left.svg", "type": "figure", "description": "A 形线条符号，两条斜边和一条横杠。" },
+          { "position": "top-right", "asset": "stem-02-top-right.svg", "type": "figure", "description": "A 形线条符号的旋转或镜像变体，开口和横杠方向改变。" },
+          { "position": "bottom-left", "asset": "stem-03-bottom-left.svg", "type": "figure", "description": "E 形线条符号，一条竖线连接三条短横线。" },
+          { "position": "bottom-right", "asset": "gap-question.svg", "type": "gap", "description": "问号占位。" }
+        ]
+      },
+      "options": [
+        { "key": "A", "asset": "option-a.svg", "description": "A 形线条符号，常规竖直方向。" },
+        { "key": "B", "asset": "option-b.svg", "description": "A 形线条符号的侧向旋转变体。" },
+        { "key": "C", "asset": "option-c.svg", "description": "A 形线条符号的倒置或镜像变体。" },
+        { "key": "D", "asset": "option-d.svg", "description": "A 形线条符号，尖端方向与常规 A 形接近。" },
+        { "key": "E", "asset": "option-e.svg", "description": "E 形线条符号，开口朝右。" },
+        { "key": "F", "asset": "option-f.svg", "description": "E 形线条符号的旋转变体。" },
+        { "key": "G", "asset": "option-g.svg", "description": "E 形线条符号的镜像或倒置变体。" },
+        { "key": "H", "asset": "option-h.svg", "description": "E 形线条符号，方向与常规 E 形接近。" }
+      ],
+      "assetRoots": {
+        "docs": "docs/web-test-materials/q9/",
+        "public": "public/assets/questions/q9/"
+      },
+      "assets": {
+        "stem-overall.svg": "题干组合图整体：2×2 方格内依次呈现 A 形符号、A 形变体、E 形符号和一个问号空缺。",
+        "stem-01-top-left.svg": "题干小图：A 形线条符号，两条斜边和一条横杠。",
+        "stem-02-top-right.svg": "题干小图：A 形线条符号的旋转或镜像变体。",
+        "stem-03-bottom-left.svg": "题干小图：E 形线条符号，一条竖线连接三条短横线。",
+        "gap-question.svg": "题干空缺：问号占位。",
+        "option-a.svg": "选项图形：A 形线条符号，常规竖直方向。",
+        "option-b.svg": "选项图形：A 形线条符号的侧向旋转变体。",
+        "option-c.svg": "选项图形：A 形线条符号的倒置或镜像变体。",
+        "option-d.svg": "选项图形：A 形线条符号，尖端方向与常规 A 形接近。",
+        "option-e.svg": "选项图形：E 形线条符号，开口朝右。",
+        "option-f.svg": "选项图形：E 形线条符号的旋转变体。",
+        "option-g.svg": "选项图形：E 形线条符号的镜像或倒置变体。",
+        "option-h.svg": "选项图形：E 形线条符号，方向与常规 E 形接近。"
+      },
+      "warnings": [
+        "本题选项为字母式符号，照片中的浅色印刷与透视使 B/C/F/G/H 的精确旋转角度难以可靠区分；SVG 阶段需重点复核。"
+      ]
+    },
+    {
+      "id": "q10",
+      "questionNumber": 10,
+      "sourceImage": "Image #2",
+      "title": "第 10 题：P/b/q/d 式符号补全",
+      "description": "2×2 方格题干，图形为由竖线和圆弧组成的字母式符号，上左近似 P，上右近似 q，左下近似 b，右下为问号。",
+      "instruction": "观察 P/b/q/d 式符号在方格中的旋转、镜像或上下位置关系，从 A-H 中选择问号处图形。",
+      "structure": {
+        "layout": "2x2-grid",
+        "cells": [
+          { "position": "top-left", "asset": "stem-01-top-left.svg", "type": "figure", "description": "P 形深棕色符号，竖笔在左，圆弧部在右上。" },
+          { "position": "top-right", "asset": "stem-02-top-right.svg", "type": "figure", "description": "q 形或镜像 P 形深棕色符号，圆弧与竖笔位置相对变化。" },
+          { "position": "bottom-left", "asset": "stem-03-bottom-left.svg", "type": "figure", "description": "b 形深棕色符号，竖笔在左，圆弧部在右下。" },
+          { "position": "bottom-right", "asset": "gap-question.svg", "type": "gap", "description": "问号占位。" }
+        ]
+      },
+      "options": [
+        { "key": "A", "asset": "option-a.svg", "description": "P 形深棕色符号，竖笔在左，圆弧在右上。" },
+        { "key": "B", "asset": "option-b.svg", "description": "b 形深棕色符号，竖笔在左，圆弧在右下。" },
+        { "key": "C", "asset": "option-c.svg", "description": "q 形深棕色符号，圆弧在左下，竖笔在右。" },
+        { "key": "D", "asset": "option-d.svg", "description": "d 形深棕色符号，圆弧在左上或左侧，竖笔在右。" },
+        { "key": "E", "asset": "option-e.svg", "description": "P 形符号的上下或镜像变体。" },
+        { "key": "F", "asset": "option-f.svg", "description": "倾斜的 p/P 形符号变体。" },
+        { "key": "G", "asset": "option-g.svg", "description": "倾斜的 d/q 形符号变体。" },
+        { "key": "H", "asset": "option-h.svg", "description": "q 形深棕色符号变体，竖笔和圆弧位置与 C 接近但方向不同。" }
+      ],
+      "assetRoots": {
+        "docs": "docs/web-test-materials/q10/",
+        "public": "public/assets/questions/q10/"
+      },
+      "assets": {
+        "stem-overall.svg": "题干组合图整体：2×2 方格内依次呈现 P 形、q 形、b 形符号和一个问号空缺。",
+        "stem-01-top-left.svg": "题干小图：P 形深棕色符号，竖笔在左，圆弧在右上。",
+        "stem-02-top-right.svg": "题干小图：q 形或镜像 P 形深棕色符号。",
+        "stem-03-bottom-left.svg": "题干小图：b 形深棕色符号，竖笔在左，圆弧在右下。",
+        "gap-question.svg": "题干空缺：问号占位。",
+        "option-a.svg": "选项图形：P 形深棕色符号，竖笔在左，圆弧在右上。",
+        "option-b.svg": "选项图形：b 形深棕色符号，竖笔在左，圆弧在右下。",
+        "option-c.svg": "选项图形：q 形深棕色符号，圆弧在左下，竖笔在右。",
+        "option-d.svg": "选项图形：d 形深棕色符号，圆弧在左上或左侧，竖笔在右。",
+        "option-e.svg": "选项图形：P 形符号的上下或镜像变体。",
+        "option-f.svg": "选项图形：倾斜的 p/P 形符号变体。",
+        "option-g.svg": "选项图形：倾斜的 d/q 形符号变体。",
+        "option-h.svg": "选项图形：q 形深棕色符号变体，竖笔和圆弧位置与 C 接近但方向不同。"
+      },
+      "warnings": [
+        "选项 E-H 为近似文字描述，照片中符号倾角和竖笔位置需要在 SVG 绘制前复核。"
+      ]
+    },
+    {
+      "id": "q11",
+      "questionNumber": 11,
+      "sourceImage": "Image #3",
+      "title": "第 11 题：折线符号与条纹补全",
+      "description": "2×2 方格题干，图形为角折线或折线面形，上左为 W 状折线轮廓，上右为带多条平行线的折线变体，左下为类似 A/山形的折线轮廓，右下为问号。",
+      "instruction": "观察折线符号的方向、轮廓和条纹位置关系，从 A-H 中选择问号处图形。",
+      "structure": {
+        "layout": "2x2-grid",
+        "cells": [
+          { "position": "top-left", "asset": "stem-01-top-left.svg", "type": "figure", "description": "空心 W 状折线轮廓。" },
+          { "position": "top-right", "asset": "stem-02-top-right.svg", "type": "figure", "description": "折线形轮廓的旋转变体，内部或一侧带多条平行线。" },
+          { "position": "bottom-left", "asset": "stem-03-bottom-left.svg", "type": "figure", "description": "空心 A/山形折线轮廓，含中央凹口。" },
+          { "position": "bottom-right", "asset": "gap-question.svg", "type": "gap", "description": "问号占位。" }
+        ]
+      },
+      "options": [
+        { "key": "A", "asset": "option-a.svg", "description": "空心 A/山形折线轮廓，无条纹。" },
+        { "key": "B", "asset": "option-b.svg", "description": "空心侧向折线轮廓，无条纹。" },
+        { "key": "C", "asset": "option-c.svg", "description": "空心 W 状折线轮廓，无条纹。" },
+        { "key": "D", "asset": "option-d.svg", "description": "空心 A/山形折线轮廓的镜像或旋转变体。" },
+        { "key": "E", "asset": "option-e.svg", "description": "A/山形折线轮廓，一侧带斜向平行条纹。" },
+        { "key": "F", "asset": "option-f.svg", "description": "A/山形折线轮廓，右侧或内侧带竖向平行条纹。" },
+        { "key": "G", "asset": "option-g.svg", "description": "嵌套 V/折线形，带多条平行条纹。" },
+        { "key": "H", "asset": "option-h.svg", "description": "深棕色实心折线块，顶部或中部有 V 形缺口。" }
+      ],
+      "assetRoots": {
+        "docs": "docs/web-test-materials/q11/",
+        "public": "public/assets/questions/q11/"
+      },
+      "assets": {
+        "stem-overall.svg": "题干组合图整体：2×2 方格内依次呈现 W 状折线、带条纹折线变体、A/山形折线和一个问号空缺。",
+        "stem-01-top-left.svg": "题干小图：空心 W 状折线轮廓。",
+        "stem-02-top-right.svg": "题干小图：带平行线的折线形变体。",
+        "stem-03-bottom-left.svg": "题干小图：空心 A/山形折线轮廓，含中央凹口。",
+        "gap-question.svg": "题干空缺：问号占位。",
+        "option-a.svg": "选项图形：空心 A/山形折线轮廓，无条纹。",
+        "option-b.svg": "选项图形：空心侧向折线轮廓，无条纹。",
+        "option-c.svg": "选项图形：空心 W 状折线轮廓，无条纹。",
+        "option-d.svg": "选项图形：空心 A/山形折线轮廓的镜像或旋转变体。",
+        "option-e.svg": "选项图形：A/山形折线轮廓，一侧带斜向平行条纹。",
+        "option-f.svg": "选项图形：A/山形折线轮廓，右侧或内侧带竖向平行条纹。",
+        "option-g.svg": "选项图形：嵌套 V/折线形，带多条平行条纹。",
+        "option-h.svg": "选项图形：深棕色实心折线块，顶部或中部有 V 形缺口。"
+      },
+      "warnings": [
+        "本题复杂折线和条纹方向较难从照片可靠重绘，已优先保留结构化描述；SVG 阶段建议逐项复核。"
+      ]
+    },
+    {
+      "id": "q12",
+      "questionNumber": 12,
+      "sourceImage": "Image #3",
+      "title": "第 12 题：W/M 折线符号补全",
+      "description": "2×2 方格题干，前三格为深棕色 W/M 式折线符号，上左近似 W，上右为旋转或镜像的 M/Z 式折线，左下近似 M，右下为问号。",
+      "instruction": "观察 W/M 式折线在 2×2 方格中的方向变化，从 A-H 中选择问号处图形。",
+      "structure": {
+        "layout": "2x2-grid",
+        "cells": [
+          { "position": "top-left", "asset": "stem-01-top-left.svg", "type": "figure", "description": "深棕色 W 状折线符号。" },
+          { "position": "top-right", "asset": "stem-02-top-right.svg", "type": "figure", "description": "深棕色 M/Z 状折线符号，方向相对上左变化。" },
+          { "position": "bottom-left", "asset": "stem-03-bottom-left.svg", "type": "figure", "description": "深棕色 M 状折线符号。" },
+          { "position": "bottom-right", "asset": "gap-question.svg", "type": "gap", "description": "问号占位。" }
+        ]
+      },
+      "options": [
+        { "key": "A", "asset": "option-a.svg", "description": "深棕色 W 状折线符号。" },
+        { "key": "B", "asset": "option-b.svg", "description": "深棕色倾斜闪电/Z 状折线符号。" },
+        { "key": "C", "asset": "option-c.svg", "description": "深棕色 M 状折线符号。" },
+        { "key": "D", "asset": "option-d.svg", "description": "深棕色倾斜 M 状折线符号。" },
+        { "key": "E", "asset": "option-e.svg", "description": "深棕色 W 状折线符号，一侧带斜向长笔画。" },
+        { "key": "F", "asset": "option-f.svg", "description": "深棕色倾斜连续折线符号。" },
+        { "key": "G", "asset": "option-g.svg", "description": "深棕色 W 状折线符号，线条更粗或角度不同。" },
+        { "key": "H", "asset": "option-h.svg", "description": "深棕色 N/闪电状折线符号。" }
+      ],
+      "assetRoots": {
+        "docs": "docs/web-test-materials/q12/",
+        "public": "public/assets/questions/q12/"
+      },
+      "assets": {
+        "stem-overall.svg": "题干组合图整体：2×2 方格内依次呈现 W 状折线、M/Z 状折线、M 状折线和一个问号空缺。",
+        "stem-01-top-left.svg": "题干小图：深棕色 W 状折线符号。",
+        "stem-02-top-right.svg": "题干小图：深棕色 M/Z 状折线符号。",
+        "stem-03-bottom-left.svg": "题干小图：深棕色 M 状折线符号。",
+        "gap-question.svg": "题干空缺：问号占位。",
+        "option-a.svg": "选项图形：深棕色 W 状折线符号。",
+        "option-b.svg": "选项图形：深棕色倾斜闪电/Z 状折线符号。",
+        "option-c.svg": "选项图形：深棕色 M 状折线符号。",
+        "option-d.svg": "选项图形：深棕色倾斜 M 状折线符号。",
+        "option-e.svg": "选项图形：深棕色 W 状折线符号，一侧带斜向长笔画。",
+        "option-f.svg": "选项图形：深棕色倾斜连续折线符号。",
+        "option-g.svg": "选项图形：深棕色 W 状折线符号，线条更粗或角度不同。",
+        "option-h.svg": "选项图形：深棕色 N/闪电状折线符号。"
+      },
+      "warnings": [
+        "W/M/Z 折线的细微角度和笔画长度从照片中无法完全精确，当前 JSON 保留主形描述。"
+      ]
+    },
+    {
+      "id": "q13",
+      "questionNumber": 13,
+      "sourceImage": "Image #3",
+      "title": "第 13 题：B/H 字母式符号补全",
+      "description": "2×2 方格题干，上左为 B 形深棕色符号，上右为 B 形镜像或旋转变体，左下为 H 形深棕色符号，右下为问号。",
+      "instruction": "观察 B/H 字母式符号的镜像或旋转对应关系，从 A-H 中选择问号处图形。",
+      "structure": {
+        "layout": "2x2-grid",
+        "cells": [
+          { "position": "top-left", "asset": "stem-01-top-left.svg", "type": "figure", "description": "深棕色 B 形符号，竖笔在左，两个弧形部在右。" },
+          { "position": "top-right", "asset": "stem-02-top-right.svg", "type": "figure", "description": "深棕色 B 形符号的镜像或旋转变体，弧形部与竖笔方向改变。" },
+          { "position": "bottom-left", "asset": "stem-03-bottom-left.svg", "type": "figure", "description": "深棕色 H 形符号，左右竖笔由中横连接。" },
+          { "position": "bottom-right", "asset": "gap-question.svg", "type": "gap", "description": "问号占位。" }
+        ]
+      },
+      "options": [
+        { "key": "A", "asset": "option-a.svg", "description": "深棕色 H 形符号，常规竖直方向。" },
+        { "key": "B", "asset": "option-b.svg", "description": "深棕色 H 形符号的斜向旋转或镜像变体。" },
+        { "key": "C", "asset": "option-c.svg", "description": "深棕色 H 形符号，横笔和竖笔方向与常规 H 接近。" },
+        { "key": "D", "asset": "option-d.svg", "description": "深棕色 H 形符号的斜向旋转变体。" },
+        { "key": "E", "asset": "option-e.svg", "description": "深棕色交叉 H/折线形符号变体。" },
+        { "key": "F", "asset": "option-f.svg", "description": "深棕色旋转 H 形符号，整体倾斜。" },
+        { "key": "G", "asset": "option-g.svg", "description": "深棕色 H 形符号的镜像或倒置变体。" },
+        { "key": "H", "asset": "option-h.svg", "description": "深棕色 H 形符号，整体呈横向或倒置方向。" }
+      ],
+      "assetRoots": {
+        "docs": "docs/web-test-materials/q13/",
+        "public": "public/assets/questions/q13/"
+      },
+      "assets": {
+        "stem-overall.svg": "题干组合图整体：2×2 方格内依次呈现 B 形符号、B 形变体、H 形符号和一个问号空缺。",
+        "stem-01-top-left.svg": "题干小图：深棕色 B 形符号，竖笔在左，两个弧形部在右。",
+        "stem-02-top-right.svg": "题干小图：深棕色 B 形符号的镜像或旋转变体。",
+        "stem-03-bottom-left.svg": "题干小图：深棕色 H 形符号，左右竖笔由中横连接。",
+        "gap-question.svg": "题干空缺：问号占位。",
+        "option-a.svg": "选项图形：深棕色 H 形符号，常规竖直方向。",
+        "option-b.svg": "选项图形：深棕色 H 形符号的斜向旋转或镜像变体。",
+        "option-c.svg": "选项图形：深棕色 H 形符号，横笔和竖笔方向与常规 H 接近。",
+        "option-d.svg": "选项图形：深棕色 H 形符号的斜向旋转变体。",
+        "option-e.svg": "选项图形：深棕色交叉 H/折线形符号变体。",
+        "option-f.svg": "选项图形：深棕色旋转 H 形符号，整体倾斜。",
+        "option-g.svg": "选项图形：深棕色 H 形符号的镜像或倒置变体。",
+        "option-h.svg": "选项图形：深棕色 H 形符号，整体呈横向或倒置方向。"
+      },
+      "warnings": [
+        "源图右页题号只露出末位 3，但按连续页序和题组位置识别为第 13 题。",
+        "H 形选项 B/D/E/F/G/H 的精确旋转角度需要 SVG 阶段对照照片确认。"
+      ]
+    },
+    {
+      "id": "q14",
+      "questionNumber": 14,
+      "sourceImage": "Image #3",
+      "title": "第 14 题：细线箭头方向补全",
+      "description": "2×2 方格题干，前三格为细线箭头或折角箭头，上左朝右，上右朝下，左下朝右上，右下为问号。",
+      "instruction": "观察细线箭头方向在 2×2 方格中的变化，从 A-H 中选择问号处图形。",
+      "structure": {
+        "layout": "2x2-grid",
+        "cells": [
+          { "position": "top-left", "asset": "stem-01-top-left.svg", "type": "figure", "description": "细线折角箭头，箭头朝右。" },
+          { "position": "top-right", "asset": "stem-02-top-right.svg", "type": "figure", "description": "细线折角箭头，箭头朝下。" },
+          { "position": "bottom-left", "asset": "stem-03-bottom-left.svg", "type": "figure", "description": "细线斜向箭头，箭头朝右上。" },
+          { "position": "bottom-right", "asset": "gap-question.svg", "type": "gap", "description": "问号占位。" }
+        ]
+      },
+      "options": [
+        { "key": "A", "asset": "option-a.svg", "description": "细线箭头，朝上。" },
+        { "key": "B", "asset": "option-b.svg", "description": "细线箭头，朝右上。" },
+        { "key": "C", "asset": "option-c.svg", "description": "细线箭头，朝右。" },
+        { "key": "D", "asset": "option-d.svg", "description": "细线箭头，朝右下。" },
+        { "key": "E", "asset": "option-e.svg", "description": "细线箭头，朝下。" },
+        { "key": "F", "asset": "option-f.svg", "description": "细线箭头，朝左下。" },
+        { "key": "G", "asset": "option-g.svg", "description": "细线箭头，朝左。" },
+        { "key": "H", "asset": "option-h.svg", "description": "细线箭头，朝左上。" }
+      ],
+      "assetRoots": {
+        "docs": "docs/web-test-materials/q14/",
+        "public": "public/assets/questions/q14/"
+      },
+      "assets": {
+        "stem-overall.svg": "题干组合图整体：2×2 方格内依次呈现朝右、朝下、朝右上细线箭头和一个问号空缺。",
+        "stem-01-top-left.svg": "题干小图：细线折角箭头朝右。",
+        "stem-02-top-right.svg": "题干小图：细线折角箭头朝下。",
+        "stem-03-bottom-left.svg": "题干小图：细线斜向箭头朝右上。",
+        "gap-question.svg": "题干空缺：问号占位。",
+        "option-a.svg": "选项图形：细线箭头朝上。",
+        "option-b.svg": "选项图形：细线箭头朝右上。",
+        "option-c.svg": "选项图形：细线箭头朝右。",
+        "option-d.svg": "选项图形：细线箭头朝右下。",
+        "option-e.svg": "选项图形：细线箭头朝下。",
+        "option-f.svg": "选项图形：细线箭头朝左下。",
+        "option-g.svg": "选项图形：细线箭头朝左。",
+        "option-h.svg": "选项图形：细线箭头朝左上。"
+      },
+      "warnings": [
+        "题干 top-left/top-right 是折角箭头，选项多为直线方向箭头；后续 SVG 绘制需保留题干折角细节。"
+      ]
+    }
+  ]
+}

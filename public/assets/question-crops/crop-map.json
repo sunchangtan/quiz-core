@@ -1,0 +1,9594 @@
+[
+  {
+    "question": 3,
+    "source": "微信图片_20260605195834_160_122.jpg",
+    "source_index": 1,
+    "normalized_source": "_normalized-pages/page-01.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "left-top",
+    "wide_page_overlap": false,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 0,
+      "right": 853,
+      "bottom": 610,
+      "width": 853,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 763,
+      "bottom": 310,
+      "width": 643,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 833,
+      "bottom": 600,
+      "width": 763,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 113,
+        "top": 342,
+        "right": 297,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 293,
+        "top": 342,
+        "right": 477,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 473,
+        "top": 342,
+        "right": 657,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 643,
+        "top": 342,
+        "right": 827,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 113,
+        "top": 457,
+        "right": 297,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 293,
+        "top": 457,
+        "right": 477,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 473,
+        "top": 457,
+        "right": 657,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 643,
+        "top": 457,
+        "right": 827,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 4,
+    "source": "微信图片_20260605195834_160_122.jpg",
+    "source_index": 1,
+    "normalized_source": "_normalized-pages/page-01.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "left-bottom",
+    "wide_page_overlap": false,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 610,
+      "right": 853,
+      "bottom": 1280,
+      "width": 853,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 763,
+      "bottom": 310,
+      "width": 643,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 833,
+      "bottom": 650,
+      "width": 778,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 113,
+        "top": 337,
+        "right": 297,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 293,
+        "top": 337,
+        "right": 477,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 473,
+        "top": 337,
+        "right": 657,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 643,
+        "top": 337,
+        "right": 827,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 113,
+        "top": 472,
+        "right": 297,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 293,
+        "top": 472,
+        "right": 477,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 473,
+        "top": 472,
+        "right": 657,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 643,
+        "top": 472,
+        "right": 827,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 5,
+    "source": "微信图片_20260605195834_160_122.jpg",
+    "source_index": 1,
+    "normalized_source": "_normalized-pages/page-01.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "right-top",
+    "wide_page_overlap": false,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 853,
+      "top": 0,
+      "right": 1707,
+      "bottom": 610,
+      "width": 854,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 764,
+      "bottom": 310,
+      "width": 644,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 834,
+      "bottom": 600,
+      "width": 764,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 58,
+        "top": 342,
+        "right": 242,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 238,
+        "top": 342,
+        "right": 422,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 418,
+        "top": 342,
+        "right": 602,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 598,
+        "top": 342,
+        "right": 782,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 58,
+        "top": 457,
+        "right": 242,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 238,
+        "top": 457,
+        "right": 422,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 418,
+        "top": 457,
+        "right": 602,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 598,
+        "top": 457,
+        "right": 782,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 6,
+    "source": "微信图片_20260605195834_160_122.jpg",
+    "source_index": 1,
+    "normalized_source": "_normalized-pages/page-01.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "right-bottom",
+    "wide_page_overlap": false,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 853,
+      "top": 610,
+      "right": 1707,
+      "bottom": 1280,
+      "width": 854,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 764,
+      "bottom": 310,
+      "width": 644,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 834,
+      "bottom": 650,
+      "width": 779,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 58,
+        "top": 337,
+        "right": 242,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 238,
+        "top": 337,
+        "right": 422,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 418,
+        "top": 337,
+        "right": 602,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 598,
+        "top": 337,
+        "right": 782,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 58,
+        "top": 472,
+        "right": 242,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 238,
+        "top": 472,
+        "right": 422,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 418,
+        "top": 472,
+        "right": 602,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 598,
+        "top": 472,
+        "right": 782,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 7,
+    "source": "微信图片_20260605195835_161_122.jpg",
+    "source_index": 2,
+    "normalized_source": "_normalized-pages/page-02.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "left-top",
+    "wide_page_overlap": false,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 0,
+      "right": 853,
+      "bottom": 610,
+      "width": 853,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 763,
+      "bottom": 310,
+      "width": 643,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 833,
+      "bottom": 600,
+      "width": 763,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 113,
+        "top": 342,
+        "right": 297,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 293,
+        "top": 342,
+        "right": 477,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 473,
+        "top": 342,
+        "right": 657,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 643,
+        "top": 342,
+        "right": 827,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 113,
+        "top": 457,
+        "right": 297,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 293,
+        "top": 457,
+        "right": 477,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 473,
+        "top": 457,
+        "right": 657,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 643,
+        "top": 457,
+        "right": 827,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 8,
+    "source": "微信图片_20260605195835_161_122.jpg",
+    "source_index": 2,
+    "normalized_source": "_normalized-pages/page-02.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "left-bottom",
+    "wide_page_overlap": false,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 610,
+      "right": 853,
+      "bottom": 1280,
+      "width": 853,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 763,
+      "bottom": 310,
+      "width": 643,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 833,
+      "bottom": 650,
+      "width": 778,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 113,
+        "top": 337,
+        "right": 297,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 293,
+        "top": 337,
+        "right": 477,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 473,
+        "top": 337,
+        "right": 657,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 643,
+        "top": 337,
+        "right": 827,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 113,
+        "top": 472,
+        "right": 297,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 293,
+        "top": 472,
+        "right": 477,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 473,
+        "top": 472,
+        "right": 657,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 643,
+        "top": 472,
+        "right": 827,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 9,
+    "source": "微信图片_20260605195835_161_122.jpg",
+    "source_index": 2,
+    "normalized_source": "_normalized-pages/page-02.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "right-top",
+    "wide_page_overlap": false,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 853,
+      "top": 0,
+      "right": 1707,
+      "bottom": 610,
+      "width": 854,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 764,
+      "bottom": 310,
+      "width": 644,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 834,
+      "bottom": 600,
+      "width": 764,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 58,
+        "top": 342,
+        "right": 242,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 238,
+        "top": 342,
+        "right": 422,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 418,
+        "top": 342,
+        "right": 602,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 598,
+        "top": 342,
+        "right": 782,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 58,
+        "top": 457,
+        "right": 242,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 238,
+        "top": 457,
+        "right": 422,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 418,
+        "top": 457,
+        "right": 602,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 598,
+        "top": 457,
+        "right": 782,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 10,
+    "source": "微信图片_20260605195835_161_122.jpg",
+    "source_index": 2,
+    "normalized_source": "_normalized-pages/page-02.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "right-bottom",
+    "wide_page_overlap": false,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 853,
+      "top": 610,
+      "right": 1707,
+      "bottom": 1280,
+      "width": 854,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 764,
+      "bottom": 310,
+      "width": 644,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 834,
+      "bottom": 650,
+      "width": 779,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 58,
+        "top": 337,
+        "right": 242,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 238,
+        "top": 337,
+        "right": 422,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 418,
+        "top": 337,
+        "right": 602,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 598,
+        "top": 337,
+        "right": 782,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 58,
+        "top": 472,
+        "right": 242,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 238,
+        "top": 472,
+        "right": 422,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 418,
+        "top": 472,
+        "right": 602,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 598,
+        "top": 472,
+        "right": 782,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 11,
+    "source": "微信图片_20260605195836_162_122.jpg",
+    "source_index": 3,
+    "normalized_source": "_normalized-pages/page-03.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "left-top",
+    "wide_page_overlap": false,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 0,
+      "right": 853,
+      "bottom": 610,
+      "width": 853,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 763,
+      "bottom": 310,
+      "width": 643,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 833,
+      "bottom": 600,
+      "width": 763,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 113,
+        "top": 342,
+        "right": 297,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 293,
+        "top": 342,
+        "right": 477,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 473,
+        "top": 342,
+        "right": 657,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 643,
+        "top": 342,
+        "right": 827,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 113,
+        "top": 457,
+        "right": 297,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 293,
+        "top": 457,
+        "right": 477,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 473,
+        "top": 457,
+        "right": 657,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 643,
+        "top": 457,
+        "right": 827,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 12,
+    "source": "微信图片_20260605195836_162_122.jpg",
+    "source_index": 3,
+    "normalized_source": "_normalized-pages/page-03.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "left-bottom",
+    "wide_page_overlap": false,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 610,
+      "right": 853,
+      "bottom": 1280,
+      "width": 853,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 763,
+      "bottom": 310,
+      "width": 643,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 833,
+      "bottom": 650,
+      "width": 778,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 113,
+        "top": 337,
+        "right": 297,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 293,
+        "top": 337,
+        "right": 477,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 473,
+        "top": 337,
+        "right": 657,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 643,
+        "top": 337,
+        "right": 827,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 113,
+        "top": 472,
+        "right": 297,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 293,
+        "top": 472,
+        "right": 477,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 473,
+        "top": 472,
+        "right": 657,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 643,
+        "top": 472,
+        "right": 827,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 13,
+    "source": "微信图片_20260605195836_162_122.jpg",
+    "source_index": 3,
+    "normalized_source": "_normalized-pages/page-03.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "right-top",
+    "wide_page_overlap": false,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 853,
+      "top": 0,
+      "right": 1707,
+      "bottom": 610,
+      "width": 854,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 764,
+      "bottom": 310,
+      "width": 644,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 834,
+      "bottom": 600,
+      "width": 764,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 58,
+        "top": 342,
+        "right": 242,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 238,
+        "top": 342,
+        "right": 422,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 418,
+        "top": 342,
+        "right": 602,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 598,
+        "top": 342,
+        "right": 782,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 58,
+        "top": 457,
+        "right": 242,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 238,
+        "top": 457,
+        "right": 422,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 418,
+        "top": 457,
+        "right": 602,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 598,
+        "top": 457,
+        "right": 782,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 14,
+    "source": "微信图片_20260605195836_162_122.jpg",
+    "source_index": 3,
+    "normalized_source": "_normalized-pages/page-03.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "right-bottom",
+    "wide_page_overlap": false,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 853,
+      "top": 610,
+      "right": 1707,
+      "bottom": 1280,
+      "width": 854,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 764,
+      "bottom": 310,
+      "width": 644,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 834,
+      "bottom": 650,
+      "width": 779,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 58,
+        "top": 337,
+        "right": 242,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 238,
+        "top": 337,
+        "right": 422,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 418,
+        "top": 337,
+        "right": 602,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 598,
+        "top": 337,
+        "right": 782,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 58,
+        "top": 472,
+        "right": 242,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 238,
+        "top": 472,
+        "right": 422,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 418,
+        "top": 472,
+        "right": 602,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 598,
+        "top": 472,
+        "right": 782,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 15,
+    "source": "微信图片_20260605195836_163_122.jpg",
+    "source_index": 4,
+    "normalized_source": "_normalized-pages/page-04.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "left-top",
+    "wide_page_overlap": false,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 0,
+      "right": 853,
+      "bottom": 610,
+      "width": 853,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 763,
+      "bottom": 310,
+      "width": 643,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 833,
+      "bottom": 600,
+      "width": 763,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 113,
+        "top": 342,
+        "right": 297,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 293,
+        "top": 342,
+        "right": 477,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 473,
+        "top": 342,
+        "right": 657,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 643,
+        "top": 342,
+        "right": 827,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 113,
+        "top": 457,
+        "right": 297,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 293,
+        "top": 457,
+        "right": 477,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 473,
+        "top": 457,
+        "right": 657,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 643,
+        "top": 457,
+        "right": 827,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 16,
+    "source": "微信图片_20260605195836_163_122.jpg",
+    "source_index": 4,
+    "normalized_source": "_normalized-pages/page-04.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "left-bottom",
+    "wide_page_overlap": false,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 610,
+      "right": 853,
+      "bottom": 1280,
+      "width": 853,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 763,
+      "bottom": 310,
+      "width": 643,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 833,
+      "bottom": 650,
+      "width": 778,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 113,
+        "top": 337,
+        "right": 297,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 293,
+        "top": 337,
+        "right": 477,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 473,
+        "top": 337,
+        "right": 657,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 643,
+        "top": 337,
+        "right": 827,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 113,
+        "top": 472,
+        "right": 297,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 293,
+        "top": 472,
+        "right": 477,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 473,
+        "top": 472,
+        "right": 657,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 643,
+        "top": 472,
+        "right": 827,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 17,
+    "source": "微信图片_20260605195836_163_122.jpg",
+    "source_index": 4,
+    "normalized_source": "_normalized-pages/page-04.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "right-top",
+    "wide_page_overlap": false,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 853,
+      "top": 0,
+      "right": 1707,
+      "bottom": 610,
+      "width": 854,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 764,
+      "bottom": 310,
+      "width": 644,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 834,
+      "bottom": 600,
+      "width": 764,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 58,
+        "top": 342,
+        "right": 242,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 238,
+        "top": 342,
+        "right": 422,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 418,
+        "top": 342,
+        "right": 602,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 598,
+        "top": 342,
+        "right": 782,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 58,
+        "top": 457,
+        "right": 242,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 238,
+        "top": 457,
+        "right": 422,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 418,
+        "top": 457,
+        "right": 602,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 598,
+        "top": 457,
+        "right": 782,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 18,
+    "source": "微信图片_20260605195836_163_122.jpg",
+    "source_index": 4,
+    "normalized_source": "_normalized-pages/page-04.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "right-bottom",
+    "wide_page_overlap": false,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 853,
+      "top": 610,
+      "right": 1707,
+      "bottom": 1280,
+      "width": 854,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 764,
+      "bottom": 310,
+      "width": 644,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 834,
+      "bottom": 650,
+      "width": 779,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 58,
+        "top": 337,
+        "right": 242,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 238,
+        "top": 337,
+        "right": 422,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 418,
+        "top": 337,
+        "right": 602,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 598,
+        "top": 337,
+        "right": 782,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 58,
+        "top": 472,
+        "right": 242,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 238,
+        "top": 472,
+        "right": 422,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 418,
+        "top": 472,
+        "right": 602,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 598,
+        "top": 472,
+        "right": 782,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 19,
+    "source": "微信图片_20260605195837_164_122.jpg",
+    "source_index": 5,
+    "normalized_source": "_normalized-pages/page-05.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "left-top",
+    "wide_page_overlap": false,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 0,
+      "right": 853,
+      "bottom": 610,
+      "width": 853,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 763,
+      "bottom": 310,
+      "width": 643,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 833,
+      "bottom": 600,
+      "width": 763,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 113,
+        "top": 342,
+        "right": 297,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 293,
+        "top": 342,
+        "right": 477,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 473,
+        "top": 342,
+        "right": 657,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 643,
+        "top": 342,
+        "right": 827,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 113,
+        "top": 457,
+        "right": 297,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 293,
+        "top": 457,
+        "right": 477,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 473,
+        "top": 457,
+        "right": 657,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 643,
+        "top": 457,
+        "right": 827,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 20,
+    "source": "微信图片_20260605195837_164_122.jpg",
+    "source_index": 5,
+    "normalized_source": "_normalized-pages/page-05.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "left-bottom",
+    "wide_page_overlap": false,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 610,
+      "right": 853,
+      "bottom": 1280,
+      "width": 853,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 763,
+      "bottom": 310,
+      "width": 643,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 833,
+      "bottom": 650,
+      "width": 778,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 113,
+        "top": 337,
+        "right": 297,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 293,
+        "top": 337,
+        "right": 477,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 473,
+        "top": 337,
+        "right": 657,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 643,
+        "top": 337,
+        "right": 827,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 113,
+        "top": 472,
+        "right": 297,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 293,
+        "top": 472,
+        "right": 477,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 473,
+        "top": 472,
+        "right": 657,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 643,
+        "top": 472,
+        "right": 827,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 21,
+    "source": "微信图片_20260605195837_164_122.jpg",
+    "source_index": 5,
+    "normalized_source": "_normalized-pages/page-05.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "right-top",
+    "wide_page_overlap": false,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 853,
+      "top": 0,
+      "right": 1707,
+      "bottom": 610,
+      "width": 854,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 764,
+      "bottom": 310,
+      "width": 644,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 834,
+      "bottom": 600,
+      "width": 764,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 58,
+        "top": 342,
+        "right": 242,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 238,
+        "top": 342,
+        "right": 422,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 418,
+        "top": 342,
+        "right": 602,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 598,
+        "top": 342,
+        "right": 782,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 58,
+        "top": 457,
+        "right": 242,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 238,
+        "top": 457,
+        "right": 422,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 418,
+        "top": 457,
+        "right": 602,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 598,
+        "top": 457,
+        "right": 782,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 22,
+    "source": "微信图片_20260605195837_164_122.jpg",
+    "source_index": 5,
+    "normalized_source": "_normalized-pages/page-05.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "right-bottom",
+    "wide_page_overlap": false,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 853,
+      "top": 610,
+      "right": 1707,
+      "bottom": 1280,
+      "width": 854,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 764,
+      "bottom": 310,
+      "width": 644,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 834,
+      "bottom": 650,
+      "width": 779,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 58,
+        "top": 337,
+        "right": 242,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 238,
+        "top": 337,
+        "right": 422,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 418,
+        "top": 337,
+        "right": 602,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 598,
+        "top": 337,
+        "right": 782,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 58,
+        "top": 472,
+        "right": 242,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 238,
+        "top": 472,
+        "right": 422,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 418,
+        "top": 472,
+        "right": 602,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 598,
+        "top": 472,
+        "right": 782,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 23,
+    "source": "微信图片_20260605195838_165_122.jpg",
+    "source_index": 6,
+    "normalized_source": "_normalized-pages/page-06.jpg",
+    "orientation": "rotate-cw-90",
+    "position": "left-top",
+    "wide_page_overlap": false,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 0,
+      "right": 853,
+      "bottom": 610,
+      "width": 853,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 763,
+      "bottom": 310,
+      "width": 643,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 833,
+      "bottom": 600,
+      "width": 763,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 113,
+        "top": 342,
+        "right": 297,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 293,
+        "top": 342,
+        "right": 477,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 473,
+        "top": 342,
+        "right": 657,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 643,
+        "top": 342,
+        "right": 827,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 113,
+        "top": 457,
+        "right": 297,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 293,
+        "top": 457,
+        "right": 477,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 473,
+        "top": 457,
+        "right": 657,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 643,
+        "top": 457,
+        "right": 827,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 24,
+    "source": "微信图片_20260605195838_165_122.jpg",
+    "source_index": 6,
+    "normalized_source": "_normalized-pages/page-06.jpg",
+    "orientation": "rotate-cw-90",
+    "position": "left-bottom",
+    "wide_page_overlap": false,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 610,
+      "right": 853,
+      "bottom": 1280,
+      "width": 853,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 763,
+      "bottom": 310,
+      "width": 643,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 833,
+      "bottom": 650,
+      "width": 778,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 113,
+        "top": 337,
+        "right": 297,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 293,
+        "top": 337,
+        "right": 477,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 473,
+        "top": 337,
+        "right": 657,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 643,
+        "top": 337,
+        "right": 827,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 113,
+        "top": 472,
+        "right": 297,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 293,
+        "top": 472,
+        "right": 477,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 473,
+        "top": 472,
+        "right": 657,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 643,
+        "top": 472,
+        "right": 827,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 25,
+    "source": "微信图片_20260605195838_165_122.jpg",
+    "source_index": 6,
+    "normalized_source": "_normalized-pages/page-06.jpg",
+    "orientation": "rotate-cw-90",
+    "position": "right-top",
+    "wide_page_overlap": false,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 853,
+      "top": 0,
+      "right": 1707,
+      "bottom": 610,
+      "width": 854,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 764,
+      "bottom": 310,
+      "width": 644,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 834,
+      "bottom": 600,
+      "width": 764,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 58,
+        "top": 342,
+        "right": 242,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 238,
+        "top": 342,
+        "right": 422,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 418,
+        "top": 342,
+        "right": 602,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 598,
+        "top": 342,
+        "right": 782,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 58,
+        "top": 457,
+        "right": 242,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 238,
+        "top": 457,
+        "right": 422,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 418,
+        "top": 457,
+        "right": 602,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 598,
+        "top": 457,
+        "right": 782,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 26,
+    "source": "微信图片_20260605195838_165_122.jpg",
+    "source_index": 6,
+    "normalized_source": "_normalized-pages/page-06.jpg",
+    "orientation": "rotate-cw-90",
+    "position": "right-bottom",
+    "wide_page_overlap": false,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 853,
+      "top": 610,
+      "right": 1707,
+      "bottom": 1280,
+      "width": 854,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 764,
+      "bottom": 310,
+      "width": 644,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 834,
+      "bottom": 650,
+      "width": 779,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 58,
+        "top": 337,
+        "right": 242,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 238,
+        "top": 337,
+        "right": 422,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 418,
+        "top": 337,
+        "right": 602,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 598,
+        "top": 337,
+        "right": 782,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 58,
+        "top": 472,
+        "right": 242,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 238,
+        "top": 472,
+        "right": 422,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 418,
+        "top": 472,
+        "right": 602,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 598,
+        "top": 472,
+        "right": 782,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 27,
+    "source": "微信图片_20260605195838_166_122.jpg",
+    "source_index": 7,
+    "normalized_source": "_normalized-pages/page-07.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "left-top",
+    "wide_page_overlap": false,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 0,
+      "right": 853,
+      "bottom": 610,
+      "width": 853,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 763,
+      "bottom": 310,
+      "width": 643,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 833,
+      "bottom": 600,
+      "width": 763,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 113,
+        "top": 342,
+        "right": 297,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 293,
+        "top": 342,
+        "right": 477,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 473,
+        "top": 342,
+        "right": 657,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 643,
+        "top": 342,
+        "right": 827,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 113,
+        "top": 457,
+        "right": 297,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 293,
+        "top": 457,
+        "right": 477,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 473,
+        "top": 457,
+        "right": 657,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 643,
+        "top": 457,
+        "right": 827,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 28,
+    "source": "微信图片_20260605195838_166_122.jpg",
+    "source_index": 7,
+    "normalized_source": "_normalized-pages/page-07.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "left-bottom",
+    "wide_page_overlap": false,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 610,
+      "right": 853,
+      "bottom": 1280,
+      "width": 853,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 763,
+      "bottom": 310,
+      "width": 643,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 833,
+      "bottom": 650,
+      "width": 778,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 113,
+        "top": 337,
+        "right": 297,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 293,
+        "top": 337,
+        "right": 477,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 473,
+        "top": 337,
+        "right": 657,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 643,
+        "top": 337,
+        "right": 827,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 113,
+        "top": 472,
+        "right": 297,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 293,
+        "top": 472,
+        "right": 477,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 473,
+        "top": 472,
+        "right": 657,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 643,
+        "top": 472,
+        "right": 827,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 29,
+    "source": "微信图片_20260605195838_166_122.jpg",
+    "source_index": 7,
+    "normalized_source": "_normalized-pages/page-07.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "right-top",
+    "wide_page_overlap": false,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 853,
+      "top": 0,
+      "right": 1707,
+      "bottom": 610,
+      "width": 854,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 764,
+      "bottom": 310,
+      "width": 644,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 834,
+      "bottom": 600,
+      "width": 764,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 58,
+        "top": 342,
+        "right": 242,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 238,
+        "top": 342,
+        "right": 422,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 418,
+        "top": 342,
+        "right": 602,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 598,
+        "top": 342,
+        "right": 782,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 58,
+        "top": 457,
+        "right": 242,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 238,
+        "top": 457,
+        "right": 422,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 418,
+        "top": 457,
+        "right": 602,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 598,
+        "top": 457,
+        "right": 782,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 30,
+    "source": "微信图片_20260605195838_166_122.jpg",
+    "source_index": 7,
+    "normalized_source": "_normalized-pages/page-07.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "right-bottom",
+    "wide_page_overlap": false,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 853,
+      "top": 610,
+      "right": 1707,
+      "bottom": 1280,
+      "width": 854,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 764,
+      "bottom": 310,
+      "width": 644,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 834,
+      "bottom": 650,
+      "width": 779,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 58,
+        "top": 337,
+        "right": 242,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 238,
+        "top": 337,
+        "right": 422,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 418,
+        "top": 337,
+        "right": 602,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 598,
+        "top": 337,
+        "right": 782,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 58,
+        "top": 472,
+        "right": 242,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 238,
+        "top": 472,
+        "right": 422,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 418,
+        "top": 472,
+        "right": 602,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 598,
+        "top": 472,
+        "right": 782,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 31,
+    "source": "微信图片_20260605195839_167_122.jpg",
+    "source_index": 8,
+    "normalized_source": "_normalized-pages/page-08.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "left-top",
+    "wide_page_overlap": false,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 0,
+      "right": 853,
+      "bottom": 610,
+      "width": 853,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 763,
+      "bottom": 310,
+      "width": 643,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 833,
+      "bottom": 600,
+      "width": 763,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 113,
+        "top": 342,
+        "right": 297,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 293,
+        "top": 342,
+        "right": 477,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 473,
+        "top": 342,
+        "right": 657,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 643,
+        "top": 342,
+        "right": 827,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 113,
+        "top": 457,
+        "right": 297,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 293,
+        "top": 457,
+        "right": 477,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 473,
+        "top": 457,
+        "right": 657,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 643,
+        "top": 457,
+        "right": 827,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 32,
+    "source": "微信图片_20260605195839_167_122.jpg",
+    "source_index": 8,
+    "normalized_source": "_normalized-pages/page-08.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "left-bottom",
+    "wide_page_overlap": false,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 610,
+      "right": 853,
+      "bottom": 1280,
+      "width": 853,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 763,
+      "bottom": 310,
+      "width": 643,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 833,
+      "bottom": 650,
+      "width": 778,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 113,
+        "top": 337,
+        "right": 297,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 293,
+        "top": 337,
+        "right": 477,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 473,
+        "top": 337,
+        "right": 657,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 643,
+        "top": 337,
+        "right": 827,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 113,
+        "top": 472,
+        "right": 297,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 293,
+        "top": 472,
+        "right": 477,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 473,
+        "top": 472,
+        "right": 657,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 643,
+        "top": 472,
+        "right": 827,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 33,
+    "source": "微信图片_20260605195839_167_122.jpg",
+    "source_index": 8,
+    "normalized_source": "_normalized-pages/page-08.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "right-top",
+    "wide_page_overlap": false,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 853,
+      "top": 0,
+      "right": 1707,
+      "bottom": 610,
+      "width": 854,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 764,
+      "bottom": 310,
+      "width": 644,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 834,
+      "bottom": 600,
+      "width": 764,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 58,
+        "top": 342,
+        "right": 242,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 238,
+        "top": 342,
+        "right": 422,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 418,
+        "top": 342,
+        "right": 602,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 598,
+        "top": 342,
+        "right": 782,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 58,
+        "top": 457,
+        "right": 242,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 238,
+        "top": 457,
+        "right": 422,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 418,
+        "top": 457,
+        "right": 602,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 598,
+        "top": 457,
+        "right": 782,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 34,
+    "source": "微信图片_20260605195839_167_122.jpg",
+    "source_index": 8,
+    "normalized_source": "_normalized-pages/page-08.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "right-bottom",
+    "wide_page_overlap": false,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 853,
+      "top": 610,
+      "right": 1707,
+      "bottom": 1280,
+      "width": 854,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 764,
+      "bottom": 310,
+      "width": 644,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 834,
+      "bottom": 650,
+      "width": 779,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 58,
+        "top": 337,
+        "right": 242,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 238,
+        "top": 337,
+        "right": 422,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 418,
+        "top": 337,
+        "right": 602,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 598,
+        "top": 337,
+        "right": 782,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 58,
+        "top": 472,
+        "right": 242,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 238,
+        "top": 472,
+        "right": 422,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 418,
+        "top": 472,
+        "right": 602,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 598,
+        "top": 472,
+        "right": 782,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 35,
+    "source": "微信图片_20260605195840_168_122.jpg",
+    "source_index": 9,
+    "normalized_source": "_normalized-pages/page-09.jpg",
+    "orientation": "none",
+    "position": "left-top",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 0,
+      "right": 983,
+      "bottom": 610,
+      "width": 983,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 893,
+      "bottom": 310,
+      "width": 773,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 963,
+      "bottom": 600,
+      "width": 893,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 123,
+        "top": 342,
+        "right": 307,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 318,
+        "top": 342,
+        "right": 502,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 518,
+        "top": 342,
+        "right": 702,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 728,
+        "top": 342,
+        "right": 912,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 123,
+        "top": 457,
+        "right": 307,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 318,
+        "top": 457,
+        "right": 502,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 518,
+        "top": 457,
+        "right": 702,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 728,
+        "top": 457,
+        "right": 912,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 36,
+    "source": "微信图片_20260605195840_168_122.jpg",
+    "source_index": 9,
+    "normalized_source": "_normalized-pages/page-09.jpg",
+    "orientation": "none",
+    "position": "left-bottom",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 610,
+      "right": 983,
+      "bottom": 1280,
+      "width": 983,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 893,
+      "bottom": 310,
+      "width": 773,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 963,
+      "bottom": 650,
+      "width": 908,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 123,
+        "top": 337,
+        "right": 307,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 318,
+        "top": 337,
+        "right": 502,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 518,
+        "top": 337,
+        "right": 702,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 728,
+        "top": 337,
+        "right": 912,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 123,
+        "top": 472,
+        "right": 307,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 318,
+        "top": 472,
+        "right": 502,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 518,
+        "top": 472,
+        "right": 702,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 728,
+        "top": 472,
+        "right": 912,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 37,
+    "source": "微信图片_20260605195840_168_122.jpg",
+    "source_index": 9,
+    "normalized_source": "_normalized-pages/page-09.jpg",
+    "orientation": "none",
+    "position": "right-top",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 773,
+      "top": 0,
+      "right": 1707,
+      "bottom": 610,
+      "width": 934,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 844,
+      "bottom": 310,
+      "width": 724,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 914,
+      "bottom": 600,
+      "width": 844,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 128,
+        "top": 342,
+        "right": 312,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 313,
+        "top": 342,
+        "right": 497,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 508,
+        "top": 342,
+        "right": 692,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 698,
+        "top": 342,
+        "right": 882,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 128,
+        "top": 457,
+        "right": 312,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 313,
+        "top": 457,
+        "right": 497,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 508,
+        "top": 457,
+        "right": 692,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 698,
+        "top": 457,
+        "right": 882,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 38,
+    "source": "微信图片_20260605195840_168_122.jpg",
+    "source_index": 9,
+    "normalized_source": "_normalized-pages/page-09.jpg",
+    "orientation": "none",
+    "position": "right-bottom",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 773,
+      "top": 610,
+      "right": 1707,
+      "bottom": 1280,
+      "width": 934,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 844,
+      "bottom": 310,
+      "width": 724,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 914,
+      "bottom": 650,
+      "width": 859,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 128,
+        "top": 337,
+        "right": 312,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 313,
+        "top": 337,
+        "right": 497,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 508,
+        "top": 337,
+        "right": 692,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 698,
+        "top": 337,
+        "right": 882,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 128,
+        "top": 472,
+        "right": 312,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 313,
+        "top": 472,
+        "right": 497,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 508,
+        "top": 472,
+        "right": 692,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 698,
+        "top": 472,
+        "right": 882,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 39,
+    "source": "微信图片_20260605195841_169_122.jpg",
+    "source_index": 10,
+    "normalized_source": "_normalized-pages/page-10.jpg",
+    "orientation": "none",
+    "position": "left-top",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 0,
+      "right": 983,
+      "bottom": 610,
+      "width": 983,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 893,
+      "bottom": 310,
+      "width": 773,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 963,
+      "bottom": 600,
+      "width": 893,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 123,
+        "top": 342,
+        "right": 307,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 318,
+        "top": 342,
+        "right": 502,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 518,
+        "top": 342,
+        "right": 702,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 728,
+        "top": 342,
+        "right": 912,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 123,
+        "top": 457,
+        "right": 307,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 318,
+        "top": 457,
+        "right": 502,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 518,
+        "top": 457,
+        "right": 702,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 728,
+        "top": 457,
+        "right": 912,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 40,
+    "source": "微信图片_20260605195841_169_122.jpg",
+    "source_index": 10,
+    "normalized_source": "_normalized-pages/page-10.jpg",
+    "orientation": "none",
+    "position": "left-bottom",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 610,
+      "right": 983,
+      "bottom": 1280,
+      "width": 983,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 893,
+      "bottom": 310,
+      "width": 773,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 963,
+      "bottom": 650,
+      "width": 908,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 123,
+        "top": 337,
+        "right": 307,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 318,
+        "top": 337,
+        "right": 502,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 518,
+        "top": 337,
+        "right": 702,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 728,
+        "top": 337,
+        "right": 912,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 123,
+        "top": 472,
+        "right": 307,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 318,
+        "top": 472,
+        "right": 502,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 518,
+        "top": 472,
+        "right": 702,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 728,
+        "top": 472,
+        "right": 912,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 41,
+    "source": "微信图片_20260605195841_169_122.jpg",
+    "source_index": 10,
+    "normalized_source": "_normalized-pages/page-10.jpg",
+    "orientation": "none",
+    "position": "right-top",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 773,
+      "top": 0,
+      "right": 1707,
+      "bottom": 610,
+      "width": 934,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 844,
+      "bottom": 310,
+      "width": 724,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 914,
+      "bottom": 600,
+      "width": 844,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 128,
+        "top": 342,
+        "right": 312,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 313,
+        "top": 342,
+        "right": 497,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 508,
+        "top": 342,
+        "right": 692,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 698,
+        "top": 342,
+        "right": 882,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 128,
+        "top": 457,
+        "right": 312,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 313,
+        "top": 457,
+        "right": 497,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 508,
+        "top": 457,
+        "right": 692,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 698,
+        "top": 457,
+        "right": 882,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 42,
+    "source": "微信图片_20260605195841_169_122.jpg",
+    "source_index": 10,
+    "normalized_source": "_normalized-pages/page-10.jpg",
+    "orientation": "none",
+    "position": "right-bottom",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 773,
+      "top": 610,
+      "right": 1707,
+      "bottom": 1280,
+      "width": 934,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 844,
+      "bottom": 310,
+      "width": 724,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 914,
+      "bottom": 650,
+      "width": 859,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 128,
+        "top": 337,
+        "right": 312,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 313,
+        "top": 337,
+        "right": 497,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 508,
+        "top": 337,
+        "right": 692,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 698,
+        "top": 337,
+        "right": 882,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 128,
+        "top": 472,
+        "right": 312,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 313,
+        "top": 472,
+        "right": 497,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 508,
+        "top": 472,
+        "right": 692,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 698,
+        "top": 472,
+        "right": 882,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 43,
+    "source": "微信图片_20260605195842_170_122.jpg",
+    "source_index": 11,
+    "normalized_source": "_normalized-pages/page-11.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "left-top",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 0,
+      "right": 983,
+      "bottom": 610,
+      "width": 983,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 893,
+      "bottom": 310,
+      "width": 773,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 963,
+      "bottom": 600,
+      "width": 893,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 123,
+        "top": 342,
+        "right": 307,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 318,
+        "top": 342,
+        "right": 502,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 518,
+        "top": 342,
+        "right": 702,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 728,
+        "top": 342,
+        "right": 912,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 123,
+        "top": 457,
+        "right": 307,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 318,
+        "top": 457,
+        "right": 502,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 518,
+        "top": 457,
+        "right": 702,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 728,
+        "top": 457,
+        "right": 912,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 44,
+    "source": "微信图片_20260605195842_170_122.jpg",
+    "source_index": 11,
+    "normalized_source": "_normalized-pages/page-11.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "left-bottom",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 610,
+      "right": 983,
+      "bottom": 1280,
+      "width": 983,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 893,
+      "bottom": 310,
+      "width": 773,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 963,
+      "bottom": 650,
+      "width": 908,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 123,
+        "top": 337,
+        "right": 307,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 318,
+        "top": 337,
+        "right": 502,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 518,
+        "top": 337,
+        "right": 702,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 728,
+        "top": 337,
+        "right": 912,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 123,
+        "top": 472,
+        "right": 307,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 318,
+        "top": 472,
+        "right": 502,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 518,
+        "top": 472,
+        "right": 702,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 728,
+        "top": 472,
+        "right": 912,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 45,
+    "source": "微信图片_20260605195842_170_122.jpg",
+    "source_index": 11,
+    "normalized_source": "_normalized-pages/page-11.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "right-top",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 773,
+      "top": 0,
+      "right": 1707,
+      "bottom": 610,
+      "width": 934,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 844,
+      "bottom": 310,
+      "width": 724,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 914,
+      "bottom": 600,
+      "width": 844,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 128,
+        "top": 342,
+        "right": 312,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 313,
+        "top": 342,
+        "right": 497,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 508,
+        "top": 342,
+        "right": 692,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 698,
+        "top": 342,
+        "right": 882,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 128,
+        "top": 457,
+        "right": 312,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 313,
+        "top": 457,
+        "right": 497,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 508,
+        "top": 457,
+        "right": 692,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 698,
+        "top": 457,
+        "right": 882,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 46,
+    "source": "微信图片_20260605195842_170_122.jpg",
+    "source_index": 11,
+    "normalized_source": "_normalized-pages/page-11.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "right-bottom",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 773,
+      "top": 610,
+      "right": 1707,
+      "bottom": 1280,
+      "width": 934,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 844,
+      "bottom": 310,
+      "width": 724,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 914,
+      "bottom": 650,
+      "width": 859,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 128,
+        "top": 337,
+        "right": 312,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 313,
+        "top": 337,
+        "right": 497,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 508,
+        "top": 337,
+        "right": 692,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 698,
+        "top": 337,
+        "right": 882,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 128,
+        "top": 472,
+        "right": 312,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 313,
+        "top": 472,
+        "right": 497,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 508,
+        "top": 472,
+        "right": 692,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 698,
+        "top": 472,
+        "right": 882,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 47,
+    "source": "微信图片_20260605195842_171_122.jpg",
+    "source_index": 12,
+    "normalized_source": "_normalized-pages/page-12.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "left-top",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 0,
+      "right": 983,
+      "bottom": 610,
+      "width": 983,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 893,
+      "bottom": 310,
+      "width": 773,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 963,
+      "bottom": 600,
+      "width": 893,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 123,
+        "top": 342,
+        "right": 307,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 318,
+        "top": 342,
+        "right": 502,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 518,
+        "top": 342,
+        "right": 702,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 728,
+        "top": 342,
+        "right": 912,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 123,
+        "top": 457,
+        "right": 307,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 318,
+        "top": 457,
+        "right": 502,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 518,
+        "top": 457,
+        "right": 702,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 728,
+        "top": 457,
+        "right": 912,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 48,
+    "source": "微信图片_20260605195842_171_122.jpg",
+    "source_index": 12,
+    "normalized_source": "_normalized-pages/page-12.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "left-bottom",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 610,
+      "right": 983,
+      "bottom": 1280,
+      "width": 983,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 893,
+      "bottom": 310,
+      "width": 773,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 963,
+      "bottom": 650,
+      "width": 908,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 123,
+        "top": 337,
+        "right": 307,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 318,
+        "top": 337,
+        "right": 502,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 518,
+        "top": 337,
+        "right": 702,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 728,
+        "top": 337,
+        "right": 912,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 123,
+        "top": 472,
+        "right": 307,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 318,
+        "top": 472,
+        "right": 502,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 518,
+        "top": 472,
+        "right": 702,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 728,
+        "top": 472,
+        "right": 912,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 49,
+    "source": "微信图片_20260605195842_171_122.jpg",
+    "source_index": 12,
+    "normalized_source": "_normalized-pages/page-12.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "right-top",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 773,
+      "top": 0,
+      "right": 1707,
+      "bottom": 610,
+      "width": 934,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 844,
+      "bottom": 310,
+      "width": 724,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 914,
+      "bottom": 600,
+      "width": 844,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 128,
+        "top": 342,
+        "right": 312,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 313,
+        "top": 342,
+        "right": 497,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 508,
+        "top": 342,
+        "right": 692,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 698,
+        "top": 342,
+        "right": 882,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 128,
+        "top": 457,
+        "right": 312,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 313,
+        "top": 457,
+        "right": 497,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 508,
+        "top": 457,
+        "right": 692,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 698,
+        "top": 457,
+        "right": 882,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 50,
+    "source": "微信图片_20260605195842_171_122.jpg",
+    "source_index": 12,
+    "normalized_source": "_normalized-pages/page-12.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "right-bottom",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 773,
+      "top": 610,
+      "right": 1707,
+      "bottom": 1280,
+      "width": 934,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 844,
+      "bottom": 310,
+      "width": 724,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 914,
+      "bottom": 650,
+      "width": 859,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 128,
+        "top": 337,
+        "right": 312,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 313,
+        "top": 337,
+        "right": 497,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 508,
+        "top": 337,
+        "right": 692,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 698,
+        "top": 337,
+        "right": 882,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 128,
+        "top": 472,
+        "right": 312,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 313,
+        "top": 472,
+        "right": 497,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 508,
+        "top": 472,
+        "right": 692,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 698,
+        "top": 472,
+        "right": 882,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 51,
+    "source": "微信图片_20260605195843_172_122.jpg",
+    "source_index": 13,
+    "normalized_source": "_normalized-pages/page-13.jpg",
+    "orientation": "none",
+    "position": "left-top",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 0,
+      "right": 983,
+      "bottom": 610,
+      "width": 983,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 893,
+      "bottom": 310,
+      "width": 773,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 963,
+      "bottom": 600,
+      "width": 893,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 123,
+        "top": 342,
+        "right": 307,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 318,
+        "top": 342,
+        "right": 502,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 518,
+        "top": 342,
+        "right": 702,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 728,
+        "top": 342,
+        "right": 912,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 123,
+        "top": 457,
+        "right": 307,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 318,
+        "top": 457,
+        "right": 502,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 518,
+        "top": 457,
+        "right": 702,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 728,
+        "top": 457,
+        "right": 912,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 52,
+    "source": "微信图片_20260605195843_172_122.jpg",
+    "source_index": 13,
+    "normalized_source": "_normalized-pages/page-13.jpg",
+    "orientation": "none",
+    "position": "left-bottom",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 610,
+      "right": 983,
+      "bottom": 1280,
+      "width": 983,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 893,
+      "bottom": 310,
+      "width": 773,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 963,
+      "bottom": 650,
+      "width": 908,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 123,
+        "top": 337,
+        "right": 307,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 318,
+        "top": 337,
+        "right": 502,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 518,
+        "top": 337,
+        "right": 702,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 728,
+        "top": 337,
+        "right": 912,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 123,
+        "top": 472,
+        "right": 307,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 318,
+        "top": 472,
+        "right": 502,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 518,
+        "top": 472,
+        "right": 702,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 728,
+        "top": 472,
+        "right": 912,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 53,
+    "source": "微信图片_20260605195843_172_122.jpg",
+    "source_index": 13,
+    "normalized_source": "_normalized-pages/page-13.jpg",
+    "orientation": "none",
+    "position": "right-top",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 773,
+      "top": 0,
+      "right": 1707,
+      "bottom": 610,
+      "width": 934,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 844,
+      "bottom": 310,
+      "width": 724,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 914,
+      "bottom": 600,
+      "width": 844,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 128,
+        "top": 342,
+        "right": 312,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 313,
+        "top": 342,
+        "right": 497,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 508,
+        "top": 342,
+        "right": 692,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 698,
+        "top": 342,
+        "right": 882,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 128,
+        "top": 457,
+        "right": 312,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 313,
+        "top": 457,
+        "right": 497,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 508,
+        "top": 457,
+        "right": 692,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 698,
+        "top": 457,
+        "right": 882,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 54,
+    "source": "微信图片_20260605195843_172_122.jpg",
+    "source_index": 13,
+    "normalized_source": "_normalized-pages/page-13.jpg",
+    "orientation": "none",
+    "position": "right-bottom",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 773,
+      "top": 610,
+      "right": 1707,
+      "bottom": 1280,
+      "width": 934,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 844,
+      "bottom": 310,
+      "width": 724,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 914,
+      "bottom": 650,
+      "width": 859,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 128,
+        "top": 337,
+        "right": 312,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 313,
+        "top": 337,
+        "right": 497,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 508,
+        "top": 337,
+        "right": 692,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 698,
+        "top": 337,
+        "right": 882,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 128,
+        "top": 472,
+        "right": 312,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 313,
+        "top": 472,
+        "right": 497,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 508,
+        "top": 472,
+        "right": 692,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 698,
+        "top": 472,
+        "right": 882,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 55,
+    "source": "微信图片_20260605195844_173_122.jpg",
+    "source_index": 14,
+    "normalized_source": "_normalized-pages/page-14.jpg",
+    "orientation": "none",
+    "position": "left-top",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 0,
+      "right": 983,
+      "bottom": 610,
+      "width": 983,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 893,
+      "bottom": 310,
+      "width": 773,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 963,
+      "bottom": 600,
+      "width": 893,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 123,
+        "top": 342,
+        "right": 307,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 318,
+        "top": 342,
+        "right": 502,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 518,
+        "top": 342,
+        "right": 702,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 728,
+        "top": 342,
+        "right": 912,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 123,
+        "top": 457,
+        "right": 307,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 318,
+        "top": 457,
+        "right": 502,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 518,
+        "top": 457,
+        "right": 702,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 728,
+        "top": 457,
+        "right": 912,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 56,
+    "source": "微信图片_20260605195844_173_122.jpg",
+    "source_index": 14,
+    "normalized_source": "_normalized-pages/page-14.jpg",
+    "orientation": "none",
+    "position": "left-bottom",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 610,
+      "right": 983,
+      "bottom": 1280,
+      "width": 983,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 893,
+      "bottom": 310,
+      "width": 773,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 963,
+      "bottom": 650,
+      "width": 908,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 123,
+        "top": 337,
+        "right": 307,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 318,
+        "top": 337,
+        "right": 502,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 518,
+        "top": 337,
+        "right": 702,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 728,
+        "top": 337,
+        "right": 912,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 123,
+        "top": 472,
+        "right": 307,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 318,
+        "top": 472,
+        "right": 502,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 518,
+        "top": 472,
+        "right": 702,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 728,
+        "top": 472,
+        "right": 912,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 57,
+    "source": "微信图片_20260605195844_173_122.jpg",
+    "source_index": 14,
+    "normalized_source": "_normalized-pages/page-14.jpg",
+    "orientation": "none",
+    "position": "right-top",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 773,
+      "top": 0,
+      "right": 1707,
+      "bottom": 610,
+      "width": 934,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 844,
+      "bottom": 310,
+      "width": 724,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 914,
+      "bottom": 600,
+      "width": 844,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 128,
+        "top": 342,
+        "right": 312,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 313,
+        "top": 342,
+        "right": 497,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 508,
+        "top": 342,
+        "right": 692,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 698,
+        "top": 342,
+        "right": 882,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 128,
+        "top": 457,
+        "right": 312,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 313,
+        "top": 457,
+        "right": 497,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 508,
+        "top": 457,
+        "right": 692,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 698,
+        "top": 457,
+        "right": 882,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 58,
+    "source": "微信图片_20260605195844_173_122.jpg",
+    "source_index": 14,
+    "normalized_source": "_normalized-pages/page-14.jpg",
+    "orientation": "none",
+    "position": "right-bottom",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 773,
+      "top": 610,
+      "right": 1707,
+      "bottom": 1280,
+      "width": 934,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 844,
+      "bottom": 310,
+      "width": 724,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 914,
+      "bottom": 650,
+      "width": 859,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 128,
+        "top": 337,
+        "right": 312,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 313,
+        "top": 337,
+        "right": 497,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 508,
+        "top": 337,
+        "right": 692,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 698,
+        "top": 337,
+        "right": 882,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 128,
+        "top": 472,
+        "right": 312,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 313,
+        "top": 472,
+        "right": 497,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 508,
+        "top": 472,
+        "right": 692,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 698,
+        "top": 472,
+        "right": 882,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 59,
+    "source": "微信图片_20260605195845_174_122.jpg",
+    "source_index": 15,
+    "normalized_source": "_normalized-pages/page-15.jpg",
+    "orientation": "none",
+    "position": "left-top",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 0,
+      "right": 983,
+      "bottom": 610,
+      "width": 983,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 893,
+      "bottom": 310,
+      "width": 773,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 963,
+      "bottom": 600,
+      "width": 893,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 123,
+        "top": 342,
+        "right": 307,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 318,
+        "top": 342,
+        "right": 502,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 518,
+        "top": 342,
+        "right": 702,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 728,
+        "top": 342,
+        "right": 912,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 123,
+        "top": 457,
+        "right": 307,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 318,
+        "top": 457,
+        "right": 502,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 518,
+        "top": 457,
+        "right": 702,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 728,
+        "top": 457,
+        "right": 912,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 60,
+    "source": "微信图片_20260605195845_174_122.jpg",
+    "source_index": 15,
+    "normalized_source": "_normalized-pages/page-15.jpg",
+    "orientation": "none",
+    "position": "left-bottom",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 610,
+      "right": 983,
+      "bottom": 1280,
+      "width": 983,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 893,
+      "bottom": 310,
+      "width": 773,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 963,
+      "bottom": 650,
+      "width": 908,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 123,
+        "top": 337,
+        "right": 307,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 318,
+        "top": 337,
+        "right": 502,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 518,
+        "top": 337,
+        "right": 702,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 728,
+        "top": 337,
+        "right": 912,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 123,
+        "top": 472,
+        "right": 307,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 318,
+        "top": 472,
+        "right": 502,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 518,
+        "top": 472,
+        "right": 702,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 728,
+        "top": 472,
+        "right": 912,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 61,
+    "source": "微信图片_20260605195845_174_122.jpg",
+    "source_index": 15,
+    "normalized_source": "_normalized-pages/page-15.jpg",
+    "orientation": "none",
+    "position": "right-top",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 773,
+      "top": 0,
+      "right": 1707,
+      "bottom": 610,
+      "width": 934,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 844,
+      "bottom": 310,
+      "width": 724,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 914,
+      "bottom": 600,
+      "width": 844,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 128,
+        "top": 342,
+        "right": 312,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 313,
+        "top": 342,
+        "right": 497,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 508,
+        "top": 342,
+        "right": 692,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 698,
+        "top": 342,
+        "right": 882,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 128,
+        "top": 457,
+        "right": 312,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 313,
+        "top": 457,
+        "right": 497,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 508,
+        "top": 457,
+        "right": 692,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 698,
+        "top": 457,
+        "right": 882,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 62,
+    "source": "微信图片_20260605195845_174_122.jpg",
+    "source_index": 15,
+    "normalized_source": "_normalized-pages/page-15.jpg",
+    "orientation": "none",
+    "position": "right-bottom",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 773,
+      "top": 610,
+      "right": 1707,
+      "bottom": 1280,
+      "width": 934,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 844,
+      "bottom": 310,
+      "width": 724,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 914,
+      "bottom": 650,
+      "width": 859,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 128,
+        "top": 337,
+        "right": 312,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 313,
+        "top": 337,
+        "right": 497,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 508,
+        "top": 337,
+        "right": 692,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 698,
+        "top": 337,
+        "right": 882,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 128,
+        "top": 472,
+        "right": 312,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 313,
+        "top": 472,
+        "right": 497,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 508,
+        "top": 472,
+        "right": 692,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 698,
+        "top": 472,
+        "right": 882,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 63,
+    "source": "微信图片_20260605195845_175_122.jpg",
+    "source_index": 16,
+    "normalized_source": "_normalized-pages/page-16.jpg",
+    "orientation": "none",
+    "position": "left-top",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 0,
+      "right": 983,
+      "bottom": 610,
+      "width": 983,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 893,
+      "bottom": 310,
+      "width": 773,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 963,
+      "bottom": 600,
+      "width": 893,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 123,
+        "top": 342,
+        "right": 307,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 318,
+        "top": 342,
+        "right": 502,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 518,
+        "top": 342,
+        "right": 702,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 728,
+        "top": 342,
+        "right": 912,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 123,
+        "top": 457,
+        "right": 307,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 318,
+        "top": 457,
+        "right": 502,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 518,
+        "top": 457,
+        "right": 702,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 728,
+        "top": 457,
+        "right": 912,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 64,
+    "source": "微信图片_20260605195845_175_122.jpg",
+    "source_index": 16,
+    "normalized_source": "_normalized-pages/page-16.jpg",
+    "orientation": "none",
+    "position": "left-bottom",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 610,
+      "right": 983,
+      "bottom": 1280,
+      "width": 983,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 893,
+      "bottom": 310,
+      "width": 773,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 963,
+      "bottom": 650,
+      "width": 908,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 123,
+        "top": 337,
+        "right": 307,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 318,
+        "top": 337,
+        "right": 502,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 518,
+        "top": 337,
+        "right": 702,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 728,
+        "top": 337,
+        "right": 912,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 123,
+        "top": 472,
+        "right": 307,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 318,
+        "top": 472,
+        "right": 502,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 518,
+        "top": 472,
+        "right": 702,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 728,
+        "top": 472,
+        "right": 912,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 65,
+    "source": "微信图片_20260605195845_175_122.jpg",
+    "source_index": 16,
+    "normalized_source": "_normalized-pages/page-16.jpg",
+    "orientation": "none",
+    "position": "right-top",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 773,
+      "top": 0,
+      "right": 1707,
+      "bottom": 610,
+      "width": 934,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 844,
+      "bottom": 310,
+      "width": 724,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 914,
+      "bottom": 600,
+      "width": 844,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 128,
+        "top": 342,
+        "right": 312,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 313,
+        "top": 342,
+        "right": 497,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 508,
+        "top": 342,
+        "right": 692,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 698,
+        "top": 342,
+        "right": 882,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 128,
+        "top": 457,
+        "right": 312,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 313,
+        "top": 457,
+        "right": 497,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 508,
+        "top": 457,
+        "right": 692,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 698,
+        "top": 457,
+        "right": 882,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 66,
+    "source": "微信图片_20260605195845_175_122.jpg",
+    "source_index": 16,
+    "normalized_source": "_normalized-pages/page-16.jpg",
+    "orientation": "none",
+    "position": "right-bottom",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 773,
+      "top": 610,
+      "right": 1707,
+      "bottom": 1280,
+      "width": 934,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 844,
+      "bottom": 310,
+      "width": 724,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 914,
+      "bottom": 650,
+      "width": 859,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 128,
+        "top": 337,
+        "right": 312,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 313,
+        "top": 337,
+        "right": 497,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 508,
+        "top": 337,
+        "right": 692,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 698,
+        "top": 337,
+        "right": 882,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 128,
+        "top": 472,
+        "right": 312,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 313,
+        "top": 472,
+        "right": 497,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 508,
+        "top": 472,
+        "right": 692,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 698,
+        "top": 472,
+        "right": 882,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 67,
+    "source": "微信图片_20260605195846_176_122.jpg",
+    "source_index": 17,
+    "normalized_source": "_normalized-pages/page-17.jpg",
+    "orientation": "none",
+    "position": "left-top",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 0,
+      "right": 983,
+      "bottom": 610,
+      "width": 983,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 893,
+      "bottom": 310,
+      "width": 773,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 963,
+      "bottom": 600,
+      "width": 893,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 123,
+        "top": 342,
+        "right": 307,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 318,
+        "top": 342,
+        "right": 502,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 518,
+        "top": 342,
+        "right": 702,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 728,
+        "top": 342,
+        "right": 912,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 123,
+        "top": 457,
+        "right": 307,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 318,
+        "top": 457,
+        "right": 502,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 518,
+        "top": 457,
+        "right": 702,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 728,
+        "top": 457,
+        "right": 912,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 68,
+    "source": "微信图片_20260605195846_176_122.jpg",
+    "source_index": 17,
+    "normalized_source": "_normalized-pages/page-17.jpg",
+    "orientation": "none",
+    "position": "left-bottom",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 610,
+      "right": 983,
+      "bottom": 1280,
+      "width": 983,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 893,
+      "bottom": 310,
+      "width": 773,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 963,
+      "bottom": 650,
+      "width": 908,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 123,
+        "top": 337,
+        "right": 307,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 318,
+        "top": 337,
+        "right": 502,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 518,
+        "top": 337,
+        "right": 702,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 728,
+        "top": 337,
+        "right": 912,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 123,
+        "top": 472,
+        "right": 307,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 318,
+        "top": 472,
+        "right": 502,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 518,
+        "top": 472,
+        "right": 702,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 728,
+        "top": 472,
+        "right": 912,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 69,
+    "source": "微信图片_20260605195846_176_122.jpg",
+    "source_index": 17,
+    "normalized_source": "_normalized-pages/page-17.jpg",
+    "orientation": "none",
+    "position": "right-top",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 773,
+      "top": 0,
+      "right": 1707,
+      "bottom": 610,
+      "width": 934,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 844,
+      "bottom": 310,
+      "width": 724,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 914,
+      "bottom": 600,
+      "width": 844,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 128,
+        "top": 342,
+        "right": 312,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 313,
+        "top": 342,
+        "right": 497,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 508,
+        "top": 342,
+        "right": 692,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 698,
+        "top": 342,
+        "right": 882,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 128,
+        "top": 457,
+        "right": 312,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 313,
+        "top": 457,
+        "right": 497,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 508,
+        "top": 457,
+        "right": 692,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 698,
+        "top": 457,
+        "right": 882,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 70,
+    "source": "微信图片_20260605195846_176_122.jpg",
+    "source_index": 17,
+    "normalized_source": "_normalized-pages/page-17.jpg",
+    "orientation": "none",
+    "position": "right-bottom",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 773,
+      "top": 610,
+      "right": 1707,
+      "bottom": 1280,
+      "width": 934,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 844,
+      "bottom": 310,
+      "width": 724,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 914,
+      "bottom": 650,
+      "width": 859,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 128,
+        "top": 337,
+        "right": 312,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 313,
+        "top": 337,
+        "right": 497,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 508,
+        "top": 337,
+        "right": 692,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 698,
+        "top": 337,
+        "right": 882,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 128,
+        "top": 472,
+        "right": 312,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 313,
+        "top": 472,
+        "right": 497,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 508,
+        "top": 472,
+        "right": 692,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 698,
+        "top": 472,
+        "right": 882,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 71,
+    "source": "微信图片_20260605195848_177_122.jpg",
+    "source_index": 18,
+    "normalized_source": "_normalized-pages/page-18.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "left-top",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h",
+      "i",
+      "j",
+      "k",
+      "l",
+      "m",
+      "n",
+      "o",
+      "p"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 0,
+      "right": 983,
+      "bottom": 610,
+      "width": 983,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 893,
+      "bottom": 310,
+      "width": 773,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 963,
+      "bottom": 600,
+      "width": 893,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 143,
+        "top": 353,
+        "right": 287,
+        "bottom": 437,
+        "width": 144,
+        "height": 84
+      },
+      "b": {
+        "left": 318,
+        "top": 353,
+        "right": 462,
+        "bottom": 437,
+        "width": 144,
+        "height": 84
+      },
+      "c": {
+        "left": 483,
+        "top": 353,
+        "right": 627,
+        "bottom": 437,
+        "width": 144,
+        "height": 84
+      },
+      "d": {
+        "left": 638,
+        "top": 353,
+        "right": 782,
+        "bottom": 437,
+        "width": 144,
+        "height": 84
+      },
+      "e": {
+        "left": 773,
+        "top": 353,
+        "right": 917,
+        "bottom": 437,
+        "width": 144,
+        "height": 84
+      },
+      "f": {
+        "left": 143,
+        "top": 413,
+        "right": 287,
+        "bottom": 497,
+        "width": 144,
+        "height": 84
+      },
+      "g": {
+        "left": 318,
+        "top": 413,
+        "right": 462,
+        "bottom": 497,
+        "width": 144,
+        "height": 84
+      },
+      "h": {
+        "left": 483,
+        "top": 413,
+        "right": 627,
+        "bottom": 497,
+        "width": 144,
+        "height": 84
+      },
+      "i": {
+        "left": 638,
+        "top": 413,
+        "right": 782,
+        "bottom": 497,
+        "width": 144,
+        "height": 84
+      },
+      "j": {
+        "left": 773,
+        "top": 413,
+        "right": 917,
+        "bottom": 497,
+        "width": 144,
+        "height": 84
+      },
+      "k": {
+        "left": 143,
+        "top": 473,
+        "right": 287,
+        "bottom": 557,
+        "width": 144,
+        "height": 84
+      },
+      "l": {
+        "left": 318,
+        "top": 473,
+        "right": 462,
+        "bottom": 557,
+        "width": 144,
+        "height": 84
+      },
+      "m": {
+        "left": 483,
+        "top": 473,
+        "right": 627,
+        "bottom": 557,
+        "width": 144,
+        "height": 84
+      },
+      "n": {
+        "left": 638,
+        "top": 473,
+        "right": 782,
+        "bottom": 557,
+        "width": 144,
+        "height": 84
+      },
+      "o": {
+        "left": 773,
+        "top": 473,
+        "right": 917,
+        "bottom": 557,
+        "width": 144,
+        "height": 84
+      },
+      "p": {
+        "left": 143,
+        "top": 533,
+        "right": 287,
+        "bottom": 610,
+        "width": 144,
+        "height": 77
+      }
+    }
+  },
+  {
+    "question": 72,
+    "source": "微信图片_20260605195848_177_122.jpg",
+    "source_index": 18,
+    "normalized_source": "_normalized-pages/page-18.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "left-bottom",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h",
+      "i",
+      "j",
+      "k",
+      "l"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 610,
+      "right": 983,
+      "bottom": 1280,
+      "width": 983,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 893,
+      "bottom": 310,
+      "width": 773,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 963,
+      "bottom": 650,
+      "width": 908,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 123,
+        "top": 322,
+        "right": 307,
+        "bottom": 438,
+        "width": 184,
+        "height": 116
+      },
+      "b": {
+        "left": 318,
+        "top": 322,
+        "right": 502,
+        "bottom": 438,
+        "width": 184,
+        "height": 116
+      },
+      "c": {
+        "left": 518,
+        "top": 322,
+        "right": 702,
+        "bottom": 438,
+        "width": 184,
+        "height": 116
+      },
+      "d": {
+        "left": 728,
+        "top": 322,
+        "right": 912,
+        "bottom": 438,
+        "width": 184,
+        "height": 116
+      },
+      "e": {
+        "left": 123,
+        "top": 417,
+        "right": 307,
+        "bottom": 533,
+        "width": 184,
+        "height": 116
+      },
+      "f": {
+        "left": 318,
+        "top": 417,
+        "right": 502,
+        "bottom": 533,
+        "width": 184,
+        "height": 116
+      },
+      "g": {
+        "left": 518,
+        "top": 417,
+        "right": 702,
+        "bottom": 533,
+        "width": 184,
+        "height": 116
+      },
+      "h": {
+        "left": 728,
+        "top": 417,
+        "right": 912,
+        "bottom": 533,
+        "width": 184,
+        "height": 116
+      },
+      "i": {
+        "left": 123,
+        "top": 512,
+        "right": 307,
+        "bottom": 628,
+        "width": 184,
+        "height": 116
+      },
+      "j": {
+        "left": 318,
+        "top": 512,
+        "right": 502,
+        "bottom": 628,
+        "width": 184,
+        "height": 116
+      },
+      "k": {
+        "left": 518,
+        "top": 512,
+        "right": 702,
+        "bottom": 628,
+        "width": 184,
+        "height": 116
+      },
+      "l": {
+        "left": 728,
+        "top": 512,
+        "right": 912,
+        "bottom": 628,
+        "width": 184,
+        "height": 116
+      }
+    }
+  },
+  {
+    "question": 73,
+    "source": "微信图片_20260605195848_177_122.jpg",
+    "source_index": 18,
+    "normalized_source": "_normalized-pages/page-18.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "right-top",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 773,
+      "top": 0,
+      "right": 1707,
+      "bottom": 610,
+      "width": 934,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 844,
+      "bottom": 310,
+      "width": 724,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 914,
+      "bottom": 600,
+      "width": 844,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 128,
+        "top": 342,
+        "right": 312,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 313,
+        "top": 342,
+        "right": 497,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 508,
+        "top": 342,
+        "right": 692,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 698,
+        "top": 342,
+        "right": 882,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 128,
+        "top": 457,
+        "right": 312,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 313,
+        "top": 457,
+        "right": 497,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 508,
+        "top": 457,
+        "right": 692,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 698,
+        "top": 457,
+        "right": 882,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 74,
+    "source": "微信图片_20260605195848_177_122.jpg",
+    "source_index": 18,
+    "normalized_source": "_normalized-pages/page-18.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "right-bottom",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h",
+      "i",
+      "j",
+      "k",
+      "l"
+    ],
+    "question_box": {
+      "left": 773,
+      "top": 610,
+      "right": 1707,
+      "bottom": 1280,
+      "width": 934,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 844,
+      "bottom": 310,
+      "width": 724,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 914,
+      "bottom": 650,
+      "width": 859,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 128,
+        "top": 322,
+        "right": 312,
+        "bottom": 438,
+        "width": 184,
+        "height": 116
+      },
+      "b": {
+        "left": 313,
+        "top": 322,
+        "right": 497,
+        "bottom": 438,
+        "width": 184,
+        "height": 116
+      },
+      "c": {
+        "left": 508,
+        "top": 322,
+        "right": 692,
+        "bottom": 438,
+        "width": 184,
+        "height": 116
+      },
+      "d": {
+        "left": 698,
+        "top": 322,
+        "right": 882,
+        "bottom": 438,
+        "width": 184,
+        "height": 116
+      },
+      "e": {
+        "left": 128,
+        "top": 417,
+        "right": 312,
+        "bottom": 533,
+        "width": 184,
+        "height": 116
+      },
+      "f": {
+        "left": 313,
+        "top": 417,
+        "right": 497,
+        "bottom": 533,
+        "width": 184,
+        "height": 116
+      },
+      "g": {
+        "left": 508,
+        "top": 417,
+        "right": 692,
+        "bottom": 533,
+        "width": 184,
+        "height": 116
+      },
+      "h": {
+        "left": 698,
+        "top": 417,
+        "right": 882,
+        "bottom": 533,
+        "width": 184,
+        "height": 116
+      },
+      "i": {
+        "left": 128,
+        "top": 512,
+        "right": 312,
+        "bottom": 628,
+        "width": 184,
+        "height": 116
+      },
+      "j": {
+        "left": 313,
+        "top": 512,
+        "right": 497,
+        "bottom": 628,
+        "width": 184,
+        "height": 116
+      },
+      "k": {
+        "left": 508,
+        "top": 512,
+        "right": 692,
+        "bottom": 628,
+        "width": 184,
+        "height": 116
+      },
+      "l": {
+        "left": 698,
+        "top": 512,
+        "right": 882,
+        "bottom": 628,
+        "width": 184,
+        "height": 116
+      }
+    }
+  },
+  {
+    "question": 75,
+    "source": "微信图片_20260605195849_178_122.jpg",
+    "source_index": 19,
+    "normalized_source": "_normalized-pages/page-19.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "left-top",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 0,
+      "right": 983,
+      "bottom": 610,
+      "width": 983,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 893,
+      "bottom": 310,
+      "width": 773,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 963,
+      "bottom": 600,
+      "width": 893,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 123,
+        "top": 342,
+        "right": 307,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 318,
+        "top": 342,
+        "right": 502,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 518,
+        "top": 342,
+        "right": 702,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 728,
+        "top": 342,
+        "right": 912,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 123,
+        "top": 457,
+        "right": 307,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 318,
+        "top": 457,
+        "right": 502,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 518,
+        "top": 457,
+        "right": 702,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 728,
+        "top": 457,
+        "right": 912,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 76,
+    "source": "微信图片_20260605195849_178_122.jpg",
+    "source_index": 19,
+    "normalized_source": "_normalized-pages/page-19.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "left-bottom",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 610,
+      "right": 983,
+      "bottom": 1280,
+      "width": 983,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 893,
+      "bottom": 310,
+      "width": 773,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 963,
+      "bottom": 650,
+      "width": 908,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 123,
+        "top": 337,
+        "right": 307,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 318,
+        "top": 337,
+        "right": 502,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 518,
+        "top": 337,
+        "right": 702,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 728,
+        "top": 337,
+        "right": 912,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 123,
+        "top": 472,
+        "right": 307,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 318,
+        "top": 472,
+        "right": 502,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 518,
+        "top": 472,
+        "right": 702,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 728,
+        "top": 472,
+        "right": 912,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 77,
+    "source": "微信图片_20260605195849_178_122.jpg",
+    "source_index": 19,
+    "normalized_source": "_normalized-pages/page-19.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "right-top",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 773,
+      "top": 0,
+      "right": 1707,
+      "bottom": 610,
+      "width": 934,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 844,
+      "bottom": 310,
+      "width": 724,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 914,
+      "bottom": 600,
+      "width": 844,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 128,
+        "top": 342,
+        "right": 312,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 313,
+        "top": 342,
+        "right": 497,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 508,
+        "top": 342,
+        "right": 692,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 698,
+        "top": 342,
+        "right": 882,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 128,
+        "top": 457,
+        "right": 312,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 313,
+        "top": 457,
+        "right": 497,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 508,
+        "top": 457,
+        "right": 692,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 698,
+        "top": 457,
+        "right": 882,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 78,
+    "source": "微信图片_20260605195849_178_122.jpg",
+    "source_index": 19,
+    "normalized_source": "_normalized-pages/page-19.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "right-bottom",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 773,
+      "top": 610,
+      "right": 1707,
+      "bottom": 1280,
+      "width": 934,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 844,
+      "bottom": 310,
+      "width": 724,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 914,
+      "bottom": 650,
+      "width": 859,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 128,
+        "top": 337,
+        "right": 312,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 313,
+        "top": 337,
+        "right": 497,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 508,
+        "top": 337,
+        "right": 692,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 698,
+        "top": 337,
+        "right": 882,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 128,
+        "top": 472,
+        "right": 312,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 313,
+        "top": 472,
+        "right": 497,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 508,
+        "top": 472,
+        "right": 692,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 698,
+        "top": 472,
+        "right": 882,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 79,
+    "source": "微信图片_20260605195850_179_122.jpg",
+    "source_index": 20,
+    "normalized_source": "_normalized-pages/page-20.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "left-top",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 0,
+      "right": 983,
+      "bottom": 610,
+      "width": 983,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 893,
+      "bottom": 310,
+      "width": 773,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 963,
+      "bottom": 600,
+      "width": 893,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 123,
+        "top": 342,
+        "right": 307,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 318,
+        "top": 342,
+        "right": 502,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 518,
+        "top": 342,
+        "right": 702,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 728,
+        "top": 342,
+        "right": 912,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 123,
+        "top": 457,
+        "right": 307,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 318,
+        "top": 457,
+        "right": 502,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 518,
+        "top": 457,
+        "right": 702,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 728,
+        "top": 457,
+        "right": 912,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 80,
+    "source": "微信图片_20260605195850_179_122.jpg",
+    "source_index": 20,
+    "normalized_source": "_normalized-pages/page-20.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "left-bottom",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 610,
+      "right": 983,
+      "bottom": 1280,
+      "width": 983,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 893,
+      "bottom": 310,
+      "width": 773,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 963,
+      "bottom": 650,
+      "width": 908,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 123,
+        "top": 442,
+        "right": 307,
+        "bottom": 578,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 318,
+        "top": 442,
+        "right": 502,
+        "bottom": 578,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 518,
+        "top": 442,
+        "right": 702,
+        "bottom": 578,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 728,
+        "top": 442,
+        "right": 912,
+        "bottom": 578,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 81,
+    "source": "微信图片_20260605195850_179_122.jpg",
+    "source_index": 20,
+    "normalized_source": "_normalized-pages/page-20.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "right-top",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "question_box": {
+      "left": 773,
+      "top": 0,
+      "right": 1707,
+      "bottom": 610,
+      "width": 934,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 844,
+      "bottom": 310,
+      "width": 724,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 914,
+      "bottom": 600,
+      "width": 844,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 128,
+        "top": 442,
+        "right": 312,
+        "bottom": 578,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 313,
+        "top": 442,
+        "right": 497,
+        "bottom": 578,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 508,
+        "top": 442,
+        "right": 692,
+        "bottom": 578,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 698,
+        "top": 442,
+        "right": 882,
+        "bottom": 578,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 82,
+    "source": "微信图片_20260605195850_179_122.jpg",
+    "source_index": 20,
+    "normalized_source": "_normalized-pages/page-20.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "right-bottom",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 773,
+      "top": 610,
+      "right": 1707,
+      "bottom": 1280,
+      "width": 934,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 844,
+      "bottom": 310,
+      "width": 724,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 914,
+      "bottom": 650,
+      "width": 859,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 128,
+        "top": 337,
+        "right": 312,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 313,
+        "top": 337,
+        "right": 497,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 508,
+        "top": 337,
+        "right": 692,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 698,
+        "top": 337,
+        "right": 882,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 128,
+        "top": 472,
+        "right": 312,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 313,
+        "top": 472,
+        "right": 497,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 508,
+        "top": 472,
+        "right": 692,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 698,
+        "top": 472,
+        "right": 882,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 83,
+    "source": "微信图片_20260605195852_180_122.jpg",
+    "source_index": 21,
+    "normalized_source": "_normalized-pages/page-21.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "left-top",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 0,
+      "right": 983,
+      "bottom": 610,
+      "width": 983,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 893,
+      "bottom": 310,
+      "width": 773,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 963,
+      "bottom": 600,
+      "width": 893,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 123,
+        "top": 442,
+        "right": 307,
+        "bottom": 578,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 318,
+        "top": 442,
+        "right": 502,
+        "bottom": 578,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 518,
+        "top": 442,
+        "right": 702,
+        "bottom": 578,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 728,
+        "top": 442,
+        "right": 912,
+        "bottom": 578,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 84,
+    "source": "微信图片_20260605195852_180_122.jpg",
+    "source_index": 21,
+    "normalized_source": "_normalized-pages/page-21.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "left-bottom",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 610,
+      "right": 983,
+      "bottom": 1280,
+      "width": 983,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 893,
+      "bottom": 310,
+      "width": 773,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 963,
+      "bottom": 650,
+      "width": 908,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 123,
+        "top": 337,
+        "right": 307,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 318,
+        "top": 337,
+        "right": 502,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 518,
+        "top": 337,
+        "right": 702,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 728,
+        "top": 337,
+        "right": 912,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 123,
+        "top": 472,
+        "right": 307,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 318,
+        "top": 472,
+        "right": 502,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 518,
+        "top": 472,
+        "right": 702,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 728,
+        "top": 472,
+        "right": 912,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 85,
+    "source": "微信图片_20260605195852_180_122.jpg",
+    "source_index": 21,
+    "normalized_source": "_normalized-pages/page-21.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "right-top",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 773,
+      "top": 0,
+      "right": 1707,
+      "bottom": 610,
+      "width": 934,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 844,
+      "bottom": 310,
+      "width": 724,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 914,
+      "bottom": 600,
+      "width": 844,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 128,
+        "top": 342,
+        "right": 312,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 313,
+        "top": 342,
+        "right": 497,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 508,
+        "top": 342,
+        "right": 692,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 698,
+        "top": 342,
+        "right": 882,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 128,
+        "top": 457,
+        "right": 312,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 313,
+        "top": 457,
+        "right": 497,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 508,
+        "top": 457,
+        "right": 692,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 698,
+        "top": 457,
+        "right": 882,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 86,
+    "source": "微信图片_20260605195852_180_122.jpg",
+    "source_index": 21,
+    "normalized_source": "_normalized-pages/page-21.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "right-bottom",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 773,
+      "top": 610,
+      "right": 1707,
+      "bottom": 1280,
+      "width": 934,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 844,
+      "bottom": 310,
+      "width": 724,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 914,
+      "bottom": 650,
+      "width": 859,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 128,
+        "top": 337,
+        "right": 312,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 313,
+        "top": 337,
+        "right": 497,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 508,
+        "top": 337,
+        "right": 692,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 698,
+        "top": 337,
+        "right": 882,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 128,
+        "top": 472,
+        "right": 312,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 313,
+        "top": 472,
+        "right": 497,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 508,
+        "top": 472,
+        "right": 692,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 698,
+        "top": 472,
+        "right": 882,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 87,
+    "source": "微信图片_20260605195853_181_122.jpg",
+    "source_index": 22,
+    "normalized_source": "_normalized-pages/page-22.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "left-top",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 0,
+      "right": 983,
+      "bottom": 610,
+      "width": 983,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 893,
+      "bottom": 310,
+      "width": 773,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 963,
+      "bottom": 600,
+      "width": 893,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 123,
+        "top": 342,
+        "right": 307,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 318,
+        "top": 342,
+        "right": 502,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 518,
+        "top": 342,
+        "right": 702,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 728,
+        "top": 342,
+        "right": 912,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 123,
+        "top": 457,
+        "right": 307,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 318,
+        "top": 457,
+        "right": 502,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 518,
+        "top": 457,
+        "right": 702,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 728,
+        "top": 457,
+        "right": 912,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 88,
+    "source": "微信图片_20260605195853_181_122.jpg",
+    "source_index": 22,
+    "normalized_source": "_normalized-pages/page-22.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "left-bottom",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "question_box": {
+      "left": 0,
+      "top": 610,
+      "right": 983,
+      "bottom": 1280,
+      "width": 983,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 893,
+      "bottom": 310,
+      "width": 773,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 963,
+      "bottom": 650,
+      "width": 908,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 123,
+        "top": 442,
+        "right": 307,
+        "bottom": 578,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 318,
+        "top": 442,
+        "right": 502,
+        "bottom": 578,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 518,
+        "top": 442,
+        "right": 702,
+        "bottom": 578,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 728,
+        "top": 442,
+        "right": 912,
+        "bottom": 578,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 89,
+    "source": "微信图片_20260605195853_181_122.jpg",
+    "source_index": 22,
+    "normalized_source": "_normalized-pages/page-22.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "right-top",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 773,
+      "top": 0,
+      "right": 1707,
+      "bottom": 610,
+      "width": 934,
+      "height": 610
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 844,
+      "bottom": 310,
+      "width": 724,
+      "height": 290
+    },
+    "options_box": {
+      "left": 70,
+      "top": 320,
+      "right": 914,
+      "bottom": 600,
+      "width": 844,
+      "height": 280
+    },
+    "option_boxes": {
+      "a": {
+        "left": 128,
+        "top": 342,
+        "right": 312,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 313,
+        "top": 342,
+        "right": 497,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 508,
+        "top": 342,
+        "right": 692,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 698,
+        "top": 342,
+        "right": 882,
+        "bottom": 478,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 128,
+        "top": 457,
+        "right": 312,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 313,
+        "top": 457,
+        "right": 497,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 508,
+        "top": 457,
+        "right": 692,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 698,
+        "top": 457,
+        "right": 882,
+        "bottom": 593,
+        "width": 184,
+        "height": 136
+      }
+    }
+  },
+  {
+    "question": 90,
+    "source": "微信图片_20260605195853_181_122.jpg",
+    "source_index": 22,
+    "normalized_source": "_normalized-pages/page-22.jpg",
+    "orientation": "rotate-ccw-90",
+    "position": "right-bottom",
+    "wide_page_overlap": true,
+    "option_names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+    ],
+    "question_box": {
+      "left": 773,
+      "top": 610,
+      "right": 1707,
+      "bottom": 1280,
+      "width": 934,
+      "height": 670
+    },
+    "stem_box": {
+      "left": 120,
+      "top": 20,
+      "right": 844,
+      "bottom": 310,
+      "width": 724,
+      "height": 290
+    },
+    "options_box": {
+      "left": 55,
+      "top": 315,
+      "right": 914,
+      "bottom": 650,
+      "width": 859,
+      "height": 335
+    },
+    "option_boxes": {
+      "a": {
+        "left": 128,
+        "top": 337,
+        "right": 312,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "b": {
+        "left": 313,
+        "top": 337,
+        "right": 497,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "c": {
+        "left": 508,
+        "top": 337,
+        "right": 692,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "d": {
+        "left": 698,
+        "top": 337,
+        "right": 882,
+        "bottom": 473,
+        "width": 184,
+        "height": 136
+      },
+      "e": {
+        "left": 128,
+        "top": 472,
+        "right": 312,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "f": {
+        "left": 313,
+        "top": 472,
+        "right": 497,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "g": {
+        "left": 508,
+        "top": 472,
+        "right": 692,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      },
+      "h": {
+        "left": 698,
+        "top": 472,
+        "right": 882,
+        "bottom": 608,
+        "width": 184,
+        "height": 136
+      }
+    }
+  }
+]
